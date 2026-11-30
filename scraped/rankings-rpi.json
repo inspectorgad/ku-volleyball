@@ -1,17 +1,17 @@
 {
  "sport": "Women's Volleyball",
  "title": "NCAA Women's Volleyball RPI",
- "updated": "Through Games Nov. 22 2026",
+ "updated": "Through Games Nov. 29 2026",
  "page": 1,
  "pages": 1,
  "data": [
   {
    "Rank": "1",
    "School": "Nebraska",
-   "Record": "29-0",
+   "Record": "31-0",
    "Conf": "Big Ten",
    "Road": "10-0",
-   "Neutral": "3-0",
+   "Neutral": "5-0",
    "Home": "16-0",
    "Non-Div I": "0-0",
    "Prev": "1"
@@ -19,60 +19,71 @@
   {
    "Rank": "2",
    "School": "Pittsburgh",
-   "Record": "27-1",
+   "Record": "29-1",
    "Conf": "ACC",
-   "Road": "11-0",
+   "Road": "12-0",
    "Neutral": "3-0",
-   "Home": "13-1",
+   "Home": "14-1",
    "Non-Div I": "0-0",
    "Prev": "2"
   },
   {
    "Rank": "3",
-   "School": "SMU",
-   "Record": "24-4",
+   "School": "Louisville",
+   "Record": "28-4",
    "Conf": "ACC",
-   "Road": "11-1",
+   "Road": "10-3",
    "Neutral": "4-1",
-   "Home": "9-2",
+   "Home": "14-0",
    "Non-Div I": "0-0",
-   "Prev": "3"
+   "Prev": "6"
   },
   {
    "Rank": "4",
+   "School": "Kentucky",
+   "Record": "23-5",
+   "Conf": "SEC",
+   "Road": "6-2",
+   "Neutral": "6-2",
+   "Home": "11-1",
+   "Non-Div I": "0-0",
+   "Prev": "5"
+  },
+  {
+   "Rank": "5",
    "School": "Wisconsin",
-   "Record": "21-7",
+   "Record": "22-8",
    "Conf": "Big Ten",
    "Road": "9-3",
-   "Neutral": "2-2",
+   "Neutral": "3-3",
    "Home": "10-2",
    "Non-Div I": "0-0",
    "Prev": "4"
   },
   {
-   "Rank": "5",
-   "School": "Kentucky",
-   "Record": "21-5",
-   "Conf": "SEC",
-   "Road": "6-2",
-   "Neutral": "4-2",
-   "Home": "11-1",
+   "Rank": "6",
+   "School": "SMU",
+   "Record": "25-5",
+   "Conf": "ACC",
+   "Road": "11-2",
+   "Neutral": "4-1",
+   "Home": "10-2",
    "Non-Div I": "0-0",
-   "Prev": "7"
+   "Prev": "3"
   },
   {
-   "Rank": "6",
-   "School": "Louisville",
-   "Record": "26-4",
-   "Conf": "ACC",
-   "Road": "9-3",
-   "Neutral": "4-1",
-   "Home": "13-0",
+   "Rank": "7",
+   "School": "Arizona St.",
+   "Record": "25-4",
+   "Conf": "Big 12",
+   "Road": "9-2",
+   "Neutral": "5-1",
+   "Home": "11-1",
    "Non-Div I": "0-0",
    "Prev": "8"
   },
   {
-   "Rank": "7",
+   "Rank": "8",
    "School": "Florida",
    "Record": "23-3",
    "Conf": "SEC",
@@ -80,32 +91,10 @@
    "Neutral": "1-1",
    "Home": "12-0",
    "Non-Div I": "0-0",
-   "Prev": "5"
-  },
-  {
-   "Rank": "8",
-   "School": "Arizona St.",
-   "Record": "23-4",
-   "Conf": "Big 12",
-   "Road": "9-2",
-   "Neutral": "5-1",
-   "Home": "9-1",
-   "Non-Div I": "0-0",
-   "Prev": "11"
+   "Prev": "7"
   },
   {
    "Rank": "9",
-   "School": "Penn St.",
-   "Record": "23-5",
-   "Conf": "Big Ten",
-   "Road": "8-2",
-   "Neutral": "2-1",
-   "Home": "13-2",
-   "Non-Div I": "0-0",
-   "Prev": "6"
-  },
-  {
-   "Rank": "10",
    "School": "Oregon",
    "Record": "23-5",
    "Conf": "Big Ten",
@@ -113,73 +102,84 @@
    "Neutral": "3-1",
    "Home": "12-1",
    "Non-Div I": "0-0",
+   "Prev": "10"
+  },
+  {
+   "Rank": "10",
+   "School": "Penn St.",
+   "Record": "23-6",
+   "Conf": "Big Ten",
+   "Road": "8-2",
+   "Neutral": "2-2",
+   "Home": "13-2",
+   "Non-Div I": "0-0",
    "Prev": "9"
   },
   {
    "Rank": "11",
    "School": "BYU",
-   "Record": "23-2",
+   "Record": "25-2",
    "Conf": "Big 12",
-   "Road": "10-1",
+   "Road": "11-1",
    "Neutral": "1-0",
-   "Home": "12-1",
+   "Home": "13-1",
    "Non-Div I": "0-0",
-   "Prev": "10"
+   "Prev": "11"
   },
   {
    "Rank": "12",
    "School": "Vanderbilt",
-   "Record": "22-3",
+   "Record": "22-4",
    "Conf": "SEC",
    "Road": "8-2",
-   "Neutral": "1-0",
+   "Neutral": "1-1",
    "Home": "13-1",
    "Non-Div I": "0-0",
    "Prev": "12"
   },
   {
    "Rank": "13",
-   "School": "Kansas",
-   "Record": "20-6",
+   "School": "TCU",
+   "Record": "21-8",
    "Conf": "Big 12",
-   "Road": "8-2",
-   "Neutral": "0-2",
-   "Home": "12-2",
+   "Road": "8-4",
+   "Neutral": "3-1",
+   "Home": "10-3",
    "Non-Div I": "0-0",
-   "Prev": "13"
+   "Prev": "15"
   },
   {
    "Rank": "14",
    "School": "Tennessee",
-   "Record": "22-5",
+   "Record": "22-6",
    "Conf": "SEC",
    "Road": "7-3",
-   "Neutral": "4-1",
+   "Neutral": "4-2",
    "Home": "11-1",
-   "Non-Div I": "0-0",
-   "Prev": "18"
-  },
-  {
-   "Rank": "15",
-   "School": "TCU",
-   "Record": "20-7",
-   "Conf": "Big 12",
-   "Road": "7-3",
-   "Neutral": "3-1",
-   "Home": "10-3",
    "Non-Div I": "0-0",
    "Prev": "14"
   },
   {
-   "Rank": "16",
-   "School": "Baylor",
-   "Record": "17-9",
-   "Conf": "Big 12",
-   "Road": "5-4",
-   "Neutral": "4-0",
-   "Home": "8-5",
+   "Rank": "15",
+   "School": "Western Ky.",
+   "Record": "25-6",
+   "Conf": "CUSA",
+   "Road": "11-0",
+   "Neutral": "0-3",
+   "Home": "14-3",
    "Non-Div I": "0-0",
-   "Prev": "16"
+   "Prev": "18"
+  },
+  {
+   "Rank": "16",
+   "School": "Purdue",
+   "Record": "20-9",
+   "Conf": "Big Ten",
+   "Road": "4-5",
+   "Neutral": "4-2",
+   "Home": "12-2",
+   "Non-Div I": "0-0",
+   "Prev": "19"
   },
   {
    "Rank": "17",
@@ -190,54 +190,43 @@
    "Neutral": "2-4",
    "Home": "9-1",
    "Non-Div I": "0-0",
-   "Prev": "15"
+   "Prev": "17"
   },
   {
    "Rank": "18",
-   "School": "Western Ky.",
-   "Record": "25-6",
-   "Conf": "CUSA",
-   "Road": "11-0",
-   "Neutral": "0-3",
-   "Home": "14-3",
+   "School": "Kansas",
+   "Record": "21-7",
+   "Conf": "Big 12",
+   "Road": "9-3",
+   "Neutral": "0-2",
+   "Home": "12-2",
+   "Non-Div I": "0-0",
+   "Prev": "13"
+  },
+  {
+   "Rank": "19",
+   "School": "Minnesota",
+   "Record": "18-9",
+   "Conf": "Big Ten",
+   "Road": "5-3",
+   "Neutral": "4-3",
+   "Home": "9-3",
    "Non-Div I": "0-0",
    "Prev": "20"
   },
   {
-   "Rank": "19",
-   "School": "Purdue",
-   "Record": "20-8",
-   "Conf": "Big Ten",
-   "Road": "4-5",
-   "Neutral": "4-1",
-   "Home": "12-2",
-   "Non-Div I": "0-0",
-   "Prev": "19"
-  },
-  {
    "Rank": "20",
-   "School": "Minnesota",
-   "Record": "17-9",
-   "Conf": "Big Ten",
-   "Road": "5-3",
-   "Neutral": "4-3",
-   "Home": "8-3",
+   "School": "Baylor",
+   "Record": "18-10",
+   "Conf": "Big 12",
+   "Road": "6-5",
+   "Neutral": "4-0",
+   "Home": "8-5",
    "Non-Div I": "0-0",
-   "Prev": "17"
+   "Prev": "16"
   },
   {
    "Rank": "21",
-   "School": "North Carolina",
-   "Record": "20-6",
-   "Conf": "ACC",
-   "Road": "7-6",
-   "Neutral": "1-0",
-   "Home": "12-0",
-   "Non-Div I": "0-0",
-   "Prev": "22"
-  },
-  {
-   "Rank": "22",
    "School": "Creighton",
    "Record": "21-9",
    "Conf": "Big East",
@@ -245,7 +234,18 @@
    "Neutral": "3-2",
    "Home": "11-4",
    "Non-Div I": "0-0",
-   "Prev": "26"
+   "Prev": "22"
+  },
+  {
+   "Rank": "22",
+   "School": "North Carolina",
+   "Record": "20-8",
+   "Conf": "ACC",
+   "Road": "7-7",
+   "Neutral": "1-0",
+   "Home": "12-1",
+   "Non-Div I": "0-0",
+   "Prev": "21"
   },
   {
    "Rank": "23",
@@ -267,10 +267,21 @@
    "Neutral": "3-1",
    "Home": "6-4",
    "Non-Div I": "0-0",
-   "Prev": "21"
+   "Prev": "24"
   },
   {
    "Rank": "25",
+   "School": "Colorado St.",
+   "Record": "25-3",
+   "Conf": "Pac-12",
+   "Road": "9-2",
+   "Neutral": "1-0",
+   "Home": "15-1",
+   "Non-Div I": "0-0",
+   "Prev": "26"
+  },
+  {
+   "Rank": "26",
    "School": "Indiana",
    "Record": "17-11",
    "Conf": "Big Ten",
@@ -278,18 +289,7 @@
    "Neutral": "4-2",
    "Home": "7-4",
    "Non-Div I": "0-0",
-   "Prev": "33"
-  },
-  {
-   "Rank": "26",
-   "School": "Colorado St.",
-   "Record": "23-3",
-   "Conf": "Pac-12",
-   "Road": "9-2",
-   "Neutral": "1-0",
-   "Home": "13-1",
-   "Non-Div I": "0-0",
-   "Prev": "27"
+   "Prev": "25"
   },
   {
    "Rank": "27",
@@ -300,10 +300,21 @@
    "Neutral": "2-1",
    "Home": "10-1",
    "Non-Div I": "0-0",
-   "Prev": "30"
+   "Prev": "27"
   },
   {
    "Rank": "28",
+   "School": "Stanford",
+   "Record": "20-10",
+   "Conf": "ACC",
+   "Road": "5-6",
+   "Neutral": "4-3",
+   "Home": "11-1",
+   "Non-Div I": "0-0",
+   "Prev": "33"
+  },
+  {
+   "Rank": "29",
    "School": "Missouri",
    "Record": "18-11",
    "Conf": "SEC",
@@ -311,10 +322,10 @@
    "Neutral": "1-2",
    "Home": "12-3",
    "Non-Div I": "0-0",
-   "Prev": "31"
+   "Prev": "28"
   },
   {
-   "Rank": "29",
+   "Rank": "30",
    "School": "Texas A&M",
    "Record": "16-12",
    "Conf": "SEC",
@@ -322,29 +333,18 @@
    "Neutral": "1-4",
    "Home": "12-2",
    "Non-Div I": "0-0",
-   "Prev": "25"
-  },
-  {
-   "Rank": "30",
-   "School": "Colorado",
-   "Record": "19-8",
-   "Conf": "Big 12",
-   "Road": "6-5",
-   "Neutral": "1-0",
-   "Home": "12-3",
-   "Non-Div I": "0-0",
-   "Prev": "32"
+   "Prev": "29"
   },
   {
    "Rank": "31",
-   "School": "LMU (CA)",
-   "Record": "24-3",
-   "Conf": "WCC",
-   "Road": "12-2",
-   "Neutral": "5-0",
-   "Home": "7-1",
+   "School": "Colorado",
+   "Record": "20-8",
+   "Conf": "Big 12",
+   "Road": "6-5",
+   "Neutral": "1-0",
+   "Home": "13-3",
    "Non-Div I": "0-0",
-   "Prev": "36"
+   "Prev": "30"
   },
   {
    "Rank": "32",
@@ -355,32 +355,10 @@
    "Neutral": "3-1",
    "Home": "8-5",
    "Non-Div I": "0-0",
-   "Prev": "28"
+   "Prev": "32"
   },
   {
    "Rank": "33",
-   "School": "Stanford",
-   "Record": "19-9",
-   "Conf": "ACC",
-   "Road": "4-6",
-   "Neutral": "4-3",
-   "Home": "11-0",
-   "Non-Div I": "0-0",
-   "Prev": "29"
-  },
-  {
-   "Rank": "34",
-   "School": "Washington",
-   "Record": "19-9",
-   "Conf": "Big Ten",
-   "Road": "5-5",
-   "Neutral": "4-1",
-   "Home": "10-3",
-   "Non-Div I": "0-0",
-   "Prev": "24"
-  },
-  {
-   "Rank": "35",
    "School": "Dayton",
    "Record": "25-8",
    "Conf": "Atlantic 10",
@@ -391,7 +369,18 @@
    "Prev": "35"
   },
   {
-   "Rank": "36",
+   "Rank": "34",
+   "School": "Washington",
+   "Record": "19-9",
+   "Conf": "Big Ten",
+   "Road": "5-5",
+   "Neutral": "4-1",
+   "Home": "10-3",
+   "Non-Div I": "0-0",
+   "Prev": "34"
+  },
+  {
+   "Rank": "35",
    "School": "Eastern Ky.",
    "Record": "28-2",
    "Conf": "UAC",
@@ -399,18 +388,29 @@
    "Neutral": "7-1",
    "Home": "12-0",
    "Non-Div I": "0-0",
-   "Prev": "34"
+   "Prev": "36"
+  },
+  {
+   "Rank": "36",
+   "School": "LMU (CA)",
+   "Record": "26-3",
+   "Conf": "WCC",
+   "Road": "12-2",
+   "Neutral": "5-0",
+   "Home": "9-1",
+   "Non-Div I": "0-0",
+   "Prev": "31"
   },
   {
    "Rank": "37",
    "School": "Hawaii",
-   "Record": "25-4",
+   "Record": "27-4",
    "Conf": "Mountain West",
    "Road": "7-1",
-   "Neutral": "2-1",
+   "Neutral": "4-1",
    "Home": "16-2",
    "Non-Div I": "0-0",
-   "Prev": "38"
+   "Prev": "37"
   },
   {
    "Rank": "38",
@@ -421,7 +421,7 @@
    "Neutral": "6-0",
    "Home": "10-3",
    "Non-Div I": "0-0",
-   "Prev": "48"
+   "Prev": "38"
   },
   {
    "Rank": "39",
@@ -432,21 +432,10 @@
    "Neutral": "2-0",
    "Home": "10-1",
    "Non-Div I": "0-0",
-   "Prev": "45"
-  },
-  {
-   "Rank": "40",
-   "School": "Pepperdine",
-   "Record": "21-6",
-   "Conf": "WCC",
-   "Road": "10-2",
-   "Neutral": "3-1",
-   "Home": "8-3",
-   "Non-Div I": "0-0",
    "Prev": "39"
   },
   {
-   "Rank": "41",
+   "Rank": "40",
    "School": "Wright St.",
    "Record": "22-6",
    "Conf": "Horizon",
@@ -454,32 +443,21 @@
    "Neutral": "3-1",
    "Home": "12-3",
    "Non-Div I": "0-0",
-   "Prev": "43"
+   "Prev": "41"
+  },
+  {
+   "Rank": "41",
+   "School": "Georgia",
+   "Record": "19-11",
+   "Conf": "SEC",
+   "Road": "5-4",
+   "Neutral": "6-2",
+   "Home": "8-5",
+   "Non-Div I": "0-0",
+   "Prev": "49"
   },
   {
    "Rank": "42",
-   "School": "Ball St.",
-   "Record": "20-8",
-   "Conf": "MAC",
-   "Road": "8-4",
-   "Neutral": "5-0",
-   "Home": "7-4",
-   "Non-Div I": "0-0",
-   "Prev": "37"
-  },
-  {
-   "Rank": "43",
-   "School": "Lipscomb",
-   "Record": "21-5",
-   "Conf": "ASUN",
-   "Road": "7-4",
-   "Neutral": "2-0",
-   "Home": "12-1",
-   "Non-Div I": "0-0",
-   "Prev": "44"
-  },
-  {
-   "Rank": "44",
    "School": "Michigan St.",
    "Record": "20-10",
    "Conf": "Big Ten",
@@ -487,29 +465,51 @@
    "Neutral": "5-1",
    "Home": "8-6",
    "Non-Div I": "0-0",
-   "Prev": "46"
+   "Prev": "44"
+  },
+  {
+   "Rank": "43",
+   "School": "Ball St.",
+   "Record": "20-8",
+   "Conf": "MAC",
+   "Road": "8-4",
+   "Neutral": "5-0",
+   "Home": "7-4",
+   "Non-Div I": "0-0",
+   "Prev": "42"
+  },
+  {
+   "Rank": "44",
+   "School": "Miami (FL)",
+   "Record": "18-11",
+   "Conf": "ACC",
+   "Road": "7-8",
+   "Neutral": "0-0",
+   "Home": "11-3",
+   "Non-Div I": "0-0",
+   "Prev": "54"
   },
   {
    "Rank": "45",
-   "School": "South Dakota",
-   "Record": "20-5",
-   "Conf": "Summit League",
-   "Road": "9-1",
-   "Neutral": "2-3",
-   "Home": "9-1",
+   "School": "Lipscomb",
+   "Record": "21-5",
+   "Conf": "ASUN",
+   "Road": "7-4",
+   "Neutral": "2-0",
+   "Home": "12-1",
    "Non-Div I": "0-0",
-   "Prev": "41"
+   "Prev": "43"
   },
   {
    "Rank": "46",
-   "School": "High Point",
-   "Record": "19-8",
-   "Conf": "Big South",
-   "Road": "7-5",
-   "Neutral": "4-2",
-   "Home": "8-1",
+   "School": "Pepperdine",
+   "Record": "23-6",
+   "Conf": "WCC",
+   "Road": "10-2",
+   "Neutral": "3-1",
+   "Home": "10-3",
    "Non-Div I": "0-0",
-   "Prev": "42"
+   "Prev": "40"
   },
   {
    "Rank": "47",
@@ -520,7 +520,7 @@
    "Neutral": "5-2",
    "Home": "12-2",
    "Non-Div I": "0-0",
-   "Prev": "51"
+   "Prev": "47"
   },
   {
    "Rank": "48",
@@ -531,29 +531,29 @@
    "Neutral": "5-4",
    "Home": "8-2",
    "Non-Div I": "0-0",
-   "Prev": "53"
+   "Prev": "48"
   },
   {
    "Rank": "49",
-   "School": "Georgia",
-   "Record": "18-10",
-   "Conf": "SEC",
-   "Road": "5-4",
-   "Neutral": "5-1",
-   "Home": "8-5",
+   "School": "South Dakota",
+   "Record": "21-6",
+   "Conf": "Summit League",
+   "Road": "9-2",
+   "Neutral": "3-3",
+   "Home": "9-1",
    "Non-Div I": "0-0",
-   "Prev": "56"
+   "Prev": "45"
   },
   {
    "Rank": "50",
-   "School": "Utah",
-   "Record": "16-11",
-   "Conf": "Big 12",
-   "Road": "7-4",
-   "Neutral": "3-0",
-   "Home": "6-7",
+   "School": "High Point",
+   "Record": "19-9",
+   "Conf": "Big South",
+   "Road": "7-6",
+   "Neutral": "4-2",
+   "Home": "8-1",
    "Non-Div I": "0-0",
-   "Prev": "40"
+   "Prev": "46"
   },
   {
    "Rank": "51",
@@ -564,7 +564,7 @@
    "Neutral": "7-1",
    "Home": "6-2",
    "Non-Div I": "0-0",
-   "Prev": "59"
+   "Prev": "51"
   },
   {
    "Rank": "52",
@@ -575,10 +575,21 @@
    "Neutral": "1-1",
    "Home": "13-2",
    "Non-Div I": "0-0",
-   "Prev": "57"
+   "Prev": "52"
   },
   {
    "Rank": "53",
+   "School": "San Diego",
+   "Record": "19-9",
+   "Conf": "WCC",
+   "Road": "9-2",
+   "Neutral": "2-2",
+   "Home": "8-5",
+   "Non-Div I": "0-0",
+   "Prev": "55"
+  },
+  {
+   "Rank": "54",
    "School": "DePaul",
    "Record": "19-9",
    "Conf": "Big East",
@@ -586,65 +597,43 @@
    "Neutral": "2-1",
    "Home": "11-5",
    "Non-Div I": "0-0",
-   "Prev": "47"
-  },
-  {
-   "Rank": "54",
-   "School": "Miami (FL)",
-   "Record": "16-11",
-   "Conf": "ACC",
-   "Road": "6-8",
-   "Neutral": "0-0",
-   "Home": "10-3",
-   "Non-Div I": "0-0",
-   "Prev": "52"
+   "Prev": "53"
   },
   {
    "Rank": "55",
-   "School": "San Diego",
-   "Record": "17-9",
-   "Conf": "WCC",
-   "Road": "7-2",
-   "Neutral": "2-2",
-   "Home": "8-5",
+   "School": "Utah Tech",
+   "Record": "27-4",
+   "Conf": "Big Sky",
+   "Road": "10-2",
+   "Neutral": "6-2",
+   "Home": "11-0",
    "Non-Div I": "0-0",
-   "Prev": "49"
+   "Prev": "60"
   },
   {
    "Rank": "56",
-   "School": "Long Beach St.",
-   "Record": "24-4",
-   "Conf": "Big West",
-   "Road": "11-2",
-   "Neutral": "2-0",
-   "Home": "11-2",
+   "School": "Utah",
+   "Record": "16-13",
+   "Conf": "Big 12",
+   "Road": "7-5",
+   "Neutral": "3-0",
+   "Home": "6-8",
    "Non-Div I": "0-0",
-   "Prev": "55"
+   "Prev": "50"
   },
   {
    "Rank": "57",
-   "School": "UNI",
-   "Record": "23-5",
-   "Conf": "MVC",
-   "Road": "9-2",
-   "Neutral": "3-3",
-   "Home": "11-0",
+   "School": "Long Beach St.",
+   "Record": "25-5",
+   "Conf": "Big West",
+   "Road": "11-3",
+   "Neutral": "3-0",
+   "Home": "11-2",
    "Non-Div I": "0-0",
-   "Prev": "58"
+   "Prev": "56"
   },
   {
    "Rank": "58",
-   "School": "Georgia Tech",
-   "Record": "18-11",
-   "Conf": "ACC",
-   "Road": "5-7",
-   "Neutral": "3-1",
-   "Home": "10-3",
-   "Non-Div I": "0-0",
-   "Prev": "54"
-  },
-  {
-   "Rank": "59",
    "School": "Michigan",
    "Record": "17-13",
    "Conf": "Big Ten",
@@ -652,18 +641,29 @@
    "Neutral": "2-2",
    "Home": "9-6",
    "Non-Div I": "0-0",
-   "Prev": "50"
+   "Prev": "59"
+  },
+  {
+   "Rank": "59",
+   "School": "South Dakota St.",
+   "Record": "17-10",
+   "Conf": "Summit League",
+   "Road": "6-3",
+   "Neutral": "1-4",
+   "Home": "10-3",
+   "Non-Div I": "0-0",
+   "Prev": "65"
   },
   {
    "Rank": "60",
-   "School": "Utah Tech",
-   "Record": "24-4",
-   "Conf": "Big Sky",
-   "Road": "10-2",
-   "Neutral": "3-2",
-   "Home": "11-0",
+   "School": "UNI",
+   "Record": "23-6",
+   "Conf": "MVC",
+   "Road": "9-2",
+   "Neutral": "3-3",
+   "Home": "11-1",
    "Non-Div I": "0-0",
-   "Prev": "65"
+   "Prev": "57"
   },
   {
    "Rank": "61",
@@ -674,10 +674,32 @@
    "Neutral": "2-1",
    "Home": "11-6",
    "Non-Div I": "0-0",
-   "Prev": "64"
+   "Prev": "61"
   },
   {
    "Rank": "62",
+   "School": "Cal Poly",
+   "Record": "23-7",
+   "Conf": "Big West",
+   "Road": "9-3",
+   "Neutral": "4-0",
+   "Home": "10-4",
+   "Non-Div I": "0-0",
+   "Prev": "72"
+  },
+  {
+   "Rank": "63",
+   "School": "Georgia Tech",
+   "Record": "18-13",
+   "Conf": "ACC",
+   "Road": "5-8",
+   "Neutral": "3-1",
+   "Home": "10-4",
+   "Non-Div I": "0-0",
+   "Prev": "58"
+  },
+  {
+   "Rank": "64",
    "School": "Harvard",
    "Record": "18-6",
    "Conf": "Ivy League",
@@ -688,18 +710,18 @@
    "Prev": "62"
   },
   {
-   "Rank": "63",
+   "Rank": "65",
    "School": "California",
-   "Record": "20-9",
+   "Record": "22-9",
    "Conf": "ACC",
-   "Road": "7-8",
+   "Road": "8-8",
    "Neutral": "3-0",
-   "Home": "10-1",
+   "Home": "11-1",
    "Non-Div I": "0-0",
-   "Prev": "60"
+   "Prev": "63"
   },
   {
-   "Rank": "64",
+   "Rank": "66",
    "School": "Lehigh",
    "Record": "21-5",
    "Conf": "Patriot",
@@ -707,21 +729,10 @@
    "Neutral": "3-1",
    "Home": "10-1",
    "Non-Div I": "0-0",
-   "Prev": "71"
+   "Prev": "64"
   },
   {
-   "Rank": "65",
-   "School": "South Dakota St.",
-   "Record": "15-10",
-   "Conf": "Summit League",
-   "Road": "6-3",
-   "Neutral": "1-4",
-   "Home": "8-3",
-   "Non-Div I": "0-0",
-   "Prev": "70"
-  },
-  {
-   "Rank": "66",
+   "Rank": "67",
    "School": "Missouri St.",
    "Record": "22-8",
    "Conf": "CUSA",
@@ -729,10 +740,10 @@
    "Neutral": "5-3",
    "Home": "10-1",
    "Non-Div I": "0-0",
-   "Prev": "67"
+   "Prev": "66"
   },
   {
-   "Rank": "66",
+   "Rank": "68",
    "School": "Hofstra",
    "Record": "20-6",
    "Conf": "CAA",
@@ -740,65 +751,10 @@
    "Neutral": "4-1",
    "Home": "9-1",
    "Non-Div I": "0-0",
-   "Prev": "78"
-  },
-  {
-   "Rank": "68",
-   "School": "Iowa St.",
-   "Record": "14-13",
-   "Conf": "Big 12",
-   "Road": "4-6",
-   "Neutral": "3-2",
-   "Home": "7-5",
-   "Non-Div I": "0-0",
-   "Prev": "73"
-  },
-  {
-   "Rank": "69",
-   "School": "Florida St.",
-   "Record": "15-14",
-   "Conf": "ACC",
-   "Road": "4-7",
-   "Neutral": "2-1",
-   "Home": "9-6",
-   "Non-Div I": "0-0",
-   "Prev": "63"
-  },
-  {
-   "Rank": "70",
-   "School": "Oklahoma",
-   "Record": "13-13",
-   "Conf": "SEC",
-   "Road": "5-6",
-   "Neutral": "3-1",
-   "Home": "5-6",
-   "Non-Div I": "0-0",
-   "Prev": "76"
-  },
-  {
-   "Rank": "71",
-   "School": "Col. of Charleston",
-   "Record": "23-5",
-   "Conf": "CAA",
-   "Road": "10-2",
-   "Neutral": "3-1",
-   "Home": "10-2",
-   "Non-Div I": "0-0",
-   "Prev": "68"
-  },
-  {
-   "Rank": "72",
-   "School": "Cal Poly",
-   "Record": "21-7",
-   "Conf": "Big West",
-   "Road": "9-3",
-   "Neutral": "4-0",
-   "Home": "8-4",
-   "Non-Div I": "0-0",
    "Prev": "66"
   },
   {
-   "Rank": "73",
+   "Rank": "69",
    "School": "Xavier",
    "Record": "17-11",
    "Conf": "Big East",
@@ -806,21 +762,54 @@
    "Neutral": "2-2",
    "Home": "10-3",
    "Non-Div I": "0-0",
-   "Prev": "74"
+   "Prev": "73"
+  },
+  {
+   "Rank": "70",
+   "School": "Col. of Charleston",
+   "Record": "23-5",
+   "Conf": "CAA",
+   "Road": "10-2",
+   "Neutral": "3-1",
+   "Home": "10-2",
+   "Non-Div I": "0-0",
+   "Prev": "71"
+  },
+  {
+   "Rank": "71",
+   "School": "Oklahoma",
+   "Record": "13-13",
+   "Conf": "SEC",
+   "Road": "5-6",
+   "Neutral": "3-1",
+   "Home": "5-6",
+   "Non-Div I": "0-0",
+   "Prev": "70"
+  },
+  {
+   "Rank": "72",
+   "School": "Florida St.",
+   "Record": "17-14",
+   "Conf": "ACC",
+   "Road": "5-7",
+   "Neutral": "2-1",
+   "Home": "10-6",
+   "Non-Div I": "0-0",
+   "Prev": "69"
+  },
+  {
+   "Rank": "73",
+   "School": "Iowa St.",
+   "Record": "15-14",
+   "Conf": "Big 12",
+   "Road": "4-7",
+   "Neutral": "3-2",
+   "Home": "8-5",
+   "Non-Div I": "0-0",
+   "Prev": "68"
   },
   {
    "Rank": "74",
-   "School": "Duke",
-   "Record": "17-11",
-   "Conf": "ACC",
-   "Road": "7-5",
-   "Neutral": "2-2",
-   "Home": "8-4",
-   "Non-Div I": "0-0",
-   "Prev": "75"
-  },
-  {
-   "Rank": "75",
    "School": "Mississippi St.",
    "Record": "17-10",
    "Conf": "SEC",
@@ -828,10 +817,10 @@
    "Neutral": "4-2",
    "Home": "7-2",
    "Non-Div I": "0-0",
-   "Prev": "77"
+   "Prev": "75"
   },
   {
-   "Rank": "76",
+   "Rank": "75",
    "School": "Southern California",
    "Record": "11-17",
    "Conf": "Big Ten",
@@ -839,10 +828,10 @@
    "Neutral": "1-2",
    "Home": "5-9",
    "Non-Div I": "0-0",
-   "Prev": "61"
+   "Prev": "76"
   },
   {
-   "Rank": "77",
+   "Rank": "76",
    "School": "Winthrop",
    "Record": "18-7",
    "Conf": "Big South",
@@ -850,16 +839,27 @@
    "Neutral": "0-3",
    "Home": "12-1",
    "Non-Div I": "0-0",
-   "Prev": "91"
+   "Prev": "77"
+  },
+  {
+   "Rank": "77",
+   "School": "Duke",
+   "Record": "19-11",
+   "Conf": "ACC",
+   "Road": "8-5",
+   "Neutral": "2-2",
+   "Home": "9-4",
+   "Non-Div I": "0-0",
+   "Prev": "74"
   },
   {
    "Rank": "78",
-   "School": "Cornell",
-   "Record": "17-8",
-   "Conf": "Ivy League",
-   "Road": "6-5",
-   "Neutral": "2-0",
-   "Home": "9-3",
+   "School": "Villanova",
+   "Record": "13-14",
+   "Conf": "Big East",
+   "Road": "3-9",
+   "Neutral": "3-2",
+   "Home": "7-3",
    "Non-Div I": "0-0",
    "Prev": "80"
   },
@@ -872,32 +872,21 @@
    "Neutral": "4-3",
    "Home": "7-2",
    "Non-Div I": "0-0",
-   "Prev": "88"
+   "Prev": "79"
   },
   {
    "Rank": "80",
-   "School": "Villanova",
-   "Record": "13-14",
-   "Conf": "Big East",
-   "Road": "3-9",
-   "Neutral": "3-2",
-   "Home": "7-3",
+   "School": "Cornell",
+   "Record": "17-8",
+   "Conf": "Ivy League",
+   "Road": "6-5",
+   "Neutral": "2-0",
+   "Home": "9-3",
    "Non-Div I": "0-0",
-   "Prev": "82"
+   "Prev": "78"
   },
   {
    "Rank": "81",
-   "School": "West Virginia",
-   "Record": "13-13",
-   "Conf": "Big 12",
-   "Road": "4-7",
-   "Neutral": "3-0",
-   "Home": "6-6",
-   "Non-Div I": "0-0",
-   "Prev": "69"
-  },
-  {
-   "Rank": "82",
    "School": "LSU",
    "Record": "13-14",
    "Conf": "SEC",
@@ -905,43 +894,21 @@
    "Neutral": "3-2",
    "Home": "7-4",
    "Non-Div I": "0-0",
-   "Prev": "90"
+   "Prev": "82"
   },
   {
-   "Rank": "83",
+   "Rank": "82",
    "School": "Kansas St.",
-   "Record": "13-11",
+   "Record": "14-12",
    "Conf": "Big 12",
-   "Road": "5-5",
+   "Road": "6-6",
    "Neutral": "1-0",
    "Home": "7-6",
    "Non-Div I": "0-0",
-   "Prev": "86"
+   "Prev": "83"
   },
   {
-   "Rank": "84",
-   "School": "Lindenwood",
-   "Record": "26-3",
-   "Conf": "OVC",
-   "Road": "11-2",
-   "Neutral": "6-1",
-   "Home": "9-0",
-   "Non-Div I": "0-0",
-   "Prev": "72"
-  },
-  {
-   "Rank": "85",
-   "School": "NC State",
-   "Record": "18-11",
-   "Conf": "ACC",
-   "Road": "5-7",
-   "Neutral": "2-1",
-   "Home": "11-3",
-   "Non-Div I": "0-0",
-   "Prev": "81"
-  },
-  {
-   "Rank": "86",
+   "Rank": "83",
    "School": "Liberty",
    "Record": "19-12",
    "Conf": "CUSA",
@@ -949,10 +916,10 @@
    "Neutral": "4-2",
    "Home": "9-3",
    "Non-Div I": "0-0",
-   "Prev": "92"
+   "Prev": "86"
   },
   {
-   "Rank": "87",
+   "Rank": "84",
    "School": "Miami (OH)",
    "Record": "20-9",
    "Conf": "MAC",
@@ -960,10 +927,10 @@
    "Neutral": "5-1",
    "Home": "9-3",
    "Non-Div I": "0-0",
-   "Prev": "85"
+   "Prev": "87"
   },
   {
-   "Rank": "88",
+   "Rank": "85",
    "School": "Western Mich.",
    "Record": "19-10",
    "Conf": "MAC",
@@ -971,10 +938,21 @@
    "Neutral": "3-1",
    "Home": "10-1",
    "Non-Div I": "0-0",
-   "Prev": "96"
+   "Prev": "88"
   },
   {
-   "Rank": "89",
+   "Rank": "86",
+   "School": "NC State",
+   "Record": "18-13",
+   "Conf": "ACC",
+   "Road": "5-8",
+   "Neutral": "2-1",
+   "Home": "11-4",
+   "Non-Div I": "0-0",
+   "Prev": "85"
+  },
+  {
+   "Rank": "87",
    "School": "FGCU",
    "Record": "14-12",
    "Conf": "ASUN",
@@ -985,7 +963,18 @@
    "Prev": "89"
   },
   {
-   "Rank": "90",
+   "Rank": "88",
+   "School": "Cincinnati",
+   "Record": "14-14",
+   "Conf": "Big 12",
+   "Road": "6-7",
+   "Neutral": "2-2",
+   "Home": "6-5",
+   "Non-Div I": "0-0",
+   "Prev": "95"
+  },
+  {
+   "Rank": "89",
    "School": "Tulane",
    "Record": "20-7",
    "Conf": "American",
@@ -993,10 +982,10 @@
    "Neutral": "3-2",
    "Home": "10-2",
    "Non-Div I": "0-0",
-   "Prev": "83"
+   "Prev": "90"
   },
   {
-   "Rank": "91",
+   "Rank": "90",
    "School": "Middle Tenn.",
    "Record": "18-11",
    "Conf": "CUSA",
@@ -1004,7 +993,18 @@
    "Neutral": "6-1",
    "Home": "8-3",
    "Non-Div I": "0-0",
-   "Prev": "79"
+   "Prev": "91"
+  },
+  {
+   "Rank": "91",
+   "School": "UCF",
+   "Record": "17-11",
+   "Conf": "Big 12",
+   "Road": "5-6",
+   "Neutral": "3-0",
+   "Home": "9-5",
+   "Non-Div I": "0-0",
+   "Prev": "96"
   },
   {
    "Rank": "92",
@@ -1015,10 +1015,21 @@
    "Neutral": "4-2",
    "Home": "6-5",
    "Non-Div I": "0-0",
-   "Prev": "84"
+   "Prev": "92"
   },
   {
    "Rank": "93",
+   "School": "Lindenwood",
+   "Record": "26-4",
+   "Conf": "OVC",
+   "Road": "11-2",
+   "Neutral": "6-1",
+   "Home": "9-1",
+   "Non-Div I": "0-0",
+   "Prev": "84"
+  },
+  {
+   "Rank": "94",
    "School": "UMBC",
    "Record": "17-6",
    "Conf": "America East",
@@ -1026,51 +1037,40 @@
    "Neutral": "1-0",
    "Home": "9-3",
    "Non-Div I": "0-0",
-   "Prev": "95"
-  },
-  {
-   "Rank": "94",
-   "School": "UC Davis",
-   "Record": "15-14",
-   "Conf": "Mountain West",
-   "Road": "8-5",
-   "Neutral": "1-3",
-   "Home": "6-6",
-   "Non-Div I": "0-0",
-   "Prev": "97"
+   "Prev": "93"
   },
   {
    "Rank": "95",
-   "School": "Cincinnati",
-   "Record": "12-14",
+   "School": "West Virginia",
+   "Record": "13-15",
    "Conf": "Big 12",
-   "Road": "6-7",
-   "Neutral": "2-2",
-   "Home": "4-5",
+   "Road": "4-7",
+   "Neutral": "3-0",
+   "Home": "6-8",
+   "Non-Div I": "0-0",
+   "Prev": "81"
+  },
+  {
+   "Rank": "96",
+   "School": "UC Davis",
+   "Record": "15-15",
+   "Conf": "Mountain West",
+   "Road": "8-5",
+   "Neutral": "1-4",
+   "Home": "6-6",
    "Non-Div I": "0-0",
    "Prev": "94"
   },
   {
-   "Rank": "96",
-   "School": "UCF",
-   "Record": "16-10",
-   "Conf": "Big 12",
-   "Road": "5-6",
-   "Neutral": "3-0",
-   "Home": "8-4",
-   "Non-Div I": "0-0",
-   "Prev": "87"
-  },
-  {
    "Rank": "97",
    "School": "Idaho St.",
-   "Record": "21-9",
+   "Record": "22-10",
    "Conf": "Big Sky",
    "Road": "8-4",
-   "Neutral": "4-2",
+   "Neutral": "5-3",
    "Home": "9-3",
    "Non-Div I": "0-0",
-   "Prev": "98"
+   "Prev": "97"
   },
   {
    "Rank": "98",
@@ -1081,10 +1081,32 @@
    "Neutral": "2-4",
    "Home": "8-4",
    "Non-Div I": "0-0",
-   "Prev": "100"
+   "Prev": "98"
   },
   {
    "Rank": "99",
+   "School": "San Diego St.",
+   "Record": "17-11",
+   "Conf": "Pac-12",
+   "Road": "7-6",
+   "Neutral": "4-2",
+   "Home": "6-3",
+   "Non-Div I": "0-0",
+   "Prev": "105"
+  },
+  {
+   "Rank": "100",
+   "School": "Southeast Mo. St.",
+   "Record": "24-8",
+   "Conf": "OVC",
+   "Road": "9-3",
+   "Neutral": "7-1",
+   "Home": "8-4",
+   "Non-Div I": "0-0",
+   "Prev": "104"
+  },
+  {
+   "Rank": "101",
    "School": "Wofford",
    "Record": "25-8",
    "Conf": "SoCon",
@@ -1095,7 +1117,7 @@
    "Prev": "99"
   },
   {
-   "Rank": "100",
+   "Rank": "102",
    "School": "Fairfield",
    "Record": "26-5",
    "Conf": "Metro",
@@ -1103,10 +1125,10 @@
    "Neutral": "4-2",
    "Home": "11-1",
    "Non-Div I": "0-0",
-   "Prev": "121"
+   "Prev": "100"
   },
   {
-   "Rank": "101",
+   "Rank": "103",
    "School": "South Fla.",
    "Record": "10-18",
    "Conf": "American",
@@ -1114,10 +1136,21 @@
    "Neutral": "2-3",
    "Home": "7-4",
    "Non-Div I": "0-0",
-   "Prev": "113"
+   "Prev": "101"
   },
   {
-   "Rank": "102",
+   "Rank": "104",
+   "School": "Fla. Atlantic",
+   "Record": "19-9",
+   "Conf": "American",
+   "Road": "6-4",
+   "Neutral": "1-3",
+   "Home": "12-2",
+   "Non-Div I": "0-0",
+   "Prev": "103"
+  },
+  {
+   "Rank": "105",
    "School": "Maryland",
    "Record": "14-15",
    "Conf": "Big Ten",
@@ -1128,84 +1161,29 @@
    "Prev": "102"
   },
   {
-   "Rank": "103",
-   "School": "Fla. Atlantic",
-   "Record": "19-9",
-   "Conf": "American",
-   "Road": "6-4",
-   "Neutral": "1-3",
-   "Home": "12-2",
-   "Non-Div I": "0-0",
-   "Prev": "93"
-  },
-  {
-   "Rank": "104",
-   "School": "Southeast Mo. St.",
-   "Record": "22-8",
-   "Conf": "OVC",
-   "Road": "9-3",
-   "Neutral": "5-1",
-   "Home": "8-4",
-   "Non-Div I": "0-0",
-   "Prev": "117"
-  },
-  {
-   "Rank": "105",
-   "School": "San Diego St.",
-   "Record": "16-10",
-   "Conf": "Pac-12",
-   "Road": "7-5",
-   "Neutral": "3-2",
-   "Home": "6-3",
-   "Non-Div I": "0-0",
-   "Prev": "110"
-  },
-  {
    "Rank": "106",
-   "School": "Rutgers",
-   "Record": "13-17",
-   "Conf": "Big Ten",
-   "Road": "4-7",
-   "Neutral": "3-3",
-   "Home": "6-7",
+   "School": "Grand Canyon",
+   "Record": "19-12",
+   "Conf": "Mountain West",
+   "Road": "6-6",
+   "Neutral": "4-3",
+   "Home": "9-3",
    "Non-Div I": "0-0",
-   "Prev": "101"
+   "Prev": "114"
   },
   {
    "Rank": "107",
-   "School": "North Texas",
-   "Record": "16-13",
-   "Conf": "American",
-   "Road": "5-6",
-   "Neutral": "4-2",
-   "Home": "7-5",
+   "School": "Weber St.",
+   "Record": "19-11",
+   "Conf": "Big Sky",
+   "Road": "8-5",
+   "Neutral": "1-2",
+   "Home": "10-4",
    "Non-Div I": "0-0",
-   "Prev": "123"
+   "Prev": "115"
   },
   {
    "Rank": "108",
-   "School": "Arkansas",
-   "Record": "13-14",
-   "Conf": "SEC",
-   "Road": "6-4",
-   "Neutral": "2-4",
-   "Home": "5-6",
-   "Non-Div I": "0-0",
-   "Prev": "105"
-  },
-  {
-   "Rank": "109",
-   "School": "Loyola Chicago",
-   "Record": "15-15",
-   "Conf": "Atlantic 10",
-   "Road": "6-6",
-   "Neutral": "0-3",
-   "Home": "9-6",
-   "Non-Div I": "0-0",
-   "Prev": "119"
-  },
-  {
-   "Rank": "110",
    "School": "North Florida",
    "Record": "17-11",
    "Conf": "ASUN",
@@ -1213,10 +1191,21 @@
    "Neutral": "7-1",
    "Home": "6-4",
    "Non-Div I": "0-0",
-   "Prev": "108"
+   "Prev": "110"
   },
   {
-   "Rank": "111",
+   "Rank": "109",
+   "School": "Northern Colo.",
+   "Record": "19-13",
+   "Conf": "Big Sky",
+   "Road": "5-7",
+   "Neutral": "4-3",
+   "Home": "10-3",
+   "Non-Div I": "0-0",
+   "Prev": "125"
+  },
+  {
+   "Rank": "110",
    "School": "Bradley",
    "Record": "17-13",
    "Conf": "MVC",
@@ -1227,7 +1216,62 @@
    "Prev": "111"
   },
   {
+   "Rank": "111",
+   "School": "Loyola Chicago",
+   "Record": "15-15",
+   "Conf": "Atlantic 10",
+   "Road": "6-6",
+   "Neutral": "0-3",
+   "Home": "9-6",
+   "Non-Div I": "0-0",
+   "Prev": "109"
+  },
+  {
    "Rank": "112",
+   "School": "Rutgers",
+   "Record": "13-17",
+   "Conf": "Big Ten",
+   "Road": "4-7",
+   "Neutral": "3-3",
+   "Home": "6-7",
+   "Non-Div I": "0-0",
+   "Prev": "106"
+  },
+  {
+   "Rank": "113",
+   "School": "North Texas",
+   "Record": "16-13",
+   "Conf": "American",
+   "Road": "5-6",
+   "Neutral": "4-2",
+   "Home": "7-5",
+   "Non-Div I": "0-0",
+   "Prev": "107"
+  },
+  {
+   "Rank": "114",
+   "School": "Belmont",
+   "Record": "17-12",
+   "Conf": "MVC",
+   "Road": "6-6",
+   "Neutral": "2-1",
+   "Home": "9-5",
+   "Non-Div I": "0-0",
+   "Prev": "127"
+  },
+  {
+   "Rank": "115",
+   "School": "Arkansas",
+   "Record": "13-14",
+   "Conf": "SEC",
+   "Road": "6-4",
+   "Neutral": "2-4",
+   "Home": "5-6",
+   "Non-Div I": "0-0",
+   "Prev": "108"
+  },
+  {
+   "Rank": "116",
    "School": "Ohio",
    "Record": "15-13",
    "Conf": "MAC",
@@ -1235,10 +1279,10 @@
    "Neutral": "3-2",
    "Home": "8-3",
    "Non-Div I": "0-0",
-   "Prev": "109"
+   "Prev": "112"
   },
   {
-   "Rank": "113",
+   "Rank": "117",
    "School": "James Madison",
    "Record": "12-15",
    "Conf": "Sun Belt",
@@ -1246,51 +1290,7 @@
    "Neutral": "0-4",
    "Home": "9-4",
    "Non-Div I": "0-0",
-   "Prev": "103"
-  },
-  {
-   "Rank": "114",
-   "School": "Grand Canyon",
-   "Record": "18-11",
-   "Conf": "Mountain West",
-   "Road": "6-6",
-   "Neutral": "3-2",
-   "Home": "9-3",
-   "Non-Div I": "0-0",
-   "Prev": "115"
-  },
-  {
-   "Rank": "115",
-   "School": "Weber St.",
-   "Record": "18-10",
-   "Conf": "Big Sky",
-   "Road": "8-5",
-   "Neutral": "0-1",
-   "Home": "10-4",
-   "Non-Div I": "0-0",
-   "Prev": "127"
-  },
-  {
-   "Rank": "116",
-   "School": "Houston",
-   "Record": "14-14",
-   "Conf": "Big 12",
-   "Road": "4-4",
-   "Neutral": "1-3",
-   "Home": "9-7",
-   "Non-Div I": "0-0",
-   "Prev": "112"
-  },
-  {
-   "Rank": "117",
-   "School": "Georgetown",
-   "Record": "13-14",
-   "Conf": "Big East",
-   "Road": "5-8",
-   "Neutral": "1-1",
-   "Home": "7-5",
-   "Non-Div I": "0-0",
-   "Prev": "116"
+   "Prev": "113"
   },
   {
    "Rank": "118",
@@ -1301,10 +1301,21 @@
    "Neutral": "2-1",
    "Home": "9-7",
    "Non-Div I": "0-0",
-   "Prev": "104"
+   "Prev": "118"
   },
   {
    "Rank": "119",
+   "School": "Georgetown",
+   "Record": "13-14",
+   "Conf": "Big East",
+   "Road": "5-8",
+   "Neutral": "1-1",
+   "Home": "7-5",
+   "Non-Div I": "0-0",
+   "Prev": "117"
+  },
+  {
+   "Rank": "120",
    "School": "App State",
    "Record": "19-12",
    "Conf": "Sun Belt",
@@ -1312,29 +1323,18 @@
    "Neutral": "3-5",
    "Home": "8-2",
    "Non-Div I": "0-0",
-   "Prev": "106"
-  },
-  {
-   "Rank": "120",
-   "School": "St. Thomas (MN)",
-   "Record": "13-11",
-   "Conf": "Summit League",
-   "Road": "5-5",
-   "Neutral": "1-2",
-   "Home": "7-4",
-   "Non-Div I": "0-0",
-   "Prev": "124"
+   "Prev": "119"
   },
   {
    "Rank": "121",
-   "School": "North Dakota St.",
-   "Record": "16-9",
-   "Conf": "Summit League",
-   "Road": "5-6",
-   "Neutral": "7-0",
-   "Home": "4-3",
+   "School": "Santa Clara",
+   "Record": "14-16",
+   "Conf": "WCC",
+   "Road": "8-5",
+   "Neutral": "1-4",
+   "Home": "5-7",
    "Non-Div I": "0-0",
-   "Prev": "126"
+   "Prev": "123"
   },
   {
    "Rank": "122",
@@ -1345,21 +1345,32 @@
    "Neutral": "0-1",
    "Home": "5-9",
    "Non-Div I": "0-0",
-   "Prev": "107"
+   "Prev": "122"
   },
   {
    "Rank": "123",
-   "School": "Santa Clara",
-   "Record": "13-15",
-   "Conf": "WCC",
-   "Road": "8-5",
-   "Neutral": "1-4",
-   "Home": "4-6",
+   "School": "St. Thomas (MN)",
+   "Record": "13-12",
+   "Conf": "Summit League",
+   "Road": "5-6",
+   "Neutral": "1-2",
+   "Home": "7-4",
    "Non-Div I": "0-0",
-   "Prev": "132"
+   "Prev": "120"
   },
   {
    "Rank": "124",
+   "School": "North Dakota St.",
+   "Record": "16-10",
+   "Conf": "Summit League",
+   "Road": "5-6",
+   "Neutral": "7-1",
+   "Home": "4-3",
+   "Non-Div I": "0-0",
+   "Prev": "121"
+  },
+  {
+   "Rank": "125",
    "School": "Temple",
    "Record": "18-11",
    "Conf": "American",
@@ -1367,18 +1378,7 @@
    "Neutral": "3-1",
    "Home": "10-2",
    "Non-Div I": "0-0",
-   "Prev": "118"
-  },
-  {
-   "Rank": "125",
-   "School": "Northern Colo.",
-   "Record": "17-12",
-   "Conf": "Big Sky",
-   "Road": "5-7",
-   "Neutral": "2-2",
-   "Home": "10-3",
-   "Non-Div I": "0-0",
-   "Prev": "144"
+   "Prev": "124"
   },
   {
    "Rank": "126",
@@ -1389,18 +1389,18 @@
    "Neutral": "4-0",
    "Home": "9-5",
    "Non-Div I": "0-0",
-   "Prev": "125"
+   "Prev": "126"
   },
   {
    "Rank": "127",
-   "School": "Belmont",
-   "Record": "16-12",
-   "Conf": "MVC",
-   "Road": "5-6",
-   "Neutral": "2-1",
-   "Home": "9-5",
+   "School": "North Ala.",
+   "Record": "21-9",
+   "Conf": "UAC",
+   "Road": "8-6",
+   "Neutral": "3-1",
+   "Home": "10-2",
    "Non-Div I": "0-0",
-   "Prev": "136"
+   "Prev": "129"
   },
   {
    "Rank": "128",
@@ -1411,18 +1411,18 @@
    "Neutral": "3-2",
    "Home": "7-6",
    "Non-Div I": "0-0",
-   "Prev": "142"
+   "Prev": "128"
   },
   {
    "Rank": "129",
-   "School": "North Ala.",
-   "Record": "21-9",
-   "Conf": "UAC",
-   "Road": "8-6",
-   "Neutral": "3-1",
-   "Home": "10-2",
+   "School": "Houston",
+   "Record": "14-15",
+   "Conf": "Big 12",
+   "Road": "4-5",
+   "Neutral": "1-3",
+   "Home": "9-7",
    "Non-Div I": "0-0",
-   "Prev": "120"
+   "Prev": "116"
   },
   {
    "Rank": "130",
@@ -1433,21 +1433,10 @@
    "Neutral": "3-1",
    "Home": "8-5",
    "Non-Div I": "0-0",
-   "Prev": "145"
+   "Prev": "130"
   },
   {
    "Rank": "131",
-   "School": "Northern Ariz.",
-   "Record": "19-11",
-   "Conf": "Big Sky",
-   "Road": "6-6",
-   "Neutral": "5-1",
-   "Home": "8-4",
-   "Non-Div I": "0-0",
-   "Prev": "128"
-  },
-  {
-   "Rank": "132",
    "School": "Campbell",
    "Record": "16-13",
    "Conf": "CAA",
@@ -1455,21 +1444,21 @@
    "Neutral": "3-2",
    "Home": "8-5",
    "Non-Div I": "0-0",
-   "Prev": "139"
+   "Prev": "132"
   },
   {
-   "Rank": "133",
+   "Rank": "132",
    "School": "Boise St.",
-   "Record": "15-13",
+   "Record": "15-14",
    "Conf": "Pac-12",
-   "Road": "6-4",
+   "Road": "6-5",
    "Neutral": "1-3",
    "Home": "8-6",
    "Non-Div I": "0-0",
-   "Prev": "114"
+   "Prev": "133"
   },
   {
-   "Rank": "134",
+   "Rank": "133",
    "School": "East Carolina",
    "Record": "17-12",
    "Conf": "American",
@@ -1477,10 +1466,10 @@
    "Neutral": "1-4",
    "Home": "10-4",
    "Non-Div I": "0-0",
-   "Prev": "130"
+   "Prev": "134"
   },
   {
-   "Rank": "135",
+   "Rank": "134",
    "School": "Army West Point",
    "Record": "14-12",
    "Conf": "Patriot",
@@ -1488,7 +1477,18 @@
    "Neutral": "3-1",
    "Home": "7-5",
    "Non-Div I": "0-0",
-   "Prev": "122"
+   "Prev": "135"
+  },
+  {
+   "Rank": "135",
+   "School": "Northern Ariz.",
+   "Record": "19-12",
+   "Conf": "Big Sky",
+   "Road": "6-6",
+   "Neutral": "5-2",
+   "Home": "8-4",
+   "Non-Div I": "0-0",
+   "Prev": "131"
   },
   {
    "Rank": "136",
@@ -1499,21 +1499,10 @@
    "Neutral": "4-3",
    "Home": "8-1",
    "Non-Div I": "0-0",
-   "Prev": "166"
+   "Prev": "136"
   },
   {
    "Rank": "137",
-   "School": "Oregon St.",
-   "Record": "16-11",
-   "Conf": "Pac-12",
-   "Road": "5-7",
-   "Neutral": "0-3",
-   "Home": "11-1",
-   "Non-Div I": "0-0",
-   "Prev": "168"
-  },
-  {
-   "Rank": "138",
    "School": "Towson",
    "Record": "18-11",
    "Conf": "CAA",
@@ -1521,54 +1510,10 @@
    "Neutral": "4-1",
    "Home": "9-3",
    "Non-Div I": "0-0",
-   "Prev": "188"
-  },
-  {
-   "Rank": "139",
-   "School": "Wake Forest",
-   "Record": "11-18",
-   "Conf": "ACC",
-   "Road": "1-10",
-   "Neutral": "2-0",
-   "Home": "8-8",
-   "Non-Div I": "0-0",
-   "Prev": "129"
-  },
-  {
-   "Rank": "140",
-   "School": "Providence",
-   "Record": "16-11",
-   "Conf": "Big East",
-   "Road": "4-6",
-   "Neutral": "4-1",
-   "Home": "8-4",
-   "Non-Div I": "0-0",
-   "Prev": "143"
-  },
-  {
-   "Rank": "141",
-   "School": "Wyoming",
-   "Record": "15-14",
-   "Conf": "Mountain West",
-   "Road": "6-5",
-   "Neutral": "3-1",
-   "Home": "6-8",
-   "Non-Div I": "0-0",
    "Prev": "138"
   },
   {
-   "Rank": "142",
-   "School": "Stony Brook",
-   "Record": "14-13",
-   "Conf": "CAA",
-   "Road": "6-7",
-   "Neutral": "5-1",
-   "Home": "3-5",
-   "Non-Div I": "0-0",
-   "Prev": "131"
-  },
-  {
-   "Rank": "143",
+   "Rank": "138",
    "School": "Marshall",
    "Record": "16-12",
    "Conf": "Sun Belt",
@@ -1576,32 +1521,21 @@
    "Neutral": "2-2",
    "Home": "8-4",
    "Non-Div I": "0-0",
-   "Prev": "134"
+   "Prev": "143"
   },
   {
-   "Rank": "144",
-   "School": "Saint Mary's (CA)",
-   "Record": "17-12",
-   "Conf": "WCC",
-   "Road": "7-3",
-   "Neutral": "2-2",
-   "Home": "8-7",
+   "Rank": "139",
+   "School": "Providence",
+   "Record": "16-11",
+   "Conf": "Big East",
+   "Road": "4-6",
+   "Neutral": "4-1",
+   "Home": "8-4",
    "Non-Div I": "0-0",
-   "Prev": "150"
+   "Prev": "140"
   },
   {
-   "Rank": "145",
-   "School": "UNC Greensboro",
-   "Record": "20-10",
-   "Conf": "SoCon",
-   "Road": "5-8",
-   "Neutral": "5-1",
-   "Home": "10-1",
-   "Non-Div I": "0-0",
-   "Prev": "135"
-  },
-  {
-   "Rank": "146",
+   "Rank": "140",
    "School": "Louisiana",
    "Record": "17-14",
    "Conf": "Sun Belt",
@@ -1609,21 +1543,21 @@
    "Neutral": "2-3",
    "Home": "9-5",
    "Non-Div I": "0-0",
-   "Prev": "158"
+   "Prev": "146"
   },
   {
-   "Rank": "147",
-   "School": "Colgate",
-   "Record": "14-14",
-   "Conf": "Patriot",
-   "Road": "4-7",
-   "Neutral": "1-1",
-   "Home": "9-6",
+   "Rank": "141",
+   "School": "Stony Brook",
+   "Record": "14-13",
+   "Conf": "CAA",
+   "Road": "6-7",
+   "Neutral": "5-1",
+   "Home": "3-5",
    "Non-Div I": "0-0",
-   "Prev": "153"
+   "Prev": "142"
   },
   {
-   "Rank": "148",
+   "Rank": "142",
    "School": "Sam Houston",
    "Record": "17-13",
    "Conf": "CUSA",
@@ -1631,21 +1565,32 @@
    "Neutral": "4-3",
    "Home": "8-4",
    "Non-Div I": "0-0",
-   "Prev": "137"
+   "Prev": "148"
   },
   {
-   "Rank": "149",
-   "School": "Abilene Christian",
-   "Record": "19-10",
-   "Conf": "UAC",
-   "Road": "8-5",
+   "Rank": "143",
+   "School": "Colgate",
+   "Record": "14-14",
+   "Conf": "Patriot",
+   "Road": "4-7",
    "Neutral": "1-1",
-   "Home": "10-4",
+   "Home": "9-6",
    "Non-Div I": "0-0",
-   "Prev": "140"
+   "Prev": "147"
   },
   {
-   "Rank": "150",
+   "Rank": "144",
+   "School": "UNC Greensboro",
+   "Record": "20-10",
+   "Conf": "SoCon",
+   "Road": "5-8",
+   "Neutral": "5-1",
+   "Home": "10-1",
+   "Non-Div I": "0-0",
+   "Prev": "145"
+  },
+  {
+   "Rank": "145",
    "School": "Troy",
    "Record": "15-12",
    "Conf": "Sun Belt",
@@ -1653,10 +1598,21 @@
    "Neutral": "1-2",
    "Home": "10-4",
    "Non-Div I": "0-0",
-   "Prev": "156"
+   "Prev": "150"
   },
   {
-   "Rank": "151",
+   "Rank": "146",
+   "School": "Abilene Christian",
+   "Record": "19-10",
+   "Conf": "UAC",
+   "Road": "8-5",
+   "Neutral": "1-1",
+   "Home": "10-4",
+   "Non-Div I": "0-0",
+   "Prev": "149"
+  },
+  {
+   "Rank": "147",
    "School": "FIU",
    "Record": "16-14",
    "Conf": "CUSA",
@@ -1664,7 +1620,51 @@
    "Neutral": "4-2",
    "Home": "6-5",
    "Non-Div I": "0-0",
-   "Prev": "152"
+   "Prev": "151"
+  },
+  {
+   "Rank": "148",
+   "School": "Saint Mary's (CA)",
+   "Record": "18-12",
+   "Conf": "WCC",
+   "Road": "8-3",
+   "Neutral": "2-2",
+   "Home": "8-7",
+   "Non-Div I": "0-0",
+   "Prev": "144"
+  },
+  {
+   "Rank": "149",
+   "School": "Wyoming",
+   "Record": "15-14",
+   "Conf": "Mountain West",
+   "Road": "6-5",
+   "Neutral": "3-1",
+   "Home": "6-8",
+   "Non-Div I": "0-0",
+   "Prev": "141"
+  },
+  {
+   "Rank": "150",
+   "School": "Oregon St.",
+   "Record": "16-12",
+   "Conf": "Pac-12",
+   "Road": "5-7",
+   "Neutral": "0-4",
+   "Home": "11-1",
+   "Non-Div I": "0-0",
+   "Prev": "137"
+  },
+  {
+   "Rank": "151",
+   "School": "South Alabama",
+   "Record": "13-17",
+   "Conf": "Sun Belt",
+   "Road": "3-8",
+   "Neutral": "3-2",
+   "Home": "7-7",
+   "Non-Div I": "0-0",
+   "Prev": "155"
   },
   {
    "Rank": "152",
@@ -1675,7 +1675,7 @@
    "Neutral": "2-0",
    "Home": "4-8",
    "Non-Div I": "0-0",
-   "Prev": "147"
+   "Prev": "152"
   },
   {
    "Rank": "153",
@@ -1686,7 +1686,7 @@
    "Neutral": "0-2",
    "Home": "5-7",
    "Non-Div I": "0-0",
-   "Prev": "133"
+   "Prev": "153"
   },
   {
    "Rank": "154",
@@ -1701,14 +1701,14 @@
   },
   {
    "Rank": "155",
-   "School": "South Alabama",
-   "Record": "13-17",
+   "School": "Coastal Carolina",
+   "Record": "12-15",
    "Conf": "Sun Belt",
-   "Road": "3-8",
-   "Neutral": "3-2",
-   "Home": "7-7",
+   "Road": "5-7",
+   "Neutral": "1-2",
+   "Home": "6-6",
    "Non-Div I": "0-0",
-   "Prev": "164"
+   "Prev": "158"
   },
   {
    "Rank": "156",
@@ -1719,7 +1719,7 @@
    "Neutral": "1-3",
    "Home": "6-8",
    "Non-Div I": "0-0",
-   "Prev": "146"
+   "Prev": "156"
   },
   {
    "Rank": "157",
@@ -1730,21 +1730,10 @@
    "Neutral": "2-1",
    "Home": "7-6",
    "Non-Div I": "0-0",
-   "Prev": "171"
+   "Prev": "157"
   },
   {
    "Rank": "158",
-   "School": "Coastal Carolina",
-   "Record": "12-15",
-   "Conf": "Sun Belt",
-   "Road": "5-7",
-   "Neutral": "1-2",
-   "Home": "6-6",
-   "Non-Div I": "0-0",
-   "Prev": "149"
-  },
-  {
-   "Rank": "159",
    "School": "Davidson",
    "Record": "15-14",
    "Conf": "Atlantic 10",
@@ -1752,32 +1741,10 @@
    "Neutral": "0-2",
    "Home": "8-5",
    "Non-Div I": "0-0",
-   "Prev": "157"
+   "Prev": "159"
   },
   {
-   "Rank": "160",
-   "School": "Wichita St.",
-   "Record": "7-20",
-   "Conf": "American",
-   "Road": "2-10",
-   "Neutral": "1-2",
-   "Home": "4-8",
-   "Non-Div I": "0-0",
-   "Prev": "165"
-  },
-  {
-   "Rank": "161",
-   "School": "SFA",
-   "Record": "20-11",
-   "Conf": "Southland",
-   "Road": "8-5",
-   "Neutral": "3-2",
-   "Home": "9-4",
-   "Non-Div I": "0-0",
-   "Prev": "160"
-  },
-  {
-   "Rank": "162",
+   "Rank": "159",
    "School": "Princeton",
    "Record": "10-13",
    "Conf": "Ivy League",
@@ -1785,7 +1752,40 @@
    "Neutral": "2-2",
    "Home": "4-4",
    "Non-Div I": "0-0",
-   "Prev": "155"
+   "Prev": "162"
+  },
+  {
+   "Rank": "160",
+   "School": "SFA",
+   "Record": "20-11",
+   "Conf": "Southland",
+   "Road": "8-5",
+   "Neutral": "3-2",
+   "Home": "9-4",
+   "Non-Div I": "0-0",
+   "Prev": "161"
+  },
+  {
+   "Rank": "161",
+   "School": "Wichita St.",
+   "Record": "7-20",
+   "Conf": "American",
+   "Road": "2-10",
+   "Neutral": "1-2",
+   "Home": "4-8",
+   "Non-Div I": "0-0",
+   "Prev": "160"
+  },
+  {
+   "Rank": "162",
+   "School": "UT Arlington",
+   "Record": "15-16",
+   "Conf": "UAC",
+   "Road": "4-7",
+   "Neutral": "6-3",
+   "Home": "5-6",
+   "Non-Div I": "0-0",
+   "Prev": "165"
   },
   {
    "Rank": "163",
@@ -1796,54 +1796,21 @@
    "Neutral": "4-1",
    "Home": "7-4",
    "Non-Div I": "0-0",
-   "Prev": "159"
-  },
-  {
-   "Rank": "164",
-   "School": "Notre Dame",
-   "Record": "7-20",
-   "Conf": "ACC",
-   "Road": "4-9",
-   "Neutral": "0-2",
-   "Home": "3-9",
-   "Non-Div I": "0-0",
    "Prev": "163"
   },
   {
+   "Rank": "164",
+   "School": "Wake Forest",
+   "Record": "12-19",
+   "Conf": "ACC",
+   "Road": "1-11",
+   "Neutral": "2-0",
+   "Home": "9-8",
+   "Non-Div I": "0-0",
+   "Prev": "139"
+  },
+  {
    "Rank": "165",
-   "School": "UT Arlington",
-   "Record": "15-16",
-   "Conf": "UAC",
-   "Road": "4-7",
-   "Neutral": "6-3",
-   "Home": "5-6",
-   "Non-Div I": "0-0",
-   "Prev": "192"
-  },
-  {
-   "Rank": "166",
-   "School": "Arizona",
-   "Record": "7-20",
-   "Conf": "Big 12",
-   "Road": "3-11",
-   "Neutral": "1-2",
-   "Home": "3-7",
-   "Non-Div I": "0-0",
-   "Prev": "161"
-  },
-  {
-   "Rank": "167",
-   "School": "UTEP",
-   "Record": "16-14",
-   "Conf": "Mountain West",
-   "Road": "6-7",
-   "Neutral": "3-1",
-   "Home": "7-6",
-   "Non-Div I": "0-0",
-   "Prev": "174"
-  },
-  {
-   "Rank": "168",
    "School": "West Florida",
    "Record": "13-8",
    "Conf": "ASUN",
@@ -1851,10 +1818,10 @@
    "Neutral": "4-1",
    "Home": "4-3",
    "Non-Div I": "3-1",
-   "Prev": "141"
+   "Prev": "168"
   },
   {
-   "Rank": "169",
+   "Rank": "166",
    "School": "George Mason",
    "Record": "18-14",
    "Conf": "Atlantic 10",
@@ -1862,10 +1829,10 @@
    "Neutral": "2-2",
    "Home": "8-4",
    "Non-Div I": "0-0",
-   "Prev": "170"
+   "Prev": "169"
   },
   {
-   "Rank": "170",
+   "Rank": "167",
    "School": "Penn",
    "Record": "13-11",
    "Conf": "Ivy League",
@@ -1873,7 +1840,40 @@
    "Neutral": "5-1",
    "Home": "5-3",
    "Non-Div I": "0-0",
-   "Prev": "162"
+   "Prev": "170"
+  },
+  {
+   "Rank": "168",
+   "School": "New Mexico",
+   "Record": "12-17",
+   "Conf": "Mountain West",
+   "Road": "4-8",
+   "Neutral": "1-5",
+   "Home": "7-4",
+   "Non-Div I": "0-0",
+   "Prev": "172"
+  },
+  {
+   "Rank": "169",
+   "School": "Notre Dame",
+   "Record": "8-21",
+   "Conf": "ACC",
+   "Road": "4-10",
+   "Neutral": "0-2",
+   "Home": "4-9",
+   "Non-Div I": "0-0",
+   "Prev": "164"
+  },
+  {
+   "Rank": "170",
+   "School": "UTEP",
+   "Record": "16-14",
+   "Conf": "Mountain West",
+   "Road": "6-7",
+   "Neutral": "3-1",
+   "Home": "7-6",
+   "Non-Div I": "0-0",
+   "Prev": "167"
   },
   {
    "Rank": "171",
@@ -1884,21 +1884,10 @@
    "Neutral": "5-1",
    "Home": "7-2",
    "Non-Div I": "0-0",
-   "Prev": "194"
+   "Prev": "171"
   },
   {
    "Rank": "172",
-   "School": "New Mexico",
-   "Record": "12-16",
-   "Conf": "Mountain West",
-   "Road": "4-8",
-   "Neutral": "1-4",
-   "Home": "7-4",
-   "Non-Div I": "0-0",
-   "Prev": "177"
-  },
-  {
-   "Rank": "173",
    "School": "Jacksonville",
    "Record": "13-17",
    "Conf": "ASUN",
@@ -1906,76 +1895,43 @@
    "Neutral": "5-3",
    "Home": "4-6",
    "Non-Div I": "0-0",
-   "Prev": "183"
-  },
-  {
-   "Rank": "174",
-   "School": "Denver",
-   "Record": "14-14",
-   "Conf": "WCC",
-   "Road": "3-7",
-   "Neutral": "3-2",
-   "Home": "8-5",
-   "Non-Div I": "0-0",
-   "Prev": "178"
-  },
-  {
-   "Rank": "175",
-   "School": "Montana St.",
-   "Record": "17-12",
-   "Conf": "Big Sky",
-   "Road": "8-4",
-   "Neutral": "4-2",
-   "Home": "5-6",
-   "Non-Div I": "0-0",
-   "Prev": "148"
-  },
-  {
-   "Rank": "176",
-   "School": "UC Santa Barbara",
-   "Record": "16-13",
-   "Conf": "Big West",
-   "Road": "6-8",
-   "Neutral": "2-2",
-   "Home": "8-3",
-   "Non-Div I": "0-0",
-   "Prev": "150"
-  },
-  {
-   "Rank": "177",
-   "School": "Boston College",
-   "Record": "13-16",
-   "Conf": "ACC",
-   "Road": "2-9",
-   "Neutral": "3-0",
-   "Home": "8-7",
-   "Non-Div I": "0-0",
-   "Prev": "169"
-  },
-  {
-   "Rank": "178",
-   "School": "UNLV",
-   "Record": "13-16",
-   "Conf": "Mountain West",
-   "Road": "4-7",
-   "Neutral": "1-5",
-   "Home": "8-4",
-   "Non-Div I": "0-0",
-   "Prev": "182"
-  },
-  {
-   "Rank": "179",
-   "School": "George Washington",
-   "Record": "15-16",
-   "Conf": "Atlantic 10",
-   "Road": "6-10",
-   "Neutral": "1-4",
-   "Home": "8-2",
-   "Non-Div I": "0-0",
    "Prev": "173"
   },
   {
-   "Rank": "180",
+   "Rank": "173",
+   "School": "Arizona",
+   "Record": "7-22",
+   "Conf": "Big 12",
+   "Road": "3-11",
+   "Neutral": "1-2",
+   "Home": "3-9",
+   "Non-Div I": "0-0",
+   "Prev": "166"
+  },
+  {
+   "Rank": "174",
+   "School": "UC San Diego",
+   "Record": "15-16",
+   "Conf": "Big West",
+   "Road": "7-8",
+   "Neutral": "4-3",
+   "Home": "4-5",
+   "Non-Div I": "0-0",
+   "Prev": "183"
+  },
+  {
+   "Rank": "175",
+   "School": "Denver",
+   "Record": "15-15",
+   "Conf": "WCC",
+   "Road": "4-8",
+   "Neutral": "3-2",
+   "Home": "8-5",
+   "Non-Div I": "0-0",
+   "Prev": "174"
+  },
+  {
+   "Rank": "176",
    "School": "Duquesne",
    "Record": "18-12",
    "Conf": "Atlantic 10",
@@ -1983,10 +1939,43 @@
    "Neutral": "3-1",
    "Home": "12-2",
    "Non-Div I": "0-0",
-   "Prev": "167"
+   "Prev": "180"
   },
   {
-   "Rank": "181",
+   "Rank": "177",
+   "School": "George Washington",
+   "Record": "15-16",
+   "Conf": "Atlantic 10",
+   "Road": "6-10",
+   "Neutral": "1-4",
+   "Home": "8-2",
+   "Non-Div I": "0-0",
+   "Prev": "179"
+  },
+  {
+   "Rank": "178",
+   "School": "Montana St.",
+   "Record": "17-13",
+   "Conf": "Big Sky",
+   "Road": "8-4",
+   "Neutral": "4-3",
+   "Home": "5-6",
+   "Non-Div I": "0-0",
+   "Prev": "175"
+  },
+  {
+   "Rank": "179",
+   "School": "UNLV",
+   "Record": "13-16",
+   "Conf": "Mountain West",
+   "Road": "4-7",
+   "Neutral": "1-5",
+   "Home": "8-4",
+   "Non-Div I": "0-0",
+   "Prev": "178"
+  },
+  {
+   "Rank": "180",
    "School": "Memphis",
    "Record": "10-16",
    "Conf": "American",
@@ -1994,10 +1983,10 @@
    "Neutral": "0-2",
    "Home": "8-6",
    "Non-Div I": "0-0",
-   "Prev": "176"
+   "Prev": "181"
   },
   {
-   "Rank": "182",
+   "Rank": "181",
    "School": "Illinois St.",
    "Record": "19-9",
    "Conf": "MVC",
@@ -2005,21 +1994,21 @@
    "Neutral": "3-0",
    "Home": "6-5",
    "Non-Div I": "0-0",
-   "Prev": "175"
+   "Prev": "182"
+  },
+  {
+   "Rank": "182",
+   "School": "UC Santa Barbara",
+   "Record": "16-14",
+   "Conf": "Big West",
+   "Road": "6-8",
+   "Neutral": "2-3",
+   "Home": "8-3",
+   "Non-Div I": "0-0",
+   "Prev": "176"
   },
   {
    "Rank": "183",
-   "School": "UC San Diego",
-   "Record": "14-15",
-   "Conf": "Big West",
-   "Road": "7-8",
-   "Neutral": "3-2",
-   "Home": "4-5",
-   "Non-Div I": "0-0",
-   "Prev": "193"
-  },
-  {
-   "Rank": "184",
    "School": "UNC Asheville",
    "Record": "16-14",
    "Conf": "Big South",
@@ -2027,10 +2016,10 @@
    "Neutral": "6-2",
    "Home": "5-7",
    "Non-Div I": "1-0",
-   "Prev": "172"
+   "Prev": "184"
   },
   {
-   "Rank": "185",
+   "Rank": "184",
    "School": "Binghamton",
    "Record": "14-11",
    "Conf": "America East",
@@ -2038,7 +2027,7 @@
    "Neutral": "3-3",
    "Home": "5-3",
    "Non-Div I": "0-0",
-   "Prev": "179"
+   "Prev": "185"
   },
   {
    "Rank": "185",
@@ -2049,10 +2038,10 @@
    "Neutral": "0-3",
    "Home": "6-5",
    "Non-Div I": "0-0",
-   "Prev": "181"
+   "Prev": "185"
   },
   {
-   "Rank": "187",
+   "Rank": "186",
    "School": "Kansas City",
    "Record": "12-15",
    "Conf": "Summit League",
@@ -2060,10 +2049,10 @@
    "Neutral": "4-1",
    "Home": "5-8",
    "Non-Div I": "0-0",
-   "Prev": "180"
+   "Prev": "187"
   },
   {
-   "Rank": "188",
+   "Rank": "187",
    "School": "Butler",
    "Record": "12-16",
    "Conf": "Big East",
@@ -2071,10 +2060,10 @@
    "Neutral": "1-1",
    "Home": "8-6",
    "Non-Div I": "0-0",
-   "Prev": "184"
+   "Prev": "188"
   },
   {
-   "Rank": "189",
+   "Rank": "188",
    "School": "Kennesaw St.",
    "Record": "13-16",
    "Conf": "CUSA",
@@ -2082,10 +2071,10 @@
    "Neutral": "3-4",
    "Home": "4-6",
    "Non-Div I": "0-0",
-   "Prev": "186"
+   "Prev": "189"
   },
   {
-   "Rank": "190",
+   "Rank": "189",
    "School": "Purdue Fort Wayne",
    "Record": "17-15",
    "Conf": "Horizon",
@@ -2093,10 +2082,10 @@
    "Neutral": "6-2",
    "Home": "8-3",
    "Non-Div I": "0-0",
-   "Prev": "202"
+   "Prev": "190"
   },
   {
-   "Rank": "191",
+   "Rank": "190",
    "School": "Brown",
    "Record": "7-15",
    "Conf": "Ivy League",
@@ -2104,10 +2093,10 @@
    "Neutral": "1-4",
    "Home": "4-3",
    "Non-Div I": "0-0",
-   "Prev": "189"
+   "Prev": "191"
   },
   {
-   "Rank": "192",
+   "Rank": "191",
    "School": "Furman",
    "Record": "18-15",
    "Conf": "SoCon",
@@ -2115,10 +2104,10 @@
    "Neutral": "6-3",
    "Home": "8-4",
    "Non-Div I": "0-0",
-   "Prev": "225"
+   "Prev": "192"
   },
   {
-   "Rank": "193",
+   "Rank": "192",
    "School": "Milwaukee",
    "Record": "13-17",
    "Conf": "Horizon",
@@ -2126,43 +2115,21 @@
    "Neutral": "3-3",
    "Home": "4-5",
    "Non-Div I": "0-0",
-   "Prev": "191"
+   "Prev": "193"
+  },
+  {
+   "Rank": "193",
+   "School": "Boston College",
+   "Record": "13-18",
+   "Conf": "ACC",
+   "Road": "2-10",
+   "Neutral": "3-0",
+   "Home": "8-8",
+   "Non-Div I": "0-0",
+   "Prev": "177"
   },
   {
    "Rank": "194",
-   "School": "Omaha",
-   "Record": "13-12",
-   "Conf": "Summit League",
-   "Road": "5-5",
-   "Neutral": "3-1",
-   "Home": "5-6",
-   "Non-Div I": "0-0",
-   "Prev": "195"
-  },
-  {
-   "Rank": "195",
-   "School": "San Francisco",
-   "Record": "14-15",
-   "Conf": "WCC",
-   "Road": "4-8",
-   "Neutral": "3-3",
-   "Home": "7-4",
-   "Non-Div I": "0-0",
-   "Prev": "190"
-  },
-  {
-   "Rank": "196",
-   "School": "Gardner-Webb",
-   "Record": "18-14",
-   "Conf": "Big South",
-   "Road": "4-9",
-   "Neutral": "6-2",
-   "Home": "8-3",
-   "Non-Div I": "0-0",
-   "Prev": "200"
-  },
-  {
-   "Rank": "197",
    "School": "ETSU",
    "Record": "15-16",
    "Conf": "SoCon",
@@ -2173,18 +2140,18 @@
    "Prev": "197"
   },
   {
-   "Rank": "198",
-   "School": "UConn",
-   "Record": "10-19",
-   "Conf": "Big East",
-   "Road": "1-9",
-   "Neutral": "1-3",
-   "Home": "8-7",
+   "Rank": "195",
+   "School": "Omaha",
+   "Record": "13-12",
+   "Conf": "Summit League",
+   "Road": "5-5",
+   "Neutral": "3-1",
+   "Home": "5-6",
    "Non-Div I": "0-0",
-   "Prev": "199"
+   "Prev": "194"
   },
   {
-   "Rank": "199",
+   "Rank": "196",
    "School": "LIU",
    "Record": "19-8",
    "Conf": "NEC",
@@ -2192,7 +2159,40 @@
    "Neutral": "2-2",
    "Home": "7-1",
    "Non-Div I": "0-0",
+   "Prev": "199"
+  },
+  {
+   "Rank": "197",
+   "School": "UConn",
+   "Record": "10-19",
+   "Conf": "Big East",
+   "Road": "1-9",
+   "Neutral": "1-3",
+   "Home": "8-7",
+   "Non-Div I": "0-0",
+   "Prev": "198"
+  },
+  {
+   "Rank": "198",
+   "School": "Gardner-Webb",
+   "Record": "18-14",
+   "Conf": "Big South",
+   "Road": "4-9",
+   "Neutral": "6-2",
+   "Home": "8-3",
+   "Non-Div I": "0-0",
    "Prev": "196"
+  },
+  {
+   "Rank": "199",
+   "School": "Sacramento St.",
+   "Record": "16-15",
+   "Conf": "Big West",
+   "Road": "6-7",
+   "Neutral": "2-4",
+   "Home": "8-4",
+   "Non-Div I": "0-0",
+   "Prev": "206"
   },
   {
    "Rank": "200",
@@ -2203,18 +2203,18 @@
    "Neutral": "5-3",
    "Home": "7-3",
    "Non-Div I": "0-0",
-   "Prev": "202"
+   "Prev": "200"
   },
   {
    "Rank": "201",
-   "School": "Air Force",
-   "Record": "12-17",
-   "Conf": "Mountain West",
-   "Road": "1-12",
-   "Neutral": "2-2",
-   "Home": "9-3",
+   "School": "Coppin St.",
+   "Record": "24-9",
+   "Conf": "MEAC",
+   "Road": "10-4",
+   "Neutral": "4-3",
+   "Home": "10-2",
    "Non-Div I": "0-0",
-   "Prev": "198"
+   "Prev": "205"
   },
   {
    "Rank": "202",
@@ -2225,10 +2225,32 @@
    "Neutral": "2-4",
    "Home": "8-4",
    "Non-Div I": "0-0",
-   "Prev": "187"
+   "Prev": "202"
   },
   {
    "Rank": "203",
+   "School": "San Francisco",
+   "Record": "14-17",
+   "Conf": "WCC",
+   "Road": "4-8",
+   "Neutral": "3-3",
+   "Home": "7-6",
+   "Non-Div I": "0-0",
+   "Prev": "195"
+  },
+  {
+   "Rank": "204",
+   "School": "Air Force",
+   "Record": "12-17",
+   "Conf": "Mountain West",
+   "Road": "1-12",
+   "Neutral": "2-2",
+   "Home": "9-3",
+   "Non-Div I": "0-0",
+   "Prev": "201"
+  },
+  {
+   "Rank": "205",
    "School": "N.C. A&T",
    "Record": "12-15",
    "Conf": "CAA",
@@ -2236,10 +2258,10 @@
    "Neutral": "3-1",
    "Home": "6-6",
    "Non-Div I": "0-0",
-   "Prev": "204"
+   "Prev": "203"
   },
   {
-   "Rank": "204",
+   "Rank": "206",
    "School": "UTRGV",
    "Record": "16-13",
    "Conf": "Southland",
@@ -2247,29 +2269,7 @@
    "Neutral": "4-5",
    "Home": "7-2",
    "Non-Div I": "0-0",
-   "Prev": "206"
-  },
-  {
-   "Rank": "205",
-   "School": "Coppin St.",
-   "Record": "24-9",
-   "Conf": "MEAC",
-   "Road": "10-4",
-   "Neutral": "4-3",
-   "Home": "10-2",
-   "Non-Div I": "0-0",
-   "Prev": "222"
-  },
-  {
-   "Rank": "206",
-   "School": "Sacramento St.",
-   "Record": "15-14",
-   "Conf": "Big West",
-   "Road": "6-6",
-   "Neutral": "1-4",
-   "Home": "8-4",
-   "Non-Div I": "0-0",
-   "Prev": "207"
+   "Prev": "204"
   },
   {
    "Rank": "207",
@@ -2280,7 +2280,7 @@
    "Neutral": "0-2",
    "Home": "4-7",
    "Non-Div I": "0-0",
-   "Prev": "205"
+   "Prev": "207"
   },
   {
    "Rank": "208",
@@ -2291,7 +2291,7 @@
    "Neutral": "3-5",
    "Home": "10-3",
    "Non-Div I": "0-0",
-   "Prev": "229"
+   "Prev": "208"
   },
   {
    "Rank": "209",
@@ -2302,18 +2302,18 @@
    "Neutral": "4-3",
    "Home": "5-3",
    "Non-Div I": "0-0",
-   "Prev": "226"
+   "Prev": "209"
   },
   {
    "Rank": "210",
-   "School": "Clemson",
-   "Record": "9-21",
-   "Conf": "ACC",
-   "Road": "0-11",
-   "Neutral": "0-0",
-   "Home": "9-10",
+   "School": "Southern Miss.",
+   "Record": "17-12",
+   "Conf": "Sun Belt",
+   "Road": "6-5",
+   "Neutral": "5-1",
+   "Home": "6-6",
    "Non-Div I": "0-0",
-   "Prev": "201"
+   "Prev": "213"
   },
   {
    "Rank": "211",
@@ -2324,10 +2324,21 @@
    "Neutral": "2-1",
    "Home": "8-4",
    "Non-Div I": "0-0",
-   "Prev": "210"
+   "Prev": "211"
   },
   {
    "Rank": "212",
+   "School": "Morehead St.",
+   "Record": "14-15",
+   "Conf": "OVC",
+   "Road": "7-5",
+   "Neutral": "4-2",
+   "Home": "3-8",
+   "Non-Div I": "0-0",
+   "Prev": "233"
+  },
+  {
+   "Rank": "213",
    "School": "Tarleton St.",
    "Record": "13-18",
    "Conf": "UAC",
@@ -2335,43 +2346,10 @@
    "Neutral": "3-3",
    "Home": "7-4",
    "Non-Div I": "0-0",
-   "Prev": "218"
-  },
-  {
-   "Rank": "213",
-   "School": "Southern Miss.",
-   "Record": "17-12",
-   "Conf": "Sun Belt",
-   "Road": "6-5",
-   "Neutral": "5-1",
-   "Home": "6-6",
-   "Non-Div I": "0-0",
-   "Prev": "219"
+   "Prev": "212"
   },
   {
    "Rank": "214",
-   "School": "CSUN",
-   "Record": "13-15",
-   "Conf": "Big West",
-   "Road": "4-8",
-   "Neutral": "1-2",
-   "Home": "8-5",
-   "Non-Div I": "0-0",
-   "Prev": "220"
-  },
-  {
-   "Rank": "215",
-   "School": "Portland St.",
-   "Record": "13-16",
-   "Conf": "Big Sky",
-   "Road": "4-11",
-   "Neutral": "3-1",
-   "Home": "6-4",
-   "Non-Div I": "0-0",
-   "Prev": "185"
-  },
-  {
-   "Rank": "216",
    "School": "Akron",
    "Record": "12-16",
    "Conf": "MAC",
@@ -2379,7 +2357,29 @@
    "Neutral": "0-3",
    "Home": "8-4",
    "Non-Div I": "0-0",
-   "Prev": "213"
+   "Prev": "216"
+  },
+  {
+   "Rank": "215",
+   "School": "CSUN",
+   "Record": "13-15",
+   "Conf": "Big West",
+   "Road": "4-8",
+   "Neutral": "1-2",
+   "Home": "8-5",
+   "Non-Div I": "0-0",
+   "Prev": "214"
+  },
+  {
+   "Rank": "216",
+   "School": "Georgia St.",
+   "Record": "12-16",
+   "Conf": "Sun Belt",
+   "Road": "2-9",
+   "Neutral": "3-4",
+   "Home": "7-3",
+   "Non-Div I": "0-0",
+   "Prev": "219"
   },
   {
    "Rank": "217",
@@ -2390,7 +2390,7 @@
    "Neutral": "2-2",
    "Home": "8-7",
    "Non-Div I": "0-0",
-   "Prev": "209"
+   "Prev": "217"
   },
   {
    "Rank": "218",
@@ -2401,21 +2401,10 @@
    "Neutral": "1-2",
    "Home": "8-6",
    "Non-Div I": "0-0",
-   "Prev": "212"
+   "Prev": "218"
   },
   {
    "Rank": "219",
-   "School": "Georgia St.",
-   "Record": "12-16",
-   "Conf": "Sun Belt",
-   "Road": "2-9",
-   "Neutral": "3-4",
-   "Home": "7-3",
-   "Non-Div I": "0-0",
-   "Prev": "214"
-  },
-  {
-   "Rank": "220",
    "School": "Mercer",
    "Record": "17-14",
    "Conf": "SoCon",
@@ -2423,21 +2412,21 @@
    "Neutral": "2-3",
    "Home": "8-3",
    "Non-Div I": "0-0",
-   "Prev": "211"
+   "Prev": "220"
+  },
+  {
+   "Rank": "220",
+   "School": "Portland St.",
+   "Record": "13-17",
+   "Conf": "Big Sky",
+   "Road": "4-11",
+   "Neutral": "3-2",
+   "Home": "6-4",
+   "Non-Div I": "0-0",
+   "Prev": "215"
   },
   {
    "Rank": "221",
-   "School": "UIC",
-   "Record": "11-18",
-   "Conf": "MVC",
-   "Road": "4-10",
-   "Neutral": "0-4",
-   "Home": "7-4",
-   "Non-Div I": "0-0",
-   "Prev": "216"
-  },
-  {
-   "Rank": "222",
    "School": "Little Rock",
    "Record": "12-16",
    "Conf": "UAC",
@@ -2445,18 +2434,29 @@
    "Neutral": "5-2",
    "Home": "1-7",
    "Non-Div I": "0-0",
-   "Prev": "224"
+   "Prev": "222"
+  },
+  {
+   "Rank": "222",
+   "School": "Central Ark.",
+   "Record": "9-18",
+   "Conf": "UAC",
+   "Road": "4-9",
+   "Neutral": "0-6",
+   "Home": "5-3",
+   "Non-Div I": "0-0",
+   "Prev": "225"
   },
   {
    "Rank": "223",
-   "School": "CSU Bakersfield",
-   "Record": "15-15",
-   "Conf": "Big West",
-   "Road": "7-7",
-   "Neutral": "1-4",
+   "School": "UIC",
+   "Record": "11-18",
+   "Conf": "MVC",
+   "Road": "4-10",
+   "Neutral": "0-4",
    "Home": "7-4",
    "Non-Div I": "0-0",
-   "Prev": "236"
+   "Prev": "221"
   },
   {
    "Rank": "224",
@@ -2467,18 +2467,18 @@
    "Neutral": "1-2",
    "Home": "5-7",
    "Non-Div I": "0-0",
-   "Prev": "217"
+   "Prev": "224"
   },
   {
    "Rank": "225",
-   "School": "Central Ark.",
-   "Record": "9-18",
-   "Conf": "UAC",
-   "Road": "4-9",
-   "Neutral": "0-6",
-   "Home": "5-3",
+   "School": "Eastern Ill.",
+   "Record": "11-18",
+   "Conf": "OVC",
+   "Road": "2-11",
+   "Neutral": "2-4",
+   "Home": "7-3",
    "Non-Div I": "0-0",
-   "Prev": "215"
+   "Prev": "227"
   },
   {
    "Rank": "226",
@@ -2489,43 +2489,32 @@
    "Neutral": "3-3",
    "Home": "11-3",
    "Non-Div I": "0-0",
-   "Prev": "232"
+   "Prev": "226"
   },
   {
    "Rank": "227",
-   "School": "Eastern Ill.",
-   "Record": "11-17",
-   "Conf": "OVC",
+   "School": "Virginia Tech",
+   "Record": "9-20",
+   "Conf": "ACC",
    "Road": "2-11",
-   "Neutral": "2-3",
-   "Home": "7-3",
+   "Neutral": "1-2",
+   "Home": "6-7",
    "Non-Div I": "0-0",
-   "Prev": "238"
+   "Prev": "229"
   },
   {
    "Rank": "228",
-   "School": "Texas Tech",
-   "Record": "8-20",
-   "Conf": "Big 12",
-   "Road": "0-10",
-   "Neutral": "4-1",
-   "Home": "4-9",
+   "School": "Clemson",
+   "Record": "9-23",
+   "Conf": "ACC",
+   "Road": "0-12",
+   "Neutral": "0-0",
+   "Home": "9-11",
    "Non-Div I": "0-0",
-   "Prev": "208"
+   "Prev": "210"
   },
   {
    "Rank": "229",
-   "School": "Virginia Tech",
-   "Record": "8-19",
-   "Conf": "ACC",
-   "Road": "2-10",
-   "Neutral": "1-2",
-   "Home": "5-7",
-   "Non-Div I": "0-0",
-   "Prev": "239"
-  },
-  {
-   "Rank": "230",
    "School": "Tennessee Tech",
    "Record": "13-18",
    "Conf": "SoCon",
@@ -2533,16 +2522,27 @@
    "Neutral": "1-5",
    "Home": "9-3",
    "Non-Div I": "0-0",
-   "Prev": "221"
+   "Prev": "230"
+  },
+  {
+   "Rank": "230",
+   "School": "Texas Tech",
+   "Record": "9-21",
+   "Conf": "Big 12",
+   "Road": "1-11",
+   "Neutral": "4-1",
+   "Home": "4-9",
+   "Non-Div I": "0-0",
+   "Prev": "228"
   },
   {
    "Rank": "231",
-   "School": "Presbyterian",
-   "Record": "10-19",
-   "Conf": "Big South",
-   "Road": "3-9",
-   "Neutral": "5-4",
-   "Home": "2-6",
+   "School": "CSU Bakersfield",
+   "Record": "15-16",
+   "Conf": "Big West",
+   "Road": "7-7",
+   "Neutral": "1-5",
+   "Home": "7-4",
    "Non-Div I": "0-0",
    "Prev": "223"
   },
@@ -2555,43 +2555,21 @@
    "Neutral": "0-0",
    "Home": "6-6",
    "Non-Div I": "0-0",
-   "Prev": "230"
+   "Prev": "232"
   },
   {
    "Rank": "233",
-   "School": "Morehead St.",
-   "Record": "13-14",
-   "Conf": "OVC",
-   "Road": "6-5",
-   "Neutral": "4-1",
-   "Home": "3-8",
+   "School": "Presbyterian",
+   "Record": "10-19",
+   "Conf": "Big South",
+   "Road": "3-9",
+   "Neutral": "5-4",
+   "Home": "2-6",
    "Non-Div I": "0-0",
-   "Prev": "247"
+   "Prev": "231"
   },
   {
    "Rank": "234",
-   "School": "Charleston So.",
-   "Record": "12-15",
-   "Conf": "Big South",
-   "Road": "3-8",
-   "Neutral": "4-2",
-   "Home": "5-5",
-   "Non-Div I": "0-0",
-   "Prev": "228"
-  },
-  {
-   "Rank": "235",
-   "School": "Samford",
-   "Record": "13-17",
-   "Conf": "SoCon",
-   "Road": "4-9",
-   "Neutral": "1-3",
-   "Home": "8-5",
-   "Non-Div I": "0-0",
-   "Prev": "242"
-  },
-  {
-   "Rank": "236",
    "School": "Youngstown St.",
    "Record": "14-14",
    "Conf": "Horizon",
@@ -2599,18 +2577,40 @@
    "Neutral": "1-4",
    "Home": "9-3",
    "Non-Div I": "0-0",
-   "Prev": "227"
+   "Prev": "236"
+  },
+  {
+   "Rank": "235",
+   "School": "Charleston So.",
+   "Record": "12-15",
+   "Conf": "Big South",
+   "Road": "3-8",
+   "Neutral": "4-2",
+   "Home": "5-5",
+   "Non-Div I": "0-0",
+   "Prev": "234"
+  },
+  {
+   "Rank": "236",
+   "School": "Samford",
+   "Record": "13-17",
+   "Conf": "SoCon",
+   "Road": "4-9",
+   "Neutral": "1-3",
+   "Home": "8-5",
+   "Non-Div I": "0-0",
+   "Prev": "235"
   },
   {
    "Rank": "237",
-   "School": "USC Upstate",
-   "Record": "11-14",
-   "Conf": "Big South",
-   "Road": "7-7",
-   "Neutral": "0-1",
-   "Home": "4-6",
+   "School": "Kent St.",
+   "Record": "11-16",
+   "Conf": "MAC",
+   "Road": "3-9",
+   "Neutral": "4-2",
+   "Home": "4-5",
    "Non-Div I": "0-0",
-   "Prev": "231"
+   "Prev": "239"
   },
   {
    "Rank": "238",
@@ -2621,32 +2621,21 @@
    "Neutral": "3-2",
    "Home": "5-5",
    "Non-Div I": "0-0",
-   "Prev": "233"
+   "Prev": "238"
   },
   {
    "Rank": "239",
-   "School": "Kent St.",
-   "Record": "11-16",
-   "Conf": "MAC",
-   "Road": "3-9",
-   "Neutral": "4-2",
-   "Home": "4-5",
+   "School": "USC Upstate",
+   "Record": "11-14",
+   "Conf": "Big South",
+   "Road": "7-7",
+   "Neutral": "0-1",
+   "Home": "4-6",
    "Non-Div I": "0-0",
-   "Prev": "234"
+   "Prev": "237"
   },
   {
    "Rank": "240",
-   "School": "Syracuse",
-   "Record": "7-20",
-   "Conf": "ACC",
-   "Road": "2-9",
-   "Neutral": "3-1",
-   "Home": "2-10",
-   "Non-Div I": "0-0",
-   "Prev": "235"
-  },
-  {
-   "Rank": "241",
    "School": "Columbia",
    "Record": "10-13",
    "Conf": "Ivy League",
@@ -2654,10 +2643,10 @@
    "Neutral": "2-2",
    "Home": "5-5",
    "Non-Div I": "0-0",
-   "Prev": "237"
+   "Prev": "241"
   },
   {
-   "Rank": "242",
+   "Rank": "241",
    "School": "Florida A&M",
    "Record": "22-10",
    "Conf": "SWAC",
@@ -2665,10 +2654,10 @@
    "Neutral": "5-5",
    "Home": "9-2",
    "Non-Div I": "0-0",
-   "Prev": "255"
+   "Prev": "242"
   },
   {
-   "Rank": "243",
+   "Rank": "242",
    "School": "UC Irvine",
    "Record": "11-18",
    "Conf": "Big West",
@@ -2676,7 +2665,18 @@
    "Neutral": "2-3",
    "Home": "3-9",
    "Non-Div I": "0-0",
-   "Prev": "253"
+   "Prev": "243"
+  },
+  {
+   "Rank": "243",
+   "School": "Virginia",
+   "Record": "7-22",
+   "Conf": "ACC",
+   "Road": "2-10",
+   "Neutral": "1-0",
+   "Home": "4-12",
+   "Non-Div I": "0-0",
+   "Prev": "245"
   },
   {
    "Rank": "244",
@@ -2687,21 +2687,10 @@
    "Neutral": "3-1",
    "Home": "7-8",
    "Non-Div I": "0-0",
-   "Prev": "243"
+   "Prev": "244"
   },
   {
    "Rank": "245",
-   "School": "Virginia",
-   "Record": "6-21",
-   "Conf": "ACC",
-   "Road": "2-9",
-   "Neutral": "1-0",
-   "Home": "3-12",
-   "Non-Div I": "0-0",
-   "Prev": "259"
-  },
-  {
-   "Rank": "246",
    "School": "Bellarmine",
    "Record": "11-14",
    "Conf": "ASUN",
@@ -2709,10 +2698,10 @@
    "Neutral": "3-2",
    "Home": "7-4",
    "Non-Div I": "0-0",
-   "Prev": "241"
+   "Prev": "246"
   },
   {
-   "Rank": "247",
+   "Rank": "246",
    "School": "UAB",
    "Record": "11-16",
    "Conf": "American",
@@ -2720,10 +2709,32 @@
    "Neutral": "4-3",
    "Home": "4-3",
    "Non-Div I": "0-0",
-   "Prev": "246"
+   "Prev": "247"
+  },
+  {
+   "Rank": "247",
+   "School": "Portland",
+   "Record": "11-16",
+   "Conf": "WCC",
+   "Road": "4-8",
+   "Neutral": "3-1",
+   "Home": "4-7",
+   "Non-Div I": "0-0",
+   "Prev": "254"
   },
   {
    "Rank": "248",
+   "School": "Syracuse",
+   "Record": "7-22",
+   "Conf": "ACC",
+   "Road": "2-10",
+   "Neutral": "3-1",
+   "Home": "2-11",
+   "Non-Div I": "0-0",
+   "Prev": "240"
+  },
+  {
+   "Rank": "249",
    "School": "Utah Valley",
    "Record": "9-21",
    "Conf": "Big West",
@@ -2731,10 +2742,10 @@
    "Neutral": "1-3",
    "Home": "5-8",
    "Non-Div I": "0-0",
-   "Prev": "240"
+   "Prev": "248"
   },
   {
-   "Rank": "249",
+   "Rank": "250",
    "School": "William & Mary",
    "Record": "10-15",
    "Conf": "CAA",
@@ -2742,43 +2753,10 @@
    "Neutral": "2-4",
    "Home": "2-6",
    "Non-Div I": "0-0",
-   "Prev": "250"
-  },
-  {
-   "Rank": "250",
-   "School": "Idaho",
-   "Record": "12-18",
-   "Conf": "Big Sky",
-   "Road": "3-10",
-   "Neutral": "7-1",
-   "Home": "2-7",
-   "Non-Div I": "0-0",
-   "Prev": "260"
+   "Prev": "249"
   },
   {
    "Rank": "251",
-   "School": "Texas St.",
-   "Record": "9-18",
-   "Conf": "Pac-12",
-   "Road": "2-9",
-   "Neutral": "2-4",
-   "Home": "5-5",
-   "Non-Div I": "0-0",
-   "Prev": "252"
-  },
-  {
-   "Rank": "252",
-   "School": "San Jose St.",
-   "Record": "9-20",
-   "Conf": "Mountain West",
-   "Road": "3-10",
-   "Neutral": "1-2",
-   "Home": "5-8",
-   "Non-Div I": "0-0",
-   "Prev": "245"
-  },
-  {
-   "Rank": "253",
    "School": "Queens (NC)",
    "Record": "9-19",
    "Conf": "ASUN",
@@ -2786,32 +2764,32 @@
    "Neutral": "0-4",
    "Home": "5-9",
    "Non-Div I": "0-0",
+   "Prev": "253"
+  },
+  {
+   "Rank": "252",
+   "School": "Texas St.",
+   "Record": "9-18",
+   "Conf": "Pac-12",
+   "Road": "2-9",
+   "Neutral": "2-4",
+   "Home": "5-5",
+   "Non-Div I": "0-0",
    "Prev": "251"
   },
   {
+   "Rank": "253",
+   "School": "Idaho",
+   "Record": "12-18",
+   "Conf": "Big Sky",
+   "Road": "3-10",
+   "Neutral": "7-1",
+   "Home": "2-7",
+   "Non-Div I": "0-0",
+   "Prev": "250"
+  },
+  {
    "Rank": "254",
-   "School": "Portland",
-   "Record": "11-14",
-   "Conf": "WCC",
-   "Road": "4-6",
-   "Neutral": "3-1",
-   "Home": "4-7",
-   "Non-Div I": "0-0",
-   "Prev": "248"
-  },
-  {
-   "Rank": "255",
-   "School": "Dartmouth",
-   "Record": "8-16",
-   "Conf": "Ivy League",
-   "Road": "2-9",
-   "Neutral": "1-1",
-   "Home": "5-6",
-   "Non-Div I": "0-0",
-   "Prev": "254"
-  },
-  {
-   "Rank": "256",
    "School": "Fordham",
    "Record": "11-20",
    "Conf": "Atlantic 10",
@@ -2819,7 +2797,29 @@
    "Neutral": "3-4",
    "Home": "4-7",
    "Non-Div I": "0-0",
-   "Prev": "257"
+   "Prev": "256"
+  },
+  {
+   "Rank": "255",
+   "School": "San Jose St.",
+   "Record": "9-20",
+   "Conf": "Mountain West",
+   "Road": "3-10",
+   "Neutral": "1-2",
+   "Home": "5-8",
+   "Non-Div I": "0-0",
+   "Prev": "252"
+  },
+  {
+   "Rank": "256",
+   "School": "Dartmouth",
+   "Record": "8-16",
+   "Conf": "Ivy League",
+   "Road": "2-9",
+   "Neutral": "1-1",
+   "Home": "5-6",
+   "Non-Div I": "0-0",
+   "Prev": "255"
   },
   {
    "Rank": "257",
@@ -2830,10 +2830,21 @@
    "Neutral": "4-1",
    "Home": "2-8",
    "Non-Div I": "0-0",
-   "Prev": "249"
+   "Prev": "257"
   },
   {
    "Rank": "258",
+   "School": "Delaware St.",
+   "Record": "18-11",
+   "Conf": "MEAC",
+   "Road": "6-5",
+   "Neutral": "5-3",
+   "Home": "7-3",
+   "Non-Div I": "1-0",
+   "Prev": "261"
+  },
+  {
+   "Rank": "259",
    "School": "Southern Ill.",
    "Record": "11-17",
    "Conf": "MVC",
@@ -2844,7 +2855,7 @@
    "Prev": "258"
   },
   {
-   "Rank": "259",
+   "Rank": "260",
    "School": "Southern Ind.",
    "Record": "14-15",
    "Conf": "OVC",
@@ -2852,10 +2863,10 @@
    "Neutral": "2-3",
    "Home": "8-5",
    "Non-Div I": "0-0",
-   "Prev": "244"
+   "Prev": "259"
   },
   {
-   "Rank": "260",
+   "Rank": "261",
    "School": "Oakland",
    "Record": "11-18",
    "Conf": "Horizon",
@@ -2863,18 +2874,7 @@
    "Neutral": "1-3",
    "Home": "6-7",
    "Non-Div I": "0-0",
-   "Prev": "256"
-  },
-  {
-   "Rank": "261",
-   "School": "Delaware St.",
-   "Record": "18-11",
-   "Conf": "MEAC",
-   "Road": "6-5",
-   "Neutral": "5-3",
-   "Home": "7-3",
-   "Non-Div I": "1-0",
-   "Prev": "270"
+   "Prev": "260"
   },
   {
    "Rank": "262",
@@ -2885,7 +2885,7 @@
    "Neutral": "2-4",
    "Home": "9-3",
    "Non-Div I": "0-0",
-   "Prev": "266"
+   "Prev": "262"
   },
   {
    "Rank": "263",
@@ -2896,7 +2896,7 @@
    "Neutral": "4-3",
    "Home": "4-6",
    "Non-Div I": "0-0",
-   "Prev": "261"
+   "Prev": "263"
   },
   {
    "Rank": "264",
@@ -2907,21 +2907,10 @@
    "Neutral": "3-1",
    "Home": "4-7",
    "Non-Div I": "0-0",
-   "Prev": "263"
+   "Prev": "264"
   },
   {
    "Rank": "265",
-   "School": "Fresno St.",
-   "Record": "8-18",
-   "Conf": "Pac-12",
-   "Road": "3-7",
-   "Neutral": "2-3",
-   "Home": "3-8",
-   "Non-Div I": "0-0",
-   "Prev": "268"
-  },
-  {
-   "Rank": "266",
    "School": "UAlbany",
    "Record": "7-15",
    "Conf": "America East",
@@ -2929,7 +2918,18 @@
    "Neutral": "2-5",
    "Home": "2-3",
    "Non-Div I": "0-0",
-   "Prev": "262"
+   "Prev": "266"
+  },
+  {
+   "Rank": "266",
+   "School": "Fresno St.",
+   "Record": "8-18",
+   "Conf": "Pac-12",
+   "Road": "3-7",
+   "Neutral": "2-3",
+   "Home": "3-8",
+   "Non-Div I": "0-0",
+   "Prev": "265"
   },
   {
    "Rank": "267",
@@ -2940,7 +2940,7 @@
    "Neutral": "5-1",
    "Home": "2-8",
    "Non-Div I": "0-0",
-   "Prev": "265"
+   "Prev": "267"
   },
   {
    "Rank": "268",
@@ -2951,32 +2951,10 @@
    "Neutral": "3-3",
    "Home": "5-5",
    "Non-Div I": "0-0",
-   "Prev": "274"
+   "Prev": "268"
   },
   {
    "Rank": "269",
-   "School": "East Texas A&M",
-   "Record": "13-17",
-   "Conf": "Southland",
-   "Road": "6-6",
-   "Neutral": "3-4",
-   "Home": "4-7",
-   "Non-Div I": "0-0",
-   "Prev": "272"
-  },
-  {
-   "Rank": "270",
-   "School": "A&M-Corpus Christi",
-   "Record": "10-18",
-   "Conf": "Southland",
-   "Road": "5-6",
-   "Neutral": "1-5",
-   "Home": "4-7",
-   "Non-Div I": "0-0",
-   "Prev": "273"
-  },
-  {
-   "Rank": "271",
    "School": "Bryant",
    "Record": "12-17",
    "Conf": "America East",
@@ -2987,7 +2965,7 @@
    "Prev": "271"
   },
   {
-   "Rank": "272",
+   "Rank": "270",
    "School": "Delaware",
    "Record": "8-18",
    "Conf": "CUSA",
@@ -2995,16 +2973,38 @@
    "Neutral": "2-2",
    "Home": "5-7",
    "Non-Div I": "0-0",
-   "Prev": "264"
+   "Prev": "272"
   },
   {
-   "Rank": "273",
+   "Rank": "271",
    "School": "McNeese",
    "Record": "13-15",
    "Conf": "Southland",
    "Road": "5-9",
    "Neutral": "0-4",
    "Home": "8-2",
+   "Non-Div I": "0-0",
+   "Prev": "273"
+  },
+  {
+   "Rank": "272",
+   "School": "A&M-Corpus Christi",
+   "Record": "10-18",
+   "Conf": "Southland",
+   "Road": "5-6",
+   "Neutral": "1-5",
+   "Home": "4-7",
+   "Non-Div I": "0-0",
+   "Prev": "270"
+  },
+  {
+   "Rank": "273",
+   "School": "East Texas A&M",
+   "Record": "13-17",
+   "Conf": "Southland",
+   "Road": "6-6",
+   "Neutral": "3-4",
+   "Home": "4-7",
    "Non-Div I": "0-0",
    "Prev": "269"
   },
@@ -3017,7 +3017,7 @@
    "Neutral": "3-4",
    "Home": "10-1",
    "Non-Div I": "1-0",
-   "Prev": "267"
+   "Prev": "274"
   },
   {
    "Rank": "275",
@@ -3028,7 +3028,7 @@
    "Neutral": "4-5",
    "Home": "5-6",
    "Non-Div I": "0-0",
-   "Prev": "277"
+   "Prev": "275"
   },
   {
    "Rank": "276",
@@ -3039,7 +3039,7 @@
    "Neutral": "3-4",
    "Home": "7-4",
    "Non-Div I": "0-0",
-   "Prev": "289"
+   "Prev": "276"
   },
   {
    "Rank": "277",
@@ -3050,32 +3050,21 @@
    "Neutral": "2-3",
    "Home": "2-6",
    "Non-Div I": "0-0",
-   "Prev": "275"
+   "Prev": "277"
   },
   {
    "Rank": "278",
-   "School": "Jackson St.",
-   "Record": "15-16",
-   "Conf": "SWAC",
+   "School": "Eastern Wash.",
+   "Record": "11-20",
+   "Conf": "Big Sky",
    "Road": "5-7",
-   "Neutral": "4-6",
-   "Home": "6-3",
+   "Neutral": "4-3",
+   "Home": "2-10",
    "Non-Div I": "0-0",
-   "Prev": "284"
+   "Prev": "281"
   },
   {
    "Rank": "279",
-   "School": "Quinnipiac",
-   "Record": "13-17",
-   "Conf": "Metro",
-   "Road": "7-7",
-   "Neutral": "1-6",
-   "Home": "5-4",
-   "Non-Div I": "0-0",
-   "Prev": "276"
-  },
-  {
-   "Rank": "280",
    "School": "Northeastern",
    "Record": "7-17",
    "Conf": "CAA",
@@ -3083,18 +3072,29 @@
    "Neutral": "1-2",
    "Home": "4-7",
    "Non-Div I": "0-0",
+   "Prev": "280"
+  },
+  {
+   "Rank": "280",
+   "School": "Quinnipiac",
+   "Record": "13-17",
+   "Conf": "Metro",
+   "Road": "7-7",
+   "Neutral": "1-6",
+   "Home": "5-4",
+   "Non-Div I": "0-0",
    "Prev": "279"
   },
   {
    "Rank": "281",
-   "School": "Eastern Wash.",
-   "Record": "11-19",
-   "Conf": "Big Sky",
+   "School": "Jackson St.",
+   "Record": "15-16",
+   "Conf": "SWAC",
    "Road": "5-7",
-   "Neutral": "4-2",
-   "Home": "2-10",
+   "Neutral": "4-6",
+   "Home": "6-3",
    "Non-Div I": "0-0",
-   "Prev": "281"
+   "Prev": "278"
   },
   {
    "Rank": "282",
@@ -3105,7 +3105,7 @@
    "Neutral": "0-3",
    "Home": "3-9",
    "Non-Div I": "0-0",
-   "Prev": "278"
+   "Prev": "282"
   },
   {
    "Rank": "283",
@@ -3116,7 +3116,7 @@
    "Neutral": "0-3",
    "Home": "3-8",
    "Non-Div I": "0-0",
-   "Prev": "280"
+   "Prev": "283"
   },
   {
    "Rank": "284",
@@ -3127,7 +3127,7 @@
    "Neutral": "3-1",
    "Home": "5-7",
    "Non-Div I": "0-0",
-   "Prev": "282"
+   "Prev": "284"
   },
   {
    "Rank": "285",
@@ -3138,10 +3138,21 @@
    "Neutral": "3-3",
    "Home": "2-7",
    "Non-Div I": "0-0",
-   "Prev": "283"
+   "Prev": "285"
   },
   {
    "Rank": "286",
+   "School": "Lafayette",
+   "Record": "7-19",
+   "Conf": "Patriot",
+   "Road": "1-9",
+   "Neutral": "1-1",
+   "Home": "5-9",
+   "Non-Div I": "0-0",
+   "Prev": "287"
+  },
+  {
+   "Rank": "287",
    "School": "Lamar University",
    "Record": "10-20",
    "Conf": "Southland",
@@ -3152,17 +3163,6 @@
    "Prev": "286"
   },
   {
-   "Rank": "287",
-   "School": "Lafayette",
-   "Record": "7-19",
-   "Conf": "Patriot",
-   "Road": "1-9",
-   "Neutral": "1-1",
-   "Home": "5-9",
-   "Non-Div I": "0-0",
-   "Prev": "285"
-  },
-  {
    "Rank": "288",
    "School": "Siena",
    "Record": "20-14",
@@ -3171,7 +3171,7 @@
    "Neutral": "2-3",
    "Home": "10-4",
    "Non-Div I": "0-0",
-   "Prev": "297"
+   "Prev": "288"
   },
   {
    "Rank": "289",
@@ -3182,7 +3182,7 @@
    "Neutral": "2-2",
    "Home": "5-7",
    "Non-Div I": "0-0",
-   "Prev": "291"
+   "Prev": "289"
   },
   {
    "Rank": "290",
@@ -3204,43 +3204,10 @@
    "Neutral": "1-5",
    "Home": "5-8",
    "Non-Div I": "0-0",
-   "Prev": "293"
+   "Prev": "291"
   },
   {
    "Rank": "292",
-   "School": "Prairie View",
-   "Record": "13-17",
-   "Conf": "SWAC",
-   "Road": "6-5",
-   "Neutral": "0-9",
-   "Home": "7-3",
-   "Non-Div I": "0-0",
-   "Prev": "287"
-  },
-  {
-   "Rank": "293",
-   "School": "Montana",
-   "Record": "9-20",
-   "Conf": "Big Sky",
-   "Road": "3-10",
-   "Neutral": "4-3",
-   "Home": "2-7",
-   "Non-Div I": "0-0",
-   "Prev": "303"
-  },
-  {
-   "Rank": "294",
-   "School": "Nevada",
-   "Record": "5-23",
-   "Conf": "Mountain West",
-   "Road": "1-12",
-   "Neutral": "1-3",
-   "Home": "3-8",
-   "Non-Div I": "0-0",
-   "Prev": "288"
-  },
-  {
-   "Rank": "295",
    "School": "Old Dominion",
    "Record": "7-20",
    "Conf": "Sun Belt",
@@ -3248,16 +3215,49 @@
    "Neutral": "0-3",
    "Home": "4-9",
    "Non-Div I": "0-0",
+   "Prev": "295"
+  },
+  {
+   "Rank": "293",
+   "School": "Prairie View",
+   "Record": "13-17",
+   "Conf": "SWAC",
+   "Road": "6-5",
+   "Neutral": "0-9",
+   "Home": "7-3",
+   "Non-Div I": "0-0",
    "Prev": "292"
   },
   {
-   "Rank": "296",
+   "Rank": "294",
+   "School": "Montana",
+   "Record": "9-20",
+   "Conf": "Big Sky",
+   "Road": "3-10",
+   "Neutral": "4-3",
+   "Home": "2-7",
+   "Non-Div I": "0-0",
+   "Prev": "293"
+  },
+  {
+   "Rank": "295",
    "School": "Oral Roberts",
    "Record": "6-19",
    "Conf": "Summit League",
    "Road": "2-8",
    "Neutral": "4-1",
    "Home": "0-10",
+   "Non-Div I": "0-0",
+   "Prev": "296"
+  },
+  {
+   "Rank": "296",
+   "School": "Nevada",
+   "Record": "5-23",
+   "Conf": "Mountain West",
+   "Road": "1-12",
+   "Neutral": "1-3",
+   "Home": "3-8",
    "Non-Div I": "0-0",
    "Prev": "294"
   },
@@ -3270,27 +3270,27 @@
    "Neutral": "6-3",
    "Home": "5-5",
    "Non-Div I": "0-0",
-   "Prev": "299"
+   "Prev": "297"
   },
   {
    "Rank": "298",
-   "School": "California Baptist",
-   "Record": "8-21",
-   "Conf": "Big West",
-   "Road": "3-10",
-   "Neutral": "2-2",
-   "Home": "3-9",
-   "Non-Div I": "0-0",
-   "Prev": "310"
-  },
-  {
-   "Rank": "299",
    "School": "Robert Morris",
    "Record": "7-20",
    "Conf": "Horizon",
    "Road": "3-8",
    "Neutral": "0-4",
    "Home": "4-8",
+   "Non-Div I": "0-0",
+   "Prev": "299"
+  },
+  {
+   "Rank": "299",
+   "School": "California Baptist",
+   "Record": "8-21",
+   "Conf": "Big West",
+   "Road": "3-10",
+   "Neutral": "2-2",
+   "Home": "3-9",
    "Non-Div I": "0-0",
    "Prev": "298"
   },
@@ -3303,7 +3303,7 @@
    "Neutral": "4-3",
    "Home": "3-9",
    "Non-Div I": "0-0",
-   "Prev": "295"
+   "Prev": "300"
   },
   {
    "Rank": "301",
@@ -3314,7 +3314,7 @@
    "Neutral": "4-2",
    "Home": "1-11",
    "Non-Div I": "0-0",
-   "Prev": "300"
+   "Prev": "301"
   },
   {
    "Rank": "302",
@@ -3325,7 +3325,7 @@
    "Neutral": "1-4",
    "Home": "5-4",
    "Non-Div I": "0-0",
-   "Prev": "301"
+   "Prev": "302"
   },
   {
    "Rank": "303",
@@ -3336,7 +3336,7 @@
    "Neutral": "3-5",
    "Home": "6-4",
    "Non-Div I": "0-0",
-   "Prev": "306"
+   "Prev": "303"
   },
   {
    "Rank": "304",
@@ -3347,10 +3347,21 @@
    "Neutral": "4-4",
    "Home": "3-6",
    "Non-Div I": "0-0",
-   "Prev": "296"
+   "Prev": "304"
   },
   {
    "Rank": "305",
+   "School": "UT Martin",
+   "Record": "12-16",
+   "Conf": "OVC",
+   "Road": "6-4",
+   "Neutral": "0-5",
+   "Home": "6-7",
+   "Non-Div I": "0-0",
+   "Prev": "306"
+  },
+  {
+   "Rank": "306",
    "School": "Gonzaga",
    "Record": "8-20",
    "Conf": "Pac-12",
@@ -3361,35 +3372,24 @@
    "Prev": "305"
   },
   {
-   "Rank": "306",
-   "School": "UT Martin",
-   "Record": "12-16",
-   "Conf": "OVC",
-   "Road": "6-4",
-   "Neutral": "0-5",
-   "Home": "6-7",
-   "Non-Div I": "0-0",
-   "Prev": "302"
-  },
-  {
    "Rank": "307",
-   "School": "Pacific",
-   "Record": "5-24",
-   "Conf": "WCC",
-   "Road": "1-13",
-   "Neutral": "4-3",
-   "Home": "0-8",
-   "Non-Div I": "0-0",
-   "Prev": "304"
-  },
-  {
-   "Rank": "308",
    "School": "Alabama St.",
    "Record": "10-20",
    "Conf": "SWAC",
    "Road": "3-11",
    "Neutral": "0-5",
    "Home": "7-4",
+   "Non-Div I": "0-0",
+   "Prev": "308"
+  },
+  {
+   "Rank": "308",
+   "School": "Pacific",
+   "Record": "5-25",
+   "Conf": "WCC",
+   "Road": "1-13",
+   "Neutral": "4-3",
+   "Home": "0-9",
    "Non-Div I": "0-0",
    "Prev": "307"
   },
@@ -3402,7 +3402,7 @@
    "Neutral": "0-7",
    "Home": "8-3",
    "Non-Div I": "0-0",
-   "Prev": "317"
+   "Prev": "309"
   },
   {
    "Rank": "310",
@@ -3413,7 +3413,7 @@
    "Neutral": "2-4",
    "Home": "8-4",
    "Non-Div I": "0-0",
-   "Prev": "309"
+   "Prev": "310"
   },
   {
    "Rank": "311",
@@ -3424,7 +3424,7 @@
    "Neutral": "1-7",
    "Home": "2-6",
    "Non-Div I": "0-0",
-   "Prev": "308"
+   "Prev": "311"
   },
   {
    "Rank": "312",
@@ -3439,23 +3439,23 @@
   },
   {
    "Rank": "313",
-   "School": "Western Ill.",
-   "Record": "3-24",
-   "Conf": "OVC",
-   "Road": "2-12",
-   "Neutral": "0-5",
-   "Home": "1-7",
-   "Non-Div I": "0-0",
-   "Prev": "323"
-  },
-  {
-   "Rank": "314",
    "School": "Jacksonville St.",
    "Record": "3-25",
    "Conf": "CUSA",
    "Road": "0-10",
    "Neutral": "2-5",
    "Home": "1-10",
+   "Non-Div I": "0-0",
+   "Prev": "314"
+  },
+  {
+   "Rank": "314",
+   "School": "Western Ill.",
+   "Record": "3-24",
+   "Conf": "OVC",
+   "Road": "2-12",
+   "Neutral": "0-5",
+   "Home": "1-7",
    "Non-Div I": "0-0",
    "Prev": "313"
   },
@@ -3468,7 +3468,7 @@
    "Neutral": "2-3",
    "Home": "6-4",
    "Non-Div I": "0-0",
-   "Prev": "311"
+   "Prev": "315"
   },
   {
    "Rank": "316",
@@ -3479,21 +3479,10 @@
    "Neutral": "2-2",
    "Home": "1-10",
    "Non-Div I": "0-0",
-   "Prev": "315"
+   "Prev": "316"
   },
   {
    "Rank": "317",
-   "School": "Central Mich.",
-   "Record": "0-29",
-   "Conf": "MAC",
-   "Road": "0-12",
-   "Neutral": "0-5",
-   "Home": "0-12",
-   "Non-Div I": "0-0",
-   "Prev": "314"
-  },
-  {
-   "Rank": "318",
    "School": "Central Conn. St.",
    "Record": "10-18",
    "Conf": "NEC",
@@ -3504,6 +3493,17 @@
    "Prev": "318"
   },
   {
+   "Rank": "318",
+   "School": "Central Mich.",
+   "Record": "0-29",
+   "Conf": "MAC",
+   "Road": "0-12",
+   "Neutral": "0-5",
+   "Home": "0-12",
+   "Non-Div I": "0-0",
+   "Prev": "317"
+  },
+  {
    "Rank": "319",
    "School": "Louisiana Tech",
    "Record": "9-22",
@@ -3512,18 +3512,18 @@
    "Neutral": "2-2",
    "Home": "6-9",
    "Non-Div I": "0-0",
-   "Prev": "316"
+   "Prev": "319"
   },
   {
    "Rank": "320",
-   "School": "Texas Southern",
-   "Record": "12-19",
-   "Conf": "SWAC",
-   "Road": "4-8",
-   "Neutral": "3-5",
-   "Home": "5-6",
+   "School": "Seattle U",
+   "Record": "5-23",
+   "Conf": "WCC",
+   "Road": "1-10",
+   "Neutral": "0-4",
+   "Home": "4-9",
    "Non-Div I": "0-0",
-   "Prev": "326"
+   "Prev": "325"
   },
   {
    "Rank": "321",
@@ -3534,18 +3534,18 @@
    "Neutral": "1-1",
    "Home": "3-11",
    "Non-Div I": "0-0",
-   "Prev": "320"
+   "Prev": "321"
   },
   {
    "Rank": "322",
-   "School": "Houston Christian",
-   "Record": "6-22",
-   "Conf": "Southland",
-   "Road": "2-11",
-   "Neutral": "1-5",
-   "Home": "3-6",
+   "School": "Texas Southern",
+   "Record": "12-19",
+   "Conf": "SWAC",
+   "Road": "4-8",
+   "Neutral": "3-5",
+   "Home": "5-6",
    "Non-Div I": "0-0",
-   "Prev": "321"
+   "Prev": "320"
   },
   {
    "Rank": "323",
@@ -3556,10 +3556,21 @@
    "Neutral": "1-5",
    "Home": "4-7",
    "Non-Div I": "1-0",
-   "Prev": "319"
+   "Prev": "323"
   },
   {
    "Rank": "324",
+   "School": "Houston Christian",
+   "Record": "6-22",
+   "Conf": "Southland",
+   "Road": "2-11",
+   "Neutral": "1-5",
+   "Home": "3-6",
+   "Non-Div I": "0-0",
+   "Prev": "322"
+  },
+  {
+   "Rank": "325",
    "School": "Hampton",
    "Record": "2-24",
    "Conf": "CAA",
@@ -3567,18 +3578,7 @@
    "Neutral": "2-4",
    "Home": "0-9",
    "Non-Div I": "0-0",
-   "Prev": "322"
-  },
-  {
-   "Rank": "325",
-   "School": "Seattle U",
-   "Record": "5-21",
-   "Conf": "WCC",
-   "Road": "1-8",
-   "Neutral": "0-4",
-   "Home": "4-9",
-   "Non-Div I": "0-0",
-   "Prev": "325"
+   "Prev": "324"
   },
   {
    "Rank": "326",
@@ -3589,7 +3589,7 @@
    "Neutral": "2-2",
    "Home": "4-8",
    "Non-Div I": "0-0",
-   "Prev": "324"
+   "Prev": "326"
   },
   {
    "Rank": "327",
@@ -3633,7 +3633,7 @@
    "Neutral": "2-4",
    "Home": "0-9",
    "Non-Div I": "0-0",
-   "Prev": "331"
+   "Prev": "330"
   },
   {
    "Rank": "331",
@@ -3644,27 +3644,27 @@
    "Neutral": "2-5",
    "Home": "2-10",
    "Non-Div I": "0-0",
-   "Prev": "330"
+   "Prev": "331"
   },
   {
    "Rank": "332",
-   "School": "Southern Utah",
-   "Record": "2-26",
-   "Conf": "Big Sky",
-   "Road": "0-12",
-   "Neutral": "1-5",
-   "Home": "1-9",
-   "Non-Div I": "0-0",
-   "Prev": "336"
-  },
-  {
-   "Rank": "333",
    "School": "Saint Peter's",
    "Record": "6-25",
    "Conf": "Metro",
    "Road": "2-14",
    "Neutral": "0-4",
    "Home": "4-7",
+   "Non-Div I": "0-0",
+   "Prev": "333"
+  },
+  {
+   "Rank": "333",
+   "School": "Southern Utah",
+   "Record": "2-26",
+   "Conf": "Big Sky",
+   "Road": "0-12",
+   "Neutral": "1-5",
+   "Home": "1-9",
    "Non-Div I": "0-0",
    "Prev": "332"
   },
@@ -3688,7 +3688,7 @@
    "Neutral": "0-3",
    "Home": "4-10",
    "Non-Div I": "0-0",
-   "Prev": "333"
+   "Prev": "335"
   },
   {
    "Rank": "336",
@@ -3699,7 +3699,7 @@
    "Neutral": "0-6",
    "Home": "1-10",
    "Non-Div I": "0-0",
-   "Prev": "335"
+   "Prev": "336"
   },
   {
    "Rank": "337",
@@ -3714,23 +3714,23 @@
   },
   {
    "Rank": "338",
-   "School": "LSU New Orleans",
-   "Record": "3-26",
-   "Conf": "Southland",
-   "Road": "1-10",
-   "Neutral": "0-4",
-   "Home": "2-12",
-   "Non-Div I": "0-0",
-   "Prev": "340"
-  },
-  {
-   "Rank": "339",
    "School": "Niagara",
    "Record": "2-24",
    "Conf": "Metro",
    "Road": "0-11",
    "Neutral": "0-4",
    "Home": "2-9",
+   "Non-Div I": "0-0",
+   "Prev": "339"
+  },
+  {
+   "Rank": "339",
+   "School": "LSU New Orleans",
+   "Record": "3-26",
+   "Conf": "Southland",
+   "Road": "1-10",
+   "Neutral": "0-4",
+   "Home": "2-12",
    "Non-Div I": "0-0",
    "Prev": "338"
   },
@@ -3743,21 +3743,10 @@
    "Neutral": "0-4",
    "Home": "0-10",
    "Non-Div I": "0-0",
-   "Prev": "339"
+   "Prev": "340"
   },
   {
    "Rank": "341",
-   "School": "Southern U.",
-   "Record": "7-20",
-   "Conf": "SWAC",
-   "Road": "3-10",
-   "Neutral": "0-6",
-   "Home": "4-4",
-   "Non-Div I": "2-0",
-   "Prev": "341"
-  },
-  {
-   "Rank": "342",
    "School": "UMES",
    "Record": "2-24",
    "Conf": "MEAC",
@@ -3768,18 +3757,18 @@
    "Prev": "342"
   },
   {
-   "Rank": "343",
-   "School": "Alcorn",
-   "Record": "5-20",
+   "Rank": "342",
+   "School": "Southern U.",
+   "Record": "7-20",
    "Conf": "SWAC",
-   "Road": "2-12",
-   "Neutral": "0-3",
-   "Home": "3-5",
-   "Non-Div I": "0-1",
-   "Prev": "343"
+   "Road": "3-10",
+   "Neutral": "0-6",
+   "Home": "4-4",
+   "Non-Div I": "2-0",
+   "Prev": "341"
   },
   {
-   "Rank": "344",
+   "Rank": "343",
    "School": "South Carolina St.",
    "Record": "2-24",
    "Conf": "MEAC",
@@ -3788,6 +3777,17 @@
    "Home": "1-8",
    "Non-Div I": "4-1",
    "Prev": "344"
+  },
+  {
+   "Rank": "344",
+   "School": "Alcorn",
+   "Record": "5-20",
+   "Conf": "SWAC",
+   "Road": "2-12",
+   "Neutral": "0-3",
+   "Home": "3-5",
+   "Non-Div I": "0-1",
+   "Prev": "343"
   },
   {
    "Rank": "345",
@@ -3802,6 +3802,17 @@
   },
   {
    "Rank": "346",
+   "School": "Chicago St.",
+   "Record": "1-25",
+   "Conf": "NEC",
+   "Road": "0-10",
+   "Neutral": "0-8",
+   "Home": "1-7",
+   "Non-Div I": "0-0",
+   "Prev": "346"
+  },
+  {
+   "Rank": "347",
    "School": "Mississippi Val.",
    "Record": "0-23",
    "Conf": "SWAC",
@@ -3810,17 +3821,6 @@
    "Home": "0-10",
    "Non-Div I": "1-1",
    "Prev": "346"
-  },
-  {
-   "Rank": "346",
-   "School": "Chicago St.",
-   "Record": "1-25",
-   "Conf": "NEC",
-   "Road": "0-10",
-   "Neutral": "0-8",
-   "Home": "1-7",
-   "Non-Div I": "0-0",
-   "Prev": "347"
   },
   {
    "Rank": "348",
