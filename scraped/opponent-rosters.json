@@ -753,109 +753,168 @@
  "tulsa": {
   "team": "Tulsa",
   "url": "https://tulsahurricane.com/sports/womens-volleyball/roster",
-  "fetchedAt": "2026-09-07T10:43:18.717Z",
+  "fetchedAt": "2026-11-30T02:57:00.504Z",
+  "parser": 2,
   "players": [
    {
     "name": "Lexi Dahl",
     "jerseyNumber": "1",
     "position": "S",
-    "height": "5-7"
+    "height": "5-7",
+    "classYear": "FR.",
+    "hometown": "SAN ANTONIO, TEXAS",
+    "highSchool": "DAVENPORT HS"
    },
    {
     "name": "Lauren Patterson",
     "jerseyNumber": "2",
     "position": "L",
-    "height": "5-5"
+    "height": "5-5",
+    "classYear": "SR.",
+    "hometown": "PORTLAND, ORE.",
+    "highSchool": "SUNSET HS",
+    "previousSchool": "LOYOLA MARYMOUNT"
    },
    {
     "name": "Rachel Megna",
     "jerseyNumber": "3",
     "position": "L",
-    "height": "5-6"
+    "height": "5-6",
+    "classYear": "FR.",
+    "hometown": "EDMOND, OKLA.",
+    "highSchool": "OKLAHOMA CHRISTIAN SCHOOL"
    },
    {
     "name": "Mikey Freeman",
     "jerseyNumber": "4",
     "position": "OH",
-    "height": "6-0"
+    "height": "6-0",
+    "classYear": "FR.",
+    "hometown": "HACKETT, ARK.",
+    "highSchool": "HACKETT HS"
    },
    {
     "name": "Jill Hanson",
     "jerseyNumber": "5",
     "position": "MB",
-    "height": "6-1"
+    "height": "6-1",
+    "classYear": "SO.",
+    "hometown": "SAN ANTONIO, TEXAS",
+    "highSchool": "HOME SCHOOL"
    },
    {
     "name": "Milee Jackson",
     "jerseyNumber": "6",
     "position": "L",
-    "height": "5-7"
+    "height": "5-7",
+    "classYear": "SO.",
+    "hometown": "TULSA, OKLA.",
+    "highSchool": "BISHOP KELLEY HS"
    },
    {
     "name": "Kylee McCoy",
     "jerseyNumber": "8",
     "position": "MB",
-    "height": "6-1"
+    "height": "6-1",
+    "classYear": "SO.",
+    "hometown": "ROYSE CITY, TEXAS",
+    "highSchool": "ROYSE CITY HS"
    },
    {
     "name": "Isabella Ocampo",
     "jerseyNumber": "9",
     "position": "OH",
-    "height": "5-11"
+    "height": "5-11",
+    "classYear": "SO.",
+    "hometown": "DALLAS, TEXAS",
+    "highSchool": "HIGHLAND PARK HS",
+    "previousSchool": "LOYOLA MARYMOUNT"
    },
    {
     "name": "Campbell Hague",
     "jerseyNumber": "10",
     "position": "MB",
-    "height": "6-2"
+    "height": "6-2",
+    "classYear": "SR.",
+    "hometown": "CHENEY, KAN.",
+    "highSchool": "CHENEY HS",
+    "previousSchool": "SAN DIEGO STATE"
    },
    {
     "name": "Ava Steffe",
     "jerseyNumber": "11",
     "position": "OPP",
-    "height": "6-1"
+    "height": "6-1",
+    "classYear": "SO.",
+    "hometown": "FRISCO, TEXAS",
+    "highSchool": "FRISCO MEMORIAL HS"
    },
    {
     "name": "Quinn Swofford",
     "jerseyNumber": "12",
     "position": "L",
-    "height": "5-8"
+    "height": "5-8",
+    "classYear": "SR.",
+    "hometown": "BRANSON, MO.",
+    "highSchool": "BRANSON HS",
+    "previousSchool": "IOWA WESTERN CC"
    },
    {
     "name": "Maegan Mills",
     "jerseyNumber": "13",
     "position": "OH",
-    "height": "6-1"
+    "height": "6-1",
+    "classYear": "SO.",
+    "hometown": "TOPEKA, KAN.",
+    "highSchool": "SEAMAN HS"
    },
    {
     "name": "Meg Goodwin",
     "jerseyNumber": "15",
     "position": "S",
-    "height": "5-9"
+    "height": "5-9",
+    "classYear": "SO.",
+    "hometown": "TULSA, OKLA.",
+    "highSchool": "REGENT PREPARATORY SCHOOL"
    },
    {
     "name": "Brittany Bacorn",
     "jerseyNumber": "16",
     "position": "S",
-    "height": "5-9"
+    "height": "5-9",
+    "classYear": "JR.",
+    "hometown": "KNOXVILLE, IOWA",
+    "highSchool": "KNOXVILLE HS"
    },
    {
     "name": "Kat Cooper",
     "jerseyNumber": "17",
     "position": "MB",
-    "height": "6-1"
+    "height": "6-1",
+    "classYear": "5TH",
+    "hometown": "SPRINGDALE, ARK.",
+    "highSchool": "HAR-BER HS",
+    "previousSchool": "SAN DIEGO STATE"
    },
    {
     "name": "Emma Blaine",
     "jerseyNumber": "18",
     "position": "OPP",
-    "height": "6-0"
+    "height": "6-0",
+    "classYear": "SR.",
+    "hometown": "O'FALLON, MO.",
+    "highSchool": "HOWELL CENTRAL HS",
+    "previousSchool": "TROY"
    },
    {
     "name": "Olivia Vance",
     "jerseyNumber": "21",
     "position": "OH",
-    "height": "5-11"
+    "height": "5-11",
+    "classYear": "SR.",
+    "hometown": "BIXBY, OKLA.",
+    "highSchool": "BIXBY HS",
+    "previousSchool": "JAMES MADISON"
    }
   ]
  },
