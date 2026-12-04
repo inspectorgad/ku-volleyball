@@ -249,7 +249,8 @@
   "2026-11-30": true,
   "2026-12-01": true,
   "2026-12-02": true,
-  "2026-12-03": true
+  "2026-12-03": true,
+  "2026-12-04": true
  },
  "games": {
   "6479442": {
@@ -692,6 +693,13 @@
    "home": "Kansas",
    "away": "Kansas St.",
    "boxscored": true
+  },
+  "6645196": {
+   "date": "2026-12-04",
+   "final": false,
+   "home": "Kansas",
+   "away": "Tulsa",
+   "boxscored": false
   }
  },
  "big12Games": {
@@ -19782,6 +19790,86 @@
    "season": "2026",
    "teams": [
     "TCU"
+   ],
+   "boxscored": true
+  },
+  "6645168": {
+   "date": "2026-12-03",
+   "season": "2026",
+   "teams": [
+    "Nebraska"
+   ],
+   "boxscored": true
+  },
+  "6645178": {
+   "date": "2026-12-03",
+   "season": "2026",
+   "teams": [
+    "UCLA"
+   ],
+   "boxscored": true
+  },
+  "6645180": {
+   "date": "2026-12-03",
+   "season": "2026",
+   "teams": [
+    "Tennessee"
+   ],
+   "boxscored": true
+  },
+  "6645181": {
+   "date": "2026-12-03",
+   "season": "2026",
+   "teams": [
+    "North Carolina"
+   ],
+   "boxscored": true
+  },
+  "6645183": {
+   "date": "2026-12-03",
+   "season": "2026",
+   "teams": [
+    "Louisville"
+   ],
+   "boxscored": true
+  },
+  "6645184": {
+   "date": "2026-12-03",
+   "season": "2026",
+   "teams": [
+    "Kentucky"
+   ],
+   "boxscored": true
+  },
+  "6645185": {
+   "date": "2026-12-03",
+   "season": "2026",
+   "teams": [
+    "Washington"
+   ],
+   "boxscored": true
+  },
+  "6645190": {
+   "date": "2026-12-03",
+   "season": "2026",
+   "teams": [
+    "Creighton"
+   ],
+   "boxscored": true
+  },
+  "6645194": {
+   "date": "2026-12-03",
+   "season": "2026",
+   "teams": [
+    "Texas A&M"
+   ],
+   "boxscored": true
+  },
+  "6645199": {
+   "date": "2026-12-03",
+   "season": "2026",
+   "teams": [
+    "Pittsburgh"
    ],
    "boxscored": true
   },
