@@ -13512,6 +13512,48 @@
     "inConference": true
    },
    "conferenceGame": true
+  },
+  "6645179": {
+   "date": "2026-12-03",
+   "season": "2026",
+   "home": {
+    "name": "Arizona St.",
+    "seo": "arizona-st",
+    "score": 3,
+    "winner": true,
+    "rank": null,
+    "inConference": true
+   },
+   "away": {
+    "name": "San Diego",
+    "seo": "san-diego",
+    "score": 1,
+    "winner": false,
+    "rank": null,
+    "inConference": false
+   },
+   "conferenceGame": false
+  },
+  "6645195": {
+   "date": "2026-12-03",
+   "season": "2026",
+   "home": {
+    "name": "BYU",
+    "seo": "byu",
+    "score": 3,
+    "winner": true,
+    "rank": null,
+    "inConference": true
+   },
+   "away": {
+    "name": "Utah Tech",
+    "seo": "utah-tech",
+    "score": 1,
+    "winner": false,
+    "rank": null,
+    "inConference": false
+   },
+   "conferenceGame": false
   }
  },
  "indexVersion": 4,
@@ -19801,11 +19843,27 @@
    ],
    "boxscored": true
   },
+  "6645172": {
+   "date": "2026-12-03",
+   "season": "2026",
+   "teams": [
+    "Oregon"
+   ],
+   "boxscored": true
+  },
   "6645178": {
    "date": "2026-12-03",
    "season": "2026",
    "teams": [
     "UCLA"
+   ],
+   "boxscored": true
+  },
+  "6645179": {
+   "date": "2026-12-03",
+   "season": "2026",
+   "teams": [
+    "Arizona St."
    ],
    "boxscored": true
   },
@@ -19857,11 +19915,27 @@
    ],
    "boxscored": true
   },
+  "6645191": {
+   "date": "2026-12-03",
+   "season": "2026",
+   "teams": [
+    "Wisconsin"
+   ],
+   "boxscored": true
+  },
   "6645194": {
    "date": "2026-12-03",
    "season": "2026",
    "teams": [
     "Texas A&M"
+   ],
+   "boxscored": true
+  },
+  "6645195": {
+   "date": "2026-12-03",
+   "season": "2026",
+   "teams": [
+    "BYU"
    ],
    "boxscored": true
   },
