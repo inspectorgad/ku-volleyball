@@ -250,7 +250,8 @@
   "2026-12-01": true,
   "2026-12-02": true,
   "2026-12-03": true,
-  "2026-12-04": true
+  "2026-12-04": true,
+  "2026-12-05": true
  },
  "games": {
   "6479442": {
@@ -13513,6 +13514,27 @@
    },
    "conferenceGame": true
   },
+  "6645177": {
+   "date": "2026-12-04",
+   "season": "2026",
+   "home": {
+    "name": "Illinois",
+    "seo": "illinois",
+    "score": 3,
+    "winner": true,
+    "rank": null,
+    "inConference": false
+   },
+   "away": {
+    "name": "Colorado",
+    "seo": "colorado",
+    "score": 0,
+    "winner": false,
+    "rank": null,
+    "inConference": true
+   },
+   "conferenceGame": false
+  },
   "6645179": {
    "date": "2026-12-03",
    "season": "2026",
@@ -13529,6 +13551,27 @@
     "seo": "san-diego",
     "score": 1,
     "winner": false,
+    "rank": null,
+    "inConference": false
+   },
+   "conferenceGame": false
+  },
+  "6645186": {
+   "date": "2026-12-04",
+   "season": "2026",
+   "home": {
+    "name": "Baylor",
+    "seo": "baylor",
+    "score": 2,
+    "winner": false,
+    "rank": null,
+    "inConference": true
+   },
+   "away": {
+    "name": "Eastern Ky.",
+    "seo": "eastern-ky",
+    "score": 3,
+    "winner": true,
     "rank": null,
     "inConference": false
    },
@@ -19851,6 +19894,14 @@
    ],
    "boxscored": true
   },
+  "6645177": {
+   "date": "2026-12-04",
+   "season": "2026",
+   "teams": [
+    "Colorado"
+   ],
+   "boxscored": true
+  },
   "6645178": {
    "date": "2026-12-03",
    "season": "2026",
@@ -19907,6 +19958,14 @@
    ],
    "boxscored": true
   },
+  "6645186": {
+   "date": "2026-12-04",
+   "season": "2026",
+   "teams": [
+    "Baylor"
+   ],
+   "boxscored": true
+  },
   "6645190": {
    "date": "2026-12-03",
    "season": "2026",
@@ -19923,6 +19982,14 @@
    ],
    "boxscored": true
   },
+  "6645193": {
+   "date": "2026-12-04",
+   "season": "2026",
+   "teams": [
+    "Stanford"
+   ],
+   "boxscored": true
+  },
   "6645194": {
    "date": "2026-12-03",
    "season": "2026",
@@ -19936,6 +20003,14 @@
    "season": "2026",
    "teams": [
     "BYU"
+   ],
+   "boxscored": true
+  },
+  "6645197": {
+   "date": "2026-12-04",
+   "season": "2026",
+   "teams": [
+    "Minnesota"
    ],
    "boxscored": true
   },
