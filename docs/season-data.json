@@ -1,6 +1,6 @@
 {
  "formatVersion": 1,
- "generatedAt": "2026-12-06T02:42:58Z",
+ "generatedAt": "2026-12-06T09:25:59Z",
  "team": "Kansas Jayhawks Women's Volleyball",
  "players": [
   {
@@ -33242,18 +33242,6 @@
    "nationalRank": 22
   },
   {
-   "season": "2026",
-   "team": "TCU",
-   "seo": "tcu",
-   "confW": 12,
-   "confL": 6,
-   "overallW": 22,
-   "overallL": 8,
-   "nationalRank": 17,
-   "rpiRank": 13,
-   "rpiSource": "ncaa"
-  },
-  {
    "season": "2025",
    "team": "Colorado",
    "seo": "colorado",
@@ -33262,6 +33250,18 @@
    "overallW": 23,
    "overallL": 9,
    "nationalRank": 22
+  },
+  {
+   "season": "2026",
+   "team": "TCU",
+   "seo": "tcu",
+   "confW": 12,
+   "confL": 6,
+   "overallW": 22,
+   "overallL": 9,
+   "nationalRank": 17,
+   "rpiRank": 13,
+   "rpiSource": "ncaa"
   },
   {
    "season": "2025",
@@ -37866,11 +37866,11 @@
   {
    "team": "Indiana",
    "season": "2026",
-   "matches": 29,
-   "sets": 102,
-   "serviceAces": 158,
-   "serviceErrors": 236,
-   "serveAttempts": 2265,
+   "matches": 30,
+   "sets": 106,
+   "serviceAces": 161,
+   "serviceErrors": 245,
+   "serveAttempts": 2361,
    "big12": false,
    "pollRank": 19
   },
@@ -38007,11 +38007,11 @@
   {
    "team": "SMU",
    "season": "2026",
-   "matches": 31,
-   "sets": 110,
-   "serviceAces": 142,
-   "serviceErrors": 350,
-   "serveAttempts": 2620,
+   "matches": 32,
+   "sets": 115,
+   "serviceAces": 147,
+   "serviceErrors": 360,
+   "serveAttempts": 2735,
    "big12": false,
    "pollRank": 5
   },
@@ -38029,11 +38029,11 @@
   {
    "team": "TCU",
    "season": "2026",
-   "matches": 30,
-   "sets": 105,
-   "serviceAces": 137,
-   "serviceErrors": 234,
-   "serveAttempts": 2432,
+   "matches": 31,
+   "sets": 109,
+   "serviceAces": 141,
+   "serviceErrors": 238,
+   "serveAttempts": 2516,
    "big12": true,
    "pollRank": 17
   },
@@ -38051,11 +38051,11 @@
   {
    "team": "Texas",
    "season": "2026",
-   "matches": 25,
-   "sets": 91,
-   "serviceAces": 109,
-   "serviceErrors": 269,
-   "serveAttempts": 2059,
+   "matches": 26,
+   "sets": 95,
+   "serviceAces": 113,
+   "serviceErrors": 286,
+   "serveAttempts": 2153,
    "big12": false,
    "pollRank": 15
   },
@@ -38114,11 +38114,11 @@
   {
    "team": "Vanderbilt",
    "season": "2026",
-   "matches": 16,
-   "sets": 60,
-   "serviceAces": 106,
-   "serviceErrors": 147,
-   "serveAttempts": 1374,
+   "matches": 17,
+   "sets": 64,
+   "serviceAces": 112,
+   "serviceErrors": 155,
+   "serveAttempts": 1457,
    "big12": false,
    "pollRank": 14
   },
@@ -38157,7 +38157,7 @@
  ],
  "nationalLeaders": {
   "season": "2026",
-  "updated": "Saturday, December 05, 2026 12:12 am - Through games Friday, December 04, 2026",
+  "updated": "Saturday, December 05, 2026 11:12 pm - Through games Saturday, December 05, 2026",
   "categories": [
    {
     "id": "42",
@@ -38354,6 +38354,17 @@
      {
       "idx": 17,
       "rank": 18,
+      "player": "Ava Poinsett",
+      "team": "Yale",
+      "cls": "So.",
+      "height": "6-0",
+      "position": "OH",
+      "sets": 93,
+      "value": ".52"
+     },
+     {
+      "idx": 18,
+      "rank": 19,
       "player": "Kalina Calvillo",
       "team": "Troy",
       "cls": "Jr.",
@@ -38363,8 +38374,8 @@
       "value": ".52"
      },
      {
-      "idx": 18,
-      "rank": 19,
+      "idx": 19,
+      "rank": 20,
       "player": "Emma Isroff",
       "team": "Canisius",
       "cls": "Jr.",
@@ -38374,8 +38385,8 @@
       "value": ".51"
      },
      {
-      "idx": 19,
-      "rank": 20,
+      "idx": 20,
+      "rank": 21,
       "player": "Kate Rush",
       "team": "Western Ky.",
       "cls": "So.",
@@ -38385,8 +38396,8 @@
       "value": ".51"
      },
      {
-      "idx": 20,
-      "rank": 21,
+      "idx": 21,
+      "rank": 22,
       "player": "Kennedy Louisell",
       "team": "James Madison",
       "cls": "Sr.",
@@ -38396,8 +38407,8 @@
       "value": ".50"
      },
      {
-      "idx": 21,
-      "rank": 22,
+      "idx": 22,
+      "rank": 23,
       "player": "Addie Huber",
       "team": "Loyola Maryland",
       "cls": "So.",
@@ -38407,8 +38418,8 @@
       "value": ".50"
      },
      {
-      "idx": 22,
-      "rank": 22,
+      "idx": 23,
+      "rank": 23,
       "player": "Corinne Knapp",
       "team": "Indiana St.",
       "cls": "So.",
@@ -38418,8 +38429,8 @@
       "value": ".50"
      },
      {
-      "idx": 23,
-      "rank": 22,
+      "idx": 24,
+      "rank": 23,
       "player": "Emersen Schrom",
       "team": "Duquesne",
       "cls": "Jr.",
@@ -38429,8 +38440,8 @@
       "value": ".50"
      },
      {
-      "idx": 24,
-      "rank": 22,
+      "idx": 25,
+      "rank": 23,
       "player": "Jazeli Vandenburgh",
       "team": "Norfolk St.",
       "cls": "Jr.",
@@ -38440,8 +38451,8 @@
       "value": ".50"
      },
      {
-      "idx": 25,
-      "rank": 26,
+      "idx": 26,
+      "rank": 27,
       "player": "Breylan Fairley",
       "team": "N.C. Central",
       "cls": "Fr.",
@@ -38451,8 +38462,19 @@
       "value": ".50"
      },
      {
-      "idx": 26,
+      "idx": 27,
       "rank": 27,
+      "player": "Mckenna Wucherer",
+      "team": "Minnesota",
+      "cls": "Sr.",
+      "height": "6-1",
+      "position": "OH",
+      "sets": 105,
+      "value": ".50"
+     },
+     {
+      "idx": 28,
+      "rank": 29,
       "player": "Gabi Zachariasen",
       "team": "South Dakota",
       "cls": "Fr.",
@@ -38462,19 +38484,8 @@
       "value": ".49"
      },
      {
-      "idx": 27,
-      "rank": 28,
-      "player": "Ava Poinsett",
-      "team": "Yale",
-      "cls": "So.",
-      "height": "6-0",
-      "position": "OH",
-      "sets": 90,
-      "value": ".49"
-     },
-     {
-      "idx": 28,
-      "rank": 29,
+      "idx": 29,
+      "rank": 30,
       "player": "Tekoa Barnes",
       "team": "Oklahoma",
       "cls": "So.",
@@ -38484,25 +38495,14 @@
       "value": ".49"
      },
      {
-      "idx": 29,
-      "rank": 30,
+      "idx": 30,
+      "rank": 31,
       "player": "Ariana Rodriguez",
       "team": "Miami (FL)",
       "cls": "Sr.",
       "height": "5-10",
       "position": "S",
       "sets": 103,
-      "value": ".49"
-     },
-     {
-      "idx": 30,
-      "rank": 31,
-      "player": "Mckenna Wucherer",
-      "team": "Minnesota",
-      "cls": "Sr.",
-      "height": "6-1",
-      "position": "OH",
-      "sets": 101,
       "value": ".49"
      },
      {
@@ -38530,17 +38530,6 @@
      {
       "idx": 33,
       "rank": 34,
-      "player": "Maya Harris",
-      "team": "Illinois",
-      "cls": "Fr.",
-      "height": "6-0",
-      "position": "OH",
-      "sets": 114,
-      "value": ".47"
-     },
-     {
-      "idx": 34,
-      "rank": 35,
       "player": "Gabi Martinez",
       "team": "UC Santa Barbara",
       "cls": "So.",
@@ -38550,14 +38539,25 @@
       "value": ".47"
      },
      {
-      "idx": 35,
-      "rank": 36,
+      "idx": 34,
+      "rank": 35,
       "player": "Ines Losada",
       "team": "Colorado",
       "cls": "So.",
       "height": "6-1",
       "position": "OH",
       "sets": 87,
+      "value": ".47"
+     },
+     {
+      "idx": 35,
+      "rank": 36,
+      "player": "Maya Harris",
+      "team": "Illinois",
+      "cls": "Fr.",
+      "height": "6-0",
+      "position": "OH",
+      "sets": 119,
       "value": ".47"
      },
      {
@@ -38751,8 +38751,8 @@
       "cls": "Jr.",
       "height": "6-0",
       "position": "S",
-      "sets": 95,
-      "value": "11.65"
+      "sets": 99,
+      "value": "11.69"
      },
      {
       "idx": 3,
@@ -38795,29 +38795,29 @@
       "cls": "Sr.",
       "height": "6-2",
       "position": "S",
-      "sets": 105,
-      "value": "10.98"
+      "sets": 108,
+      "value": "11.05"
      },
      {
       "idx": 7,
       "rank": 8,
-      "player": "Hannah Beauford",
-      "team": "SMU",
-      "cls": "Fr.",
-      "height": "5-11",
-      "position": "S",
-      "sets": 110,
-      "value": "10.95"
-     },
-     {
-      "idx": 8,
-      "rank": 9,
       "player": "Caroline Kerr",
       "team": "Tennessee",
       "cls": "Sr.",
       "height": "5-11",
       "position": "S",
       "sets": 106,
+      "value": "10.95"
+     },
+     {
+      "idx": 8,
+      "rank": 9,
+      "player": "Reese Messer",
+      "team": "Kansas",
+      "cls": "So.",
+      "height": "5-11",
+      "position": "S",
+      "sets": 104,
       "value": "10.95"
      },
      {
@@ -38834,6 +38834,17 @@
      {
       "idx": 10,
       "rank": 11,
+      "player": "Hannah Beauford",
+      "team": "SMU",
+      "cls": "Fr.",
+      "height": "5-11",
+      "position": "S",
+      "sets": 115,
+      "value": "10.93"
+     },
+     {
+      "idx": 11,
+      "rank": 12,
       "player": "Kelsey Schenck",
       "team": "Lipscomb",
       "cls": "Jr.",
@@ -38843,8 +38854,8 @@
       "value": "10.92"
      },
      {
-      "idx": 11,
-      "rank": 12,
+      "idx": 12,
+      "rank": 13,
       "player": "Kaci Johnson",
       "team": "Lindenwood",
       "cls": "Jr.",
@@ -38854,8 +38865,8 @@
       "value": "10.89"
      },
      {
-      "idx": 12,
-      "rank": 13,
+      "idx": 13,
+      "rank": 14,
       "player": "Deniz Dakak",
       "team": "American",
       "cls": "Jr.",
@@ -38865,30 +38876,8 @@
       "value": "10.88"
      },
      {
-      "idx": 13,
-      "rank": 14,
-      "player": "Reese Messer",
-      "team": "Kansas",
-      "cls": "So.",
-      "height": "5-11",
-      "position": "S",
-      "sets": 100,
-      "value": "10.87"
-     },
-     {
       "idx": 14,
       "rank": 15,
-      "player": "Taylor Anderson",
-      "team": "Purdue",
-      "cls": "Sr.",
-      "height": "6-1",
-      "position": "S",
-      "sets": 107,
-      "value": "10.74"
-     },
-     {
-      "idx": 15,
-      "rank": 16,
       "player": "Marina Crownover",
       "team": "Oregon",
       "cls": "Sr.",
@@ -38898,8 +38887,8 @@
       "value": "10.71"
      },
      {
-      "idx": 16,
-      "rank": 17,
+      "idx": 15,
+      "rank": 16,
       "player": "Sara Toth",
       "team": "Maryland",
       "cls": "So.",
@@ -38909,19 +38898,19 @@
       "value": "10.69"
      },
      {
-      "idx": 17,
-      "rank": 18,
-      "player": "Logan Parks",
-      "team": "Stanford",
+      "idx": 16,
+      "rank": 17,
+      "player": "Teodora Kri\u010dkovi\u0107",
+      "team": "Indiana",
       "cls": "So.",
-      "height": "6-0",
+      "height": "6-2",
       "position": "S",
-      "sets": 101,
-      "value": "10.68"
+      "sets": 110,
+      "value": "10.66"
      },
      {
-      "idx": 18,
-      "rank": 19,
+      "idx": 17,
+      "rank": 18,
       "player": "Reese Booth",
       "team": "UNI",
       "cls": "Jr.",
@@ -38929,6 +38918,17 @@
       "position": "S",
       "sets": 100,
       "value": "10.66"
+     },
+     {
+      "idx": 18,
+      "rank": 19,
+      "player": "Taylor Anderson",
+      "team": "Purdue",
+      "cls": "Sr.",
+      "height": "6-1",
+      "position": "S",
+      "sets": 110,
+      "value": "10.65"
      },
      {
       "idx": 19,
@@ -38944,23 +38944,23 @@
      {
       "idx": 20,
       "rank": 21,
+      "player": "Logan Parks",
+      "team": "Stanford",
+      "cls": "So.",
+      "height": "6-0",
+      "position": "S",
+      "sets": 106,
+      "value": "10.61"
+     },
+     {
+      "idx": 21,
+      "rank": 22,
       "player": "Taylor Parks",
       "team": "Florida",
       "cls": "Jr.",
       "height": "5-11",
       "position": "S",
-      "sets": 95,
-      "value": "10.62"
-     },
-     {
-      "idx": 21,
-      "rank": 22,
-      "player": "Teodora Kri\u010dkovi\u0107",
-      "team": "Indiana",
-      "cls": "So.",
-      "height": "6-2",
-      "position": "S",
-      "sets": 106,
+      "sets": 100,
       "value": "10.61"
      },
      {
@@ -39120,17 +39120,6 @@
      {
       "idx": 36,
       "rank": 37,
-      "player": "Stella Swenson",
-      "team": "Minnesota",
-      "cls": "So.",
-      "height": "6-1",
-      "position": "S",
-      "sets": 101,
-      "value": "10.35"
-     },
-     {
-      "idx": 37,
-      "rank": 38,
       "player": "Isabel Ostvig",
       "team": "UMBC",
       "cls": "Jr.",
@@ -39140,8 +39129,8 @@
       "value": "10.34"
      },
      {
-      "idx": 38,
-      "rank": 39,
+      "idx": 37,
+      "rank": 38,
       "player": "Ariana Rodriguez",
       "team": "Miami (FL)",
       "cls": "Sr.",
@@ -39151,8 +39140,8 @@
       "value": "10.32"
      },
      {
-      "idx": 39,
-      "rank": 40,
+      "idx": 38,
+      "rank": 39,
       "player": "Nayelis Cabello",
       "team": "Louisville",
       "cls": "Jr.",
@@ -39160,6 +39149,17 @@
       "position": "S",
       "sets": 108,
       "value": "10.31"
+     },
+     {
+      "idx": 39,
+      "rank": 40,
+      "player": "Stella Swenson",
+      "team": "Minnesota",
+      "cls": "So.",
+      "height": "6-1",
+      "position": "S",
+      "sets": 105,
+      "value": "10.28"
      },
      {
       "idx": 40,
@@ -39369,6 +39369,17 @@
      {
       "idx": 8,
       "rank": 9,
+      "player": "Suli Davis",
+      "team": "SMU",
+      "cls": "So.",
+      "height": "6-2",
+      "position": "OH",
+      "sets": 115,
+      "value": "11.95"
+     },
+     {
+      "idx": 9,
+      "rank": 10,
       "player": "Pinar Erol",
       "team": "UAlbany",
       "cls": "Jr.",
@@ -39378,8 +39389,8 @@
       "value": "11.89"
      },
      {
-      "idx": 9,
-      "rank": 10,
+      "idx": 10,
+      "rank": 11,
       "player": "Ksenia Rakhmanchik",
       "team": "Baylor",
       "cls": "So.",
@@ -39389,8 +39400,8 @@
       "value": "11.85"
      },
      {
-      "idx": 10,
-      "rank": 11,
+      "idx": 11,
+      "rank": 12,
       "player": "Kiera Hamilton",
       "team": "George Mason",
       "cls": "So.",
@@ -39398,17 +39409,6 @@
       "position": "OH",
       "sets": 115,
       "value": "11.83"
-     },
-     {
-      "idx": 11,
-      "rank": 12,
-      "player": "Suli Davis",
-      "team": "SMU",
-      "cls": "So.",
-      "height": "6-2",
-      "position": "OH",
-      "sets": 110,
-      "value": "11.82"
      },
      {
       "idx": 12,
@@ -39688,17 +39688,6 @@
      {
       "idx": 37,
       "rank": 38,
-      "player": "Mckenna Wucherer",
-      "team": "Minnesota",
-      "cls": "Sr.",
-      "height": "6-1",
-      "position": "OH",
-      "sets": 101,
-      "value": "11.00"
-     },
-     {
-      "idx": 38,
-      "rank": 39,
       "player": "Carson Tyler",
       "team": "Marquette",
       "cls": "Jr.",
@@ -39708,14 +39697,25 @@
       "value": "10.99"
      },
      {
-      "idx": 39,
-      "rank": 40,
+      "idx": 38,
+      "rank": 39,
       "player": "Avery Hobson",
       "team": "Bowling Green",
       "cls": "Sr.",
       "height": "6-1",
       "position": "OH",
       "sets": 115,
+      "value": "10.98"
+     },
+     {
+      "idx": 39,
+      "rank": 40,
+      "player": "Mckenna Wucherer",
+      "team": "Minnesota",
+      "cls": "Sr.",
+      "height": "6-1",
+      "position": "OH",
+      "sets": 105,
       "value": "10.98"
      },
      {
@@ -39743,17 +39743,6 @@
      {
       "idx": 42,
       "rank": 43,
-      "player": "Torrey Stafford",
-      "team": "Texas",
-      "cls": "Sr.",
-      "height": "6-2",
-      "position": "OH",
-      "sets": 91,
-      "value": "10.95"
-     },
-     {
-      "idx": 43,
-      "rank": 44,
       "player": "Ana Burilovic",
       "team": "Colorado",
       "cls": "Sr.",
@@ -39763,8 +39752,8 @@
       "value": "10.94"
      },
      {
-      "idx": 44,
-      "rank": 45,
+      "idx": 43,
+      "rank": 44,
       "player": "Alayna Pierce",
       "team": "Tennessee Tech",
       "cls": "Jr.",
@@ -39772,6 +39761,17 @@
       "position": "OH",
       "sets": 117,
       "value": "10.91"
+     },
+     {
+      "idx": 44,
+      "rank": 45,
+      "player": "Torrey Stafford",
+      "team": "Texas",
+      "cls": "Sr.",
+      "height": "6-2",
+      "position": "OH",
+      "sets": 95,
+      "value": "10.89"
      },
      {
       "idx": 45,
@@ -39792,7 +39792,7 @@
       "cls": "Sr.",
       "height": "6-6",
       "position": "RS",
-      "sets": 107,
+      "sets": 110,
       "value": "10.86"
      },
      {
@@ -39871,6 +39871,17 @@
      {
       "idx": 3,
       "rank": 4,
+      "player": "Favor Anyanwu",
+      "team": "SMU",
+      "cls": "Jr.",
+      "height": "6-2",
+      "position": "MB",
+      "sets": 115,
+      "value": "1.56"
+     },
+     {
+      "idx": 4,
+      "rank": 5,
       "player": "Aubrey Easterwood",
       "team": "Providence",
       "cls": "Fr.",
@@ -39878,17 +39889,6 @@
       "position": "MB",
       "sets": 99,
       "value": "1.53"
-     },
-     {
-      "idx": 4,
-      "rank": 5,
-      "player": "Favor Anyanwu",
-      "team": "SMU",
-      "cls": "Jr.",
-      "height": "6-2",
-      "position": "MB",
-      "sets": 110,
-      "value": "1.52"
      },
      {
       "idx": 5,
@@ -40118,7 +40118,7 @@
       "cls": "So.",
       "height": "6-2",
       "position": "MB",
-      "sets": 103,
+      "sets": 106,
       "value": "1.34"
      },
      {
@@ -40135,17 +40135,6 @@
      {
       "idx": 27,
       "rank": 28,
-      "player": "Lizzy Andrew",
-      "team": "Stanford",
-      "cls": "Jr.",
-      "height": "6-5",
-      "position": "MB",
-      "sets": 111,
-      "value": "1.33"
-     },
-     {
-      "idx": 28,
-      "rank": 28,
       "player": "Andi Jackson",
       "team": "Nebraska",
       "cls": "Sr.",
@@ -40155,8 +40144,8 @@
       "value": "1.33"
      },
      {
-      "idx": 29,
-      "rank": 30,
+      "idx": 28,
+      "rank": 29,
       "player": "Miliana Sylvester",
       "team": "Hawaii",
       "cls": "Jr.",
@@ -40166,14 +40155,25 @@
       "value": "1.33"
      },
      {
+      "idx": 29,
+      "rank": 30,
+      "player": "Lizzy Andrew",
+      "team": "Stanford",
+      "cls": "Jr.",
+      "height": "6-5",
+      "position": "MB",
+      "sets": 116,
+      "value": "1.33"
+     },
+     {
       "idx": 30,
       "rank": 31,
-      "player": "Keondreya Granberry",
-      "team": "Indiana",
-      "cls": "Sr.",
-      "height": "6-2",
+      "player": "Kinsley Young",
+      "team": "TCU",
+      "cls": "Fr.",
+      "height": "6-3",
       "position": "MB",
-      "sets": 93,
+      "sets": 109,
       "value": "1.32"
      },
      {
@@ -40234,17 +40234,28 @@
      {
       "idx": 36,
       "rank": 37,
-      "player": "Kinsley Young",
-      "team": "TCU",
-      "cls": "Fr.",
-      "height": "6-3",
+      "player": "Keondreya Granberry",
+      "team": "Indiana",
+      "cls": "Sr.",
+      "height": "6-2",
       "position": "MB",
-      "sets": 105,
+      "sets": 97,
       "value": "1.30"
      },
      {
       "idx": 37,
       "rank": 38,
+      "player": "Dior Charles",
+      "team": "Purdue",
+      "cls": "Sr.",
+      "height": "6-1",
+      "position": "MB",
+      "sets": 106,
+      "value": "1.29"
+     },
+     {
+      "idx": 38,
+      "rank": 39,
       "player": "Ayen Nhial",
       "team": "James Madison",
       "cls": "Jr.",
@@ -40254,8 +40265,8 @@
       "value": "1.29"
      },
      {
-      "idx": 38,
-      "rank": 39,
+      "idx": 39,
+      "rank": 40,
       "player": "Tennyson Gorman",
       "team": "Furman",
       "cls": "Sr.",
@@ -40265,8 +40276,8 @@
       "value": "1.29"
      },
      {
-      "idx": 39,
-      "rank": 40,
+      "idx": 40,
+      "rank": 41,
       "player": "Ella Lomigora",
       "team": "Arizona St.",
       "cls": "Sr.",
@@ -40276,8 +40287,8 @@
       "value": "1.28"
      },
      {
-      "idx": 40,
-      "rank": 41,
+      "idx": 41,
+      "rank": 42,
       "player": "Anna Rita",
       "team": "Coastal Carolina",
       "cls": "Sr.",
@@ -40287,8 +40298,8 @@
       "value": "1.28"
      },
      {
-      "idx": 41,
-      "rank": 42,
+      "idx": 42,
+      "rank": 43,
       "player": "Kendall Hastings",
       "team": "Boise St.",
       "cls": "Sr.",
@@ -40298,8 +40309,8 @@
       "value": "1.28"
      },
      {
-      "idx": 42,
-      "rank": 43,
+      "idx": 43,
+      "rank": 44,
       "player": "Iye Okolo",
       "team": "CSUN",
       "cls": "Sr.",
@@ -40309,8 +40320,8 @@
       "value": "1.28"
      },
      {
-      "idx": 43,
-      "rank": 44,
+      "idx": 44,
+      "rank": 45,
       "player": "Eloise Brandewie",
       "team": "Creighton",
       "cls": "Sr.",
@@ -40318,17 +40329,6 @@
       "position": "MB",
       "sets": 123,
       "value": "1.28"
-     },
-     {
-      "idx": 44,
-      "rank": 45,
-      "player": "Caitlyn Flees",
-      "team": "Eastern Ky.",
-      "cls": "Jr.",
-      "height": "6-1",
-      "position": "MB",
-      "sets": 114,
-      "value": "1.27"
      },
      {
       "idx": 45,
@@ -41029,17 +41029,6 @@
      {
       "idx": 7,
       "rank": 8,
-      "player": "Alec Rothe",
-      "team": "Florida",
-      "cls": "Jr.",
-      "height": "6-3",
-      "position": "MB",
-      "sets": 94,
-      "value": ".437"
-     },
-     {
-      "idx": 8,
-      "rank": 9,
       "player": "Sawyer Thomsen",
       "team": "California",
       "cls": "Sr.",
@@ -41049,30 +41038,30 @@
       "value": ".436"
      },
      {
-      "idx": 9,
-      "rank": 10,
-      "player": "Kayla Dunlap",
-      "team": "Vanderbilt",
-      "cls": "So.",
-      "height": "6-4",
+      "idx": 8,
+      "rank": 9,
+      "player": "Alec Rothe",
+      "team": "Florida",
+      "cls": "Jr.",
+      "height": "6-3",
       "position": "MB",
-      "sets": 76,
-      "value": ".423"
+      "sets": 99,
+      "value": ".433"
      },
      {
-      "idx": 10,
-      "rank": 11,
+      "idx": 9,
+      "rank": 10,
       "player": "Nya Bunton",
       "team": "Texas",
       "cls": "Sr.",
       "height": "6-3",
       "position": "MB",
-      "sets": 77,
-      "value": ".419"
+      "sets": 81,
+      "value": ".426"
      },
      {
-      "idx": 11,
-      "rank": 12,
+      "idx": 10,
+      "rank": 11,
       "player": "Olivia Burrage",
       "team": "Kennesaw St.",
       "cls": "Sr.",
@@ -41082,19 +41071,19 @@
       "value": ".418"
      },
      {
-      "idx": 12,
-      "rank": 13,
+      "idx": 11,
+      "rank": 12,
       "player": "Lizzy Andrew",
       "team": "Stanford",
       "cls": "Jr.",
       "height": "6-5",
       "position": "MB",
-      "sets": 111,
-      "value": ".417"
+      "sets": 116,
+      "value": ".413"
      },
      {
-      "idx": 13,
-      "rank": 14,
+      "idx": 12,
+      "rank": 13,
       "player": "Camryn Wise",
       "team": "Ball St.",
       "cls": "Sr.",
@@ -41104,8 +41093,8 @@
       "value": ".411"
      },
      {
-      "idx": 14,
-      "rank": 15,
+      "idx": 13,
+      "rank": 14,
       "player": "Jaydin Watts",
       "team": "Idaho St.",
       "cls": "Sr.",
@@ -41115,8 +41104,8 @@
       "value": ".411"
      },
      {
-      "idx": 15,
-      "rank": 16,
+      "idx": 14,
+      "rank": 15,
       "player": "Faith Young",
       "team": "Western Ky.",
       "cls": "Jr.",
@@ -41126,8 +41115,8 @@
       "value": ".411"
      },
      {
-      "idx": 16,
-      "rank": 17,
+      "idx": 15,
+      "rank": 16,
       "player": "Mamie Krubally",
       "team": "Fairfield",
       "cls": "Sr.",
@@ -41135,6 +41124,17 @@
       "position": "RS",
       "sets": 113,
       "value": ".405"
+     },
+     {
+      "idx": 16,
+      "rank": 17,
+      "player": "Kayla Dunlap",
+      "team": "Vanderbilt",
+      "cls": "So.",
+      "height": "6-4",
+      "position": "MB",
+      "sets": 80,
+      "value": ".404"
      },
      {
       "idx": 17,
@@ -41183,13 +41183,13 @@
      {
       "idx": 21,
       "rank": 22,
-      "player": "Aisha Aiono",
-      "team": "Kansas",
-      "cls": "Sr.",
-      "height": "6-3",
+      "player": "Favor Anyanwu",
+      "team": "SMU",
+      "cls": "Jr.",
+      "height": "6-2",
       "position": "MB",
-      "sets": 100,
-      "value": ".398"
+      "sets": 115,
+      "value": ".397"
      },
      {
       "idx": 22,
@@ -41205,23 +41205,23 @@
      {
       "idx": 23,
       "rank": 24,
-      "player": "Favor Anyanwu",
-      "team": "SMU",
-      "cls": "Jr.",
-      "height": "6-2",
-      "position": "MB",
-      "sets": 110,
-      "value": ".395"
-     },
-     {
-      "idx": 24,
-      "rank": 25,
       "player": "Skyler Gartin",
       "team": "Sacramento St.",
       "cls": "Jr.",
       "height": "6-1",
       "position": "MB",
       "sets": 117,
+      "value": ".394"
+     },
+     {
+      "idx": 24,
+      "rank": 25,
+      "player": "Aisha Aiono",
+      "team": "Kansas",
+      "cls": "Sr.",
+      "height": "6-3",
+      "position": "MB",
+      "sets": 104,
       "value": ".394"
      },
      {
@@ -41265,8 +41265,8 @@
       "cls": "Jr.",
       "height": "6-0",
       "position": "MB",
-      "sets": 113,
-      "value": ".390"
+      "sets": 118,
+      "value": ".391"
      },
      {
       "idx": 29,
@@ -41304,6 +41304,17 @@
      {
       "idx": 32,
       "rank": 33,
+      "player": "Brooklyn Briscoe",
+      "team": "Florida",
+      "cls": "Jr.",
+      "height": "6-4",
+      "position": "MB",
+      "sets": 93,
+      "value": ".382"
+     },
+     {
+      "idx": 33,
+      "rank": 34,
       "player": "Eva Rohrbach",
       "team": "Maryland",
       "cls": "Sr.",
@@ -41313,8 +41324,8 @@
       "value": ".380"
      },
      {
-      "idx": 33,
-      "rank": 34,
+      "idx": 34,
+      "rank": 35,
       "player": "Karolina T. Rodriguez Mendez",
       "team": "Saint Peter's",
       "cls": "Sr.",
@@ -41324,8 +41335,19 @@
       "value": ".378"
      },
      {
-      "idx": 34,
-      "rank": 35,
+      "idx": 35,
+      "rank": 36,
+      "player": "Reese Ptacek",
+      "team": "Kansas",
+      "cls": "Jr.",
+      "height": "6-3",
+      "position": "MB",
+      "sets": 107,
+      "value": ".378"
+     },
+     {
+      "idx": 36,
+      "rank": 37,
       "player": "Haley Yount",
       "team": "Jacksonville",
       "cls": "Jr.",
@@ -41335,8 +41357,8 @@
       "value": ".377"
      },
      {
-      "idx": 35,
-      "rank": 36,
+      "idx": 37,
+      "rank": 38,
       "player": "Malinah Purcell-Telefoni",
       "team": "Towson",
       "cls": "So.",
@@ -41346,8 +41368,8 @@
       "value": ".376"
      },
      {
-      "idx": 36,
-      "rank": 37,
+      "idx": 38,
+      "rank": 39,
       "player": "Leah Ford",
       "team": "Southern California",
       "cls": "Jr.",
@@ -41357,8 +41379,8 @@
       "value": ".376"
      },
      {
-      "idx": 37,
-      "rank": 38,
+      "idx": 39,
+      "rank": 40,
       "player": "Olivia Babcock",
       "team": "Pittsburgh",
       "cls": "Sr.",
@@ -41368,8 +41390,8 @@
       "value": ".376"
      },
      {
-      "idx": 38,
-      "rank": 39,
+      "idx": 40,
+      "rank": 41,
       "player": "Taelyn Bentley",
       "team": "San Diego St.",
       "cls": "So.",
@@ -41379,8 +41401,8 @@
       "value": ".376"
      },
      {
-      "idx": 39,
-      "rank": 40,
+      "idx": 41,
+      "rank": 42,
       "player": "Berkeley Ploder",
       "team": "Georgetown",
       "cls": "Jr.",
@@ -41390,8 +41412,8 @@
       "value": ".376"
      },
      {
-      "idx": 40,
-      "rank": 41,
+      "idx": 42,
+      "rank": 43,
       "player": "Zora Hardison",
       "team": "Michigan St.",
       "cls": "Sr.",
@@ -41401,8 +41423,8 @@
       "value": ".375"
      },
      {
-      "idx": 41,
-      "rank": 42,
+      "idx": 43,
+      "rank": 44,
       "player": "Brooke Bultema",
       "team": "Louisville",
       "cls": "Jr.",
@@ -41412,8 +41434,8 @@
       "value": ".375"
      },
      {
-      "idx": 42,
-      "rank": 43,
+      "idx": 44,
+      "rank": 45,
       "player": "Kayden Cupid",
       "team": "Coppin St.",
       "cls": "Jr.",
@@ -41423,8 +41445,8 @@
       "value": ".375"
      },
      {
-      "idx": 43,
-      "rank": 44,
+      "idx": 45,
+      "rank": 46,
       "player": "Maya Bukovcan",
       "team": "High Point",
       "cls": "So.",
@@ -41434,8 +41456,8 @@
       "value": ".375"
      },
      {
-      "idx": 44,
-      "rank": 45,
+      "idx": 46,
+      "rank": 47,
       "player": "Charlotte Kelly",
       "team": "Cal Poly",
       "cls": "So.",
@@ -41445,8 +41467,8 @@
       "value": ".374"
      },
      {
-      "idx": 45,
-      "rank": 46,
+      "idx": 47,
+      "rank": 48,
       "player": "Molly Malone",
       "team": "Marist",
       "cls": "Fr.",
@@ -41456,8 +41478,8 @@
       "value": ".373"
      },
      {
-      "idx": 46,
-      "rank": 47,
+      "idx": 48,
+      "rank": 49,
       "player": "Victoria Davis",
       "team": "Baylor",
       "cls": "Sr.",
@@ -41467,8 +41489,8 @@
       "value": ".373"
      },
      {
-      "idx": 47,
-      "rank": 48,
+      "idx": 49,
+      "rank": 50,
       "player": "Kamryn Lee-Caracci",
       "team": "Georgetown",
       "cls": "Sr.",
@@ -41476,28 +41498,6 @@
       "position": "MB",
       "sets": 94,
       "value": ".371"
-     },
-     {
-      "idx": 48,
-      "rank": 49,
-      "player": "Abby Toeniskoetter",
-      "team": "FGCU",
-      "cls": "Sr.",
-      "height": "6-3",
-      "position": "MB",
-      "sets": 103,
-      "value": ".371"
-     },
-     {
-      "idx": 49,
-      "rank": 50,
-      "player": "Reese Ptacek",
-      "team": "Kansas",
-      "cls": "Jr.",
-      "height": "6-3",
-      "position": "MB",
-      "sets": 103,
-      "value": ".370"
      }
     ]
    },
@@ -41580,8 +41580,8 @@
       "cls": "Sr.",
       "height": "6-6",
       "position": "RS",
-      "sets": 107,
-      "value": "4.99"
+      "sets": 110,
+      "value": "5.01"
      },
      {
       "idx": 7,
@@ -41602,8 +41602,8 @@
       "cls": "So.",
       "height": "6-2",
       "position": "OH",
-      "sets": 110,
-      "value": "4.75"
+      "sets": 115,
+      "value": "4.82"
      },
      {
       "idx": 9,
@@ -41690,8 +41690,8 @@
       "cls": "Sr.",
       "height": "6-2",
       "position": "OH",
-      "sets": 91,
-      "value": "4.48"
+      "sets": 95,
+      "value": "4.46"
      },
      {
       "idx": 17,
@@ -41751,17 +41751,6 @@
      {
       "idx": 22,
       "rank": 23,
-      "player": "Becca Kelley",
-      "team": "TCU",
-      "cls": "Jr.",
-      "height": "6-3",
-      "position": "OH",
-      "sets": 105,
-      "value": "4.35"
-     },
-     {
-      "idx": 23,
-      "rank": 24,
       "player": "Cate Shanahan",
       "team": "Santa Clara",
       "cls": "Jr.",
@@ -41771,8 +41760,8 @@
       "value": "4.35"
      },
      {
-      "idx": 24,
-      "rank": 25,
+      "idx": 23,
+      "rank": 24,
       "player": "Maria Tabacuks",
       "team": "LMU (CA)",
       "cls": "Fr.",
@@ -41782,8 +41771,8 @@
       "value": "4.32"
      },
      {
-      "idx": 25,
-      "rank": 26,
+      "idx": 24,
+      "rank": 25,
       "player": "Sydney Jones",
       "team": "Houston",
       "cls": "Jr.",
@@ -41793,8 +41782,30 @@
       "value": "4.30"
      },
      {
+      "idx": 25,
+      "rank": 26,
+      "player": "Mckenna Wucherer",
+      "team": "Minnesota",
+      "cls": "Sr.",
+      "height": "6-1",
+      "position": "OH",
+      "sets": 105,
+      "value": "4.30"
+     },
+     {
       "idx": 26,
       "rank": 27,
+      "player": "Becca Kelley",
+      "team": "TCU",
+      "cls": "Jr.",
+      "height": "6-3",
+      "position": "OH",
+      "sets": 109,
+      "value": "4.29"
+     },
+     {
+      "idx": 27,
+      "rank": 28,
       "player": "Riley Rosneck",
       "team": "Purdue Fort Wayne",
       "cls": "Jr.",
@@ -41804,8 +41815,8 @@
       "value": "4.29"
      },
      {
-      "idx": 27,
-      "rank": 28,
+      "idx": 28,
+      "rank": 29,
       "player": "Lily Dykstra",
       "team": "UNI",
       "cls": "Sr.",
@@ -41813,17 +41824,6 @@
       "position": "OH",
       "sets": 100,
       "value": "4.28"
-     },
-     {
-      "idx": 28,
-      "rank": 29,
-      "player": "Taylor Stanley",
-      "team": "Kansas",
-      "cls": "Fr.",
-      "height": "6-3",
-      "position": "OH",
-      "sets": 103,
-      "value": "4.27"
      },
      {
       "idx": 29,
@@ -41839,6 +41839,17 @@
      {
       "idx": 30,
       "rank": 31,
+      "player": "Taylor Stanley",
+      "team": "Kansas",
+      "cls": "Fr.",
+      "height": "6-3",
+      "position": "OH",
+      "sets": 107,
+      "value": "4.25"
+     },
+     {
+      "idx": 31,
+      "rank": 32,
       "player": "Ana Burilovic",
       "team": "Colorado",
       "cls": "Sr.",
@@ -41846,17 +41857,6 @@
       "position": "OH",
       "sets": 104,
       "value": "4.25"
-     },
-     {
-      "idx": 31,
-      "rank": 32,
-      "player": "Mckenna Wucherer",
-      "team": "Minnesota",
-      "cls": "Sr.",
-      "height": "6-1",
-      "position": "OH",
-      "sets": 101,
-      "value": "4.24"
      },
      {
       "idx": 32,
@@ -41971,17 +41971,6 @@
      {
       "idx": 42,
       "rank": 43,
-      "player": "Evan Hendrix",
-      "team": "TCU",
-      "cls": "Jr.",
-      "height": "5-9",
-      "position": "OH",
-      "sets": 101,
-      "value": "4.06"
-     },
-     {
-      "idx": 43,
-      "rank": 44,
       "player": "AC Froehlich",
       "team": "Oregon St.",
       "cls": "Sr.",
@@ -41989,6 +41978,17 @@
       "position": "OH",
       "sets": 100,
       "value": "4.05"
+     },
+     {
+      "idx": 43,
+      "rank": 44,
+      "player": "Evan Hendrix",
+      "team": "TCU",
+      "cls": "Jr.",
+      "height": "5-9",
+      "position": "OH",
+      "sets": 105,
+      "value": "4.02"
      },
      {
       "idx": 44,
@@ -42088,6 +42088,28 @@
      {
       "idx": 2,
       "rank": 3,
+      "player": "Kennedy Martin",
+      "team": "Penn St.",
+      "cls": "Sr.",
+      "height": "6-6",
+      "position": "RS",
+      "sets": 0,
+      "value": "631.0"
+     },
+     {
+      "idx": 3,
+      "rank": 4,
+      "player": "Suli Davis",
+      "team": "SMU",
+      "cls": "So.",
+      "height": "6-2",
+      "position": "OH",
+      "sets": 0,
+      "value": "626.5"
+     },
+     {
+      "idx": 4,
+      "rank": 5,
       "player": "Ksenia Rakhmanchik",
       "team": "Baylor",
       "cls": "So.",
@@ -42097,19 +42119,8 @@
       "value": "619.5"
      },
      {
-      "idx": 3,
-      "rank": 4,
-      "player": "Kennedy Martin",
-      "team": "Penn St.",
-      "cls": "Sr.",
-      "height": "6-6",
-      "position": "RS",
-      "sets": 0,
-      "value": "612.0"
-     },
-     {
-      "idx": 4,
-      "rank": 5,
+      "idx": 5,
+      "rank": 6,
       "player": "Kennedy Louisell",
       "team": "James Madison",
       "cls": "Sr.",
@@ -42119,8 +42130,8 @@
       "value": "607.5"
      },
      {
-      "idx": 5,
-      "rank": 6,
+      "idx": 6,
+      "rank": 7,
       "player": "Jurnee Robinson",
       "team": "LSU",
       "cls": "Sr.",
@@ -42130,8 +42141,8 @@
       "value": "606.0"
      },
      {
-      "idx": 6,
-      "rank": 7,
+      "idx": 7,
+      "rank": 8,
       "player": "Carson Tyler",
       "team": "Marquette",
       "cls": "Jr.",
@@ -42139,17 +42150,6 @@
       "position": "OH",
       "sets": 0,
       "value": "594.5"
-     },
-     {
-      "idx": 7,
-      "rank": 8,
-      "player": "Suli Davis",
-      "team": "SMU",
-      "cls": "So.",
-      "height": "6-2",
-      "position": "OH",
-      "sets": 0,
-      "value": "592.0"
      },
      {
       "idx": 8,
@@ -42275,6 +42275,17 @@
      {
       "idx": 19,
       "rank": 20,
+      "player": "Taylor Stanley",
+      "team": "Kansas",
+      "cls": "Fr.",
+      "height": "6-3",
+      "position": "OH",
+      "sets": 0,
+      "value": "543.5"
+     },
+     {
+      "idx": 20,
+      "rank": 21,
       "player": "Kyleene Filimaua",
       "team": "Florida St.",
       "cls": "Sr.",
@@ -42284,8 +42295,8 @@
       "value": "540.0"
      },
      {
-      "idx": 20,
-      "rank": 21,
+      "idx": 21,
+      "rank": 22,
       "player": "Audrey Ross",
       "team": "Boston College",
       "cls": "Sr.",
@@ -42295,8 +42306,8 @@
       "value": "539.5"
      },
      {
-      "idx": 21,
-      "rank": 22,
+      "idx": 22,
+      "rank": 23,
       "player": "Brooklyn DeLeye",
       "team": "Kentucky",
       "cls": "Sr.",
@@ -42306,8 +42317,8 @@
       "value": "538.5"
      },
      {
-      "idx": 22,
-      "rank": 22,
+      "idx": 23,
+      "rank": 23,
       "player": "Maria Tabacuks",
       "team": "LMU (CA)",
       "cls": "Fr.",
@@ -42317,8 +42328,8 @@
       "value": "538.5"
      },
      {
-      "idx": 23,
-      "rank": 24,
+      "idx": 24,
+      "rank": 25,
       "player": "Ally Cordes",
       "team": "Samford",
       "cls": "Sr.",
@@ -42328,8 +42339,30 @@
       "value": "537.5"
      },
      {
-      "idx": 24,
-      "rank": 25,
+      "idx": 25,
+      "rank": 26,
+      "player": "Mckenna Wucherer",
+      "team": "Minnesota",
+      "cls": "Sr.",
+      "height": "6-1",
+      "position": "OH",
+      "sets": 0,
+      "value": "536.0"
+     },
+     {
+      "idx": 26,
+      "rank": 27,
+      "player": "Becca Kelley",
+      "team": "TCU",
+      "cls": "Jr.",
+      "height": "6-3",
+      "position": "OH",
+      "sets": 0,
+      "value": "533.0"
+     },
+     {
+      "idx": 27,
+      "rank": 28,
       "player": "Molly McCluskey",
       "team": "UC San Diego",
       "cls": "Jr.",
@@ -42339,8 +42372,8 @@
       "value": "530.0"
      },
      {
-      "idx": 25,
-      "rank": 25,
+      "idx": 28,
+      "rank": 28,
       "player": "Ashby Zubchevich",
       "team": "Duke",
       "cls": "So.",
@@ -42350,8 +42383,8 @@
       "value": "530.0"
      },
      {
-      "idx": 26,
-      "rank": 27,
+      "idx": 29,
+      "rank": 30,
       "player": "Mary Claire Deacy",
       "team": "Siena",
       "cls": "So.",
@@ -42361,8 +42394,8 @@
       "value": "529.5"
      },
      {
-      "idx": 27,
-      "rank": 28,
+      "idx": 30,
+      "rank": 31,
       "player": "Gabi Martinez",
       "team": "UC Santa Barbara",
       "cls": "So.",
@@ -42372,8 +42405,8 @@
       "value": "527.5"
      },
      {
-      "idx": 28,
-      "rank": 29,
+      "idx": 31,
+      "rank": 32,
       "player": "Evyn Snook",
       "team": "UT Arlington",
       "cls": "Sr.",
@@ -42383,19 +42416,8 @@
       "value": "527.0"
      },
      {
-      "idx": 29,
-      "rank": 29,
-      "player": "Taylor Stanley",
-      "team": "Kansas",
-      "cls": "Fr.",
-      "height": "6-3",
-      "position": "OH",
-      "sets": 0,
-      "value": "527.0"
-     },
-     {
-      "idx": 30,
-      "rank": 31,
+      "idx": 32,
+      "rank": 33,
       "player": "Alayna Pierce",
       "team": "Tennessee Tech",
       "cls": "Jr.",
@@ -42405,8 +42427,8 @@
       "value": "526.5"
      },
      {
-      "idx": 31,
-      "rank": 32,
+      "idx": 33,
+      "rank": 34,
       "player": "Kyra McKelvey",
       "team": "Southeastern La.",
       "cls": "Sr.",
@@ -42416,8 +42438,8 @@
       "value": "523.0"
      },
      {
-      "idx": 32,
-      "rank": 33,
+      "idx": 34,
+      "rank": 35,
       "player": "Antonie Keln\u00e1rov\u00e1",
       "team": "Saint Mary's (CA)",
       "cls": "Jr.",
@@ -42427,8 +42449,8 @@
       "value": "521.5"
      },
      {
-      "idx": 33,
-      "rank": 33,
+      "idx": 35,
+      "rank": 35,
       "player": "Emersen Schrom",
       "team": "Duquesne",
       "cls": "Jr.",
@@ -42438,19 +42460,8 @@
       "value": "521.5"
      },
      {
-      "idx": 34,
-      "rank": 35,
-      "player": "Becca Kelley",
-      "team": "TCU",
-      "cls": "Jr.",
-      "height": "6-3",
-      "position": "OH",
-      "sets": 0,
-      "value": "517.5"
-     },
-     {
-      "idx": 35,
-      "rank": 36,
+      "idx": 36,
+      "rank": 37,
       "player": "Ana Burilovic",
       "team": "Colorado",
       "cls": "Sr.",
@@ -42460,8 +42471,8 @@
       "value": "516.0"
      },
      {
-      "idx": 36,
-      "rank": 37,
+      "idx": 37,
+      "rank": 38,
       "player": "Alayna Tessena",
       "team": "Northern Colo.",
       "cls": "Sr.",
@@ -42471,8 +42482,8 @@
       "value": "514.5"
      },
      {
-      "idx": 37,
-      "rank": 38,
+      "idx": 38,
+      "rank": 39,
       "player": "Ella Demetrician",
       "team": "Michigan",
       "cls": "Jr.",
@@ -42482,8 +42493,8 @@
       "value": "512.5"
      },
      {
-      "idx": 38,
-      "rank": 39,
+      "idx": 39,
+      "rank": 40,
       "player": "Reagan Nelson",
       "team": "Southeast Mo. St.",
       "cls": "So.",
@@ -42493,8 +42504,8 @@
       "value": "511.5"
      },
      {
-      "idx": 39,
-      "rank": 40,
+      "idx": 40,
+      "rank": 41,
       "player": "Leyna Nguyen",
       "team": "Loyola Chicago",
       "cls": "So.",
@@ -42504,8 +42515,8 @@
       "value": "510.5"
      },
      {
-      "idx": 40,
-      "rank": 41,
+      "idx": 41,
+      "rank": 42,
       "player": "Reagan Barth",
       "team": "Ga. Southern",
       "cls": "Sr.",
@@ -42513,17 +42524,6 @@
       "position": "OH",
       "sets": 0,
       "value": "509.5"
-     },
-     {
-      "idx": 41,
-      "rank": 42,
-      "player": "Mckenna Wucherer",
-      "team": "Minnesota",
-      "cls": "Sr.",
-      "height": "6-1",
-      "position": "OH",
-      "sets": 0,
-      "value": "509.0"
      },
      {
       "idx": 42,
@@ -42583,6 +42583,17 @@
      {
       "idx": 47,
       "rank": 48,
+      "player": "Paityn Chapman",
+      "team": "Illinois",
+      "cls": "Jr.",
+      "height": "6-3",
+      "position": "OH",
+      "sets": 0,
+      "value": "497.0"
+     },
+     {
+      "idx": 48,
+      "rank": 48,
       "player": "Gabrielle Gilbert",
       "team": "Norfolk St.",
       "cls": "Sr.",
@@ -42592,8 +42603,8 @@
       "value": "497.0"
      },
      {
-      "idx": 48,
-      "rank": 49,
+      "idx": 49,
+      "rank": 50,
       "player": "Abbie Hagedorn",
       "team": "Sacred Heart",
       "cls": "So.",
@@ -42601,17 +42612,6 @@
       "position": "OH",
       "sets": 0,
       "value": "496.0"
-     },
-     {
-      "idx": 49,
-      "rank": 50,
-      "player": "Kennedi Rogers",
-      "team": "Tennessee",
-      "cls": "So.",
-      "height": "5-10",
-      "position": "OH",
-      "sets": 0,
-      "value": "495.0"
      }
     ]
    },
@@ -42672,8 +42672,8 @@
       "cls": "Sr.",
       "height": "6-6",
       "position": "RS",
-      "sets": 107,
-      "value": "5.72"
+      "sets": 110,
+      "value": "5.74"
      },
      {
       "idx": 5,
@@ -42700,6 +42700,17 @@
      {
       "idx": 7,
       "rank": 8,
+      "player": "Suli Davis",
+      "team": "SMU",
+      "cls": "So.",
+      "height": "6-2",
+      "position": "OH",
+      "sets": 115,
+      "value": "5.45"
+     },
+     {
+      "idx": 8,
+      "rank": 9,
       "player": "Carson Tyler",
       "team": "Marquette",
       "cls": "Jr.",
@@ -42707,17 +42718,6 @@
       "position": "OH",
       "sets": 110,
       "value": "5.40"
-     },
-     {
-      "idx": 8,
-      "rank": 9,
-      "player": "Suli Davis",
-      "team": "SMU",
-      "cls": "So.",
-      "height": "6-2",
-      "position": "OH",
-      "sets": 110,
-      "value": "5.38"
      },
      {
       "idx": 9,
@@ -42766,24 +42766,24 @@
      {
       "idx": 13,
       "rank": 14,
-      "player": "Taylor Stanley",
-      "team": "Kansas",
-      "cls": "Fr.",
-      "height": "6-3",
-      "position": "OH",
-      "sets": 103,
-      "value": "5.12"
-     },
-     {
-      "idx": 14,
-      "rank": 15,
       "player": "Mckenna Wucherer",
       "team": "Minnesota",
       "cls": "Sr.",
       "height": "6-1",
       "position": "OH",
-      "sets": 101,
-      "value": "5.04"
+      "sets": 105,
+      "value": "5.10"
+     },
+     {
+      "idx": 14,
+      "rank": 15,
+      "player": "Taylor Stanley",
+      "team": "Kansas",
+      "cls": "Fr.",
+      "height": "6-3",
+      "position": "OH",
+      "sets": 107,
+      "value": "5.08"
      },
      {
       "idx": 15,
@@ -42865,17 +42865,6 @@
      {
       "idx": 22,
       "rank": 23,
-      "player": "Becca Kelley",
-      "team": "TCU",
-      "cls": "Jr.",
-      "height": "6-3",
-      "position": "OH",
-      "sets": 105,
-      "value": "4.93"
-     },
-     {
-      "idx": 23,
-      "rank": 24,
       "player": "Victoria Marthaler",
       "team": "Sacramento St.",
       "cls": "Jr.",
@@ -42885,19 +42874,8 @@
       "value": "4.92"
      },
      {
-      "idx": 24,
-      "rank": 25,
-      "player": "Torrey Stafford",
-      "team": "Texas",
-      "cls": "Sr.",
-      "height": "6-2",
-      "position": "OH",
-      "sets": 91,
-      "value": "4.91"
-     },
-     {
-      "idx": 25,
-      "rank": 26,
+      "idx": 23,
+      "rank": 24,
       "player": "Audrey Ross",
       "team": "Boston College",
       "cls": "Sr.",
@@ -42907,8 +42885,8 @@
       "value": "4.90"
      },
      {
-      "idx": 26,
-      "rank": 27,
+      "idx": 24,
+      "rank": 25,
       "player": "Cassidy Hartman",
       "team": "UNI",
       "cls": "Sr.",
@@ -42918,14 +42896,36 @@
       "value": "4.90"
      },
      {
-      "idx": 27,
-      "rank": 28,
+      "idx": 25,
+      "rank": 26,
+      "player": "Becca Kelley",
+      "team": "TCU",
+      "cls": "Jr.",
+      "height": "6-3",
+      "position": "OH",
+      "sets": 109,
+      "value": "4.89"
+     },
+     {
+      "idx": 26,
+      "rank": 27,
       "player": "Kaili Doctor",
       "team": "North Florida",
       "cls": "Sr.",
       "height": "5-11",
       "position": "OH",
       "sets": 113,
+      "value": "4.88"
+     },
+     {
+      "idx": 27,
+      "rank": 28,
+      "player": "Torrey Stafford",
+      "team": "Texas",
+      "cls": "Sr.",
+      "height": "6-2",
+      "position": "OH",
+      "sets": 95,
       "value": "4.88"
      },
      {
@@ -43323,6 +43323,17 @@
      {
       "idx": 13,
       "rank": 14,
+      "player": "Maya Harris",
+      "team": "Illinois",
+      "cls": "Fr.",
+      "height": "6-0",
+      "position": "OH",
+      "sets": 119,
+      "value": "56"
+     },
+     {
+      "idx": 14,
+      "rank": 14,
       "player": "Jenna Legault",
       "team": "Fresno St.",
       "cls": "Sr.",
@@ -43332,8 +43343,8 @@
       "value": "56"
      },
      {
-      "idx": 14,
-      "rank": 15,
+      "idx": 15,
+      "rank": 16,
       "player": "Emma Isroff",
       "team": "Canisius",
       "cls": "Jr.",
@@ -43343,8 +43354,8 @@
       "value": "55"
      },
      {
-      "idx": 15,
-      "rank": 15,
+      "idx": 16,
+      "rank": 16,
       "player": "Eva Rovello",
       "team": "Coppin St.",
       "cls": "Jr.",
@@ -43354,19 +43365,8 @@
       "value": "55"
      },
      {
-      "idx": 16,
-      "rank": 17,
-      "player": "Maya Harris",
-      "team": "Illinois",
-      "cls": "Fr.",
-      "height": "6-0",
-      "position": "OH",
-      "sets": 114,
-      "value": "54"
-     },
-     {
       "idx": 17,
-      "rank": 17,
+      "rank": 18,
       "player": "Leonor Polezzi",
       "team": "DePaul",
       "cls": "Sr.",
@@ -43477,6 +43477,17 @@
      {
       "idx": 27,
       "rank": 24,
+      "player": "Mckenna Wucherer",
+      "team": "Minnesota",
+      "cls": "Sr.",
+      "height": "6-1",
+      "position": "OH",
+      "sets": 105,
+      "value": "52"
+     },
+     {
+      "idx": 28,
+      "rank": 24,
       "player": "Abby Zimmerman",
       "team": "California",
       "cls": "Fr.",
@@ -43486,8 +43497,8 @@
       "value": "52"
      },
      {
-      "idx": 28,
-      "rank": 29,
+      "idx": 29,
+      "rank": 30,
       "player": "Marianne Garcia",
       "team": "Middle Tenn.",
       "cls": "Fr.",
@@ -43497,8 +43508,8 @@
       "value": "51"
      },
      {
-      "idx": 29,
-      "rank": 30,
+      "idx": 30,
+      "rank": 31,
       "player": "Kalina Calvillo",
       "team": "Troy",
       "cls": "Jr.",
@@ -43508,8 +43519,8 @@
       "value": "50"
      },
      {
-      "idx": 30,
-      "rank": 30,
+      "idx": 31,
+      "rank": 31,
       "player": "Ariana Rodriguez",
       "team": "Miami (FL)",
       "cls": "Sr.",
@@ -43519,8 +43530,8 @@
       "value": "50"
      },
      {
-      "idx": 31,
-      "rank": 32,
+      "idx": 32,
+      "rank": 33,
       "player": "Kyleene Filimaua",
       "team": "Florida St.",
       "cls": "Sr.",
@@ -43530,8 +43541,8 @@
       "value": "49"
      },
      {
-      "idx": 32,
-      "rank": 32,
+      "idx": 33,
+      "rank": 33,
       "player": "Emma Neukirchen",
       "team": "San Francisco",
       "cls": "Fr.",
@@ -43541,8 +43552,8 @@
       "value": "49"
      },
      {
-      "idx": 33,
-      "rank": 32,
+      "idx": 34,
+      "rank": 33,
       "player": "Courtney Nix",
       "team": "Delaware St.",
       "cls": "Sr.",
@@ -43552,8 +43563,8 @@
       "value": "49"
      },
      {
-      "idx": 34,
-      "rank": 32,
+      "idx": 35,
+      "rank": 33,
       "player": "Alayna Pearson",
       "team": "Saint Mary's (CA)",
       "cls": "Sr.",
@@ -43563,8 +43574,8 @@
       "value": "49"
      },
      {
-      "idx": 35,
-      "rank": 32,
+      "idx": 36,
+      "rank": 33,
       "player": "Lauren Perry",
       "team": "UTEP",
       "cls": "Jr.",
@@ -43574,8 +43585,8 @@
       "value": "49"
      },
      {
-      "idx": 36,
-      "rank": 32,
+      "idx": 37,
+      "rank": 33,
       "player": "Raegan Richardson",
       "team": "App State",
       "cls": "Jr.",
@@ -43585,8 +43596,8 @@
       "value": "49"
      },
      {
-      "idx": 37,
-      "rank": 32,
+      "idx": 38,
+      "rank": 33,
       "player": "Chloe Smith",
       "team": "Wofford",
       "cls": "Jr.",
@@ -43596,25 +43607,14 @@
       "value": "49"
      },
      {
-      "idx": 38,
-      "rank": 32,
+      "idx": 39,
+      "rank": 33,
       "player": "Tessa Treanor",
       "team": "Utah Tech",
       "cls": "Sr.",
       "height": "5-11",
       "position": "OH",
       "sets": 113,
-      "value": "49"
-     },
-     {
-      "idx": 39,
-      "rank": 32,
-      "player": "Mckenna Wucherer",
-      "team": "Minnesota",
-      "cls": "Sr.",
-      "height": "6-1",
-      "position": "OH",
-      "sets": 101,
       "value": "49"
      },
      {
@@ -43664,6 +43664,17 @@
      {
       "idx": 44,
       "rank": 41,
+      "player": "Ava Poinsett",
+      "team": "Yale",
+      "cls": "So.",
+      "height": "6-0",
+      "position": "OH",
+      "sets": 93,
+      "value": "48"
+     },
+     {
+      "idx": 45,
+      "rank": 41,
       "player": "Zofia Sykut",
       "team": "Fairfield",
       "cls": "So.",
@@ -43673,8 +43684,8 @@
       "value": "48"
      },
      {
-      "idx": 45,
-      "rank": 46,
+      "idx": 46,
+      "rank": 47,
       "player": "Makayla Bays",
       "team": "ETSU",
       "cls": "Jr.",
@@ -43684,8 +43695,8 @@
       "value": "47"
      },
      {
-      "idx": 46,
-      "rank": 46,
+      "idx": 47,
+      "rank": 47,
       "player": "Gracie Cagle",
       "team": "Montana",
       "cls": "Sr.",
@@ -43695,36 +43706,25 @@
       "value": "47"
      },
      {
-      "idx": 47,
-      "rank": 46,
+      "idx": 48,
+      "rank": 47,
+      "player": "Teodora Kri\u010dkovi\u0107",
+      "team": "Indiana",
+      "cls": "So.",
+      "height": "6-2",
+      "position": "S",
+      "sets": 110,
+      "value": "47"
+     },
+     {
+      "idx": 49,
+      "rank": 47,
       "player": "Ivona Lazovic",
       "team": "FIU",
       "cls": "So.",
       "height": "5-10",
       "position": "S",
       "sets": 110,
-      "value": "47"
-     },
-     {
-      "idx": 48,
-      "rank": 46,
-      "player": "Panna Ratkai",
-      "team": "Hawaii",
-      "cls": "Sr.",
-      "height": "5-10",
-      "position": "OH",
-      "sets": 111,
-      "value": "47"
-     },
-     {
-      "idx": 49,
-      "rank": 46,
-      "player": "Valentina Vaulet",
-      "team": "Oregon",
-      "cls": "Sr.",
-      "height": "6-1",
-      "position": "OH",
-      "sets": 102,
       "value": "47"
      }
     ]
@@ -43781,6 +43781,17 @@
      {
       "idx": 4,
       "rank": 5,
+      "player": "Hannah Beauford",
+      "team": "SMU",
+      "cls": "Fr.",
+      "height": "5-11",
+      "position": "S",
+      "sets": 115,
+      "value": "1257"
+     },
+     {
+      "idx": 5,
+      "rank": 6,
       "player": "Katie Boney",
       "team": "Western Caro.",
       "cls": "Sr.",
@@ -43790,8 +43801,8 @@
       "value": "1240"
      },
      {
-      "idx": 5,
-      "rank": 6,
+      "idx": 6,
+      "rank": 7,
       "player": "Anna Flores",
       "team": "California",
       "cls": "Fr.",
@@ -43801,8 +43812,8 @@
       "value": "1235"
      },
      {
-      "idx": 6,
-      "rank": 7,
+      "idx": 7,
+      "rank": 8,
       "player": "Izora Gragg",
       "team": "UNC Greensboro",
       "cls": "Sr.",
@@ -43812,8 +43823,8 @@
       "value": "1232"
      },
      {
-      "idx": 7,
-      "rank": 8,
+      "idx": 8,
+      "rank": 9,
       "player": "Mia Starr",
       "team": "UC Davis",
       "cls": "Sr.",
@@ -43823,8 +43834,8 @@
       "value": "1221"
      },
      {
-      "idx": 8,
-      "rank": 9,
+      "idx": 9,
+      "rank": 10,
       "player": "Kassie O'Brien",
       "team": "Kentucky",
       "cls": "So.",
@@ -43834,8 +43845,8 @@
       "value": "1215"
      },
      {
-      "idx": 9,
-      "rank": 10,
+      "idx": 10,
+      "rank": 11,
       "player": "Chloe Wilmot",
       "team": "Duquesne",
       "cls": "Sr.",
@@ -43843,17 +43854,6 @@
       "position": "S",
       "sets": 116,
       "value": "1214"
-     },
-     {
-      "idx": 10,
-      "rank": 11,
-      "player": "Hannah Beauford",
-      "team": "SMU",
-      "cls": "Fr.",
-      "height": "5-11",
-      "position": "S",
-      "sets": 110,
-      "value": "1205"
      },
      {
       "idx": 11,
@@ -43869,6 +43869,17 @@
      {
       "idx": 12,
       "rank": 13,
+      "player": "Alexis Stucky",
+      "team": "Penn St.",
+      "cls": "Sr.",
+      "height": "6-2",
+      "position": "S",
+      "sets": 108,
+      "value": "1193"
+     },
+     {
+      "idx": 13,
+      "rank": 14,
       "player": "Sammi Bergjans",
       "team": "Mercer",
       "cls": "Jr.",
@@ -43878,8 +43889,8 @@
       "value": "1189"
      },
      {
-      "idx": 13,
-      "rank": 14,
+      "idx": 14,
+      "rank": 15,
       "player": "Jetta Brenning",
       "team": "Saint Louis",
       "cls": "So.",
@@ -43889,8 +43900,8 @@
       "value": "1188"
      },
      {
-      "idx": 14,
-      "rank": 15,
+      "idx": 15,
+      "rank": 16,
       "player": "Maria Drapp",
       "team": "Bradley",
       "cls": "Jr.",
@@ -43900,8 +43911,8 @@
       "value": "1187"
      },
      {
-      "idx": 15,
-      "rank": 15,
+      "idx": 16,
+      "rank": 16,
       "player": "Eva Rovello",
       "team": "Coppin St.",
       "cls": "Jr.",
@@ -43911,8 +43922,8 @@
       "value": "1187"
      },
      {
-      "idx": 16,
-      "rank": 17,
+      "idx": 17,
+      "rank": 18,
       "player": "Abbigail Pickard",
       "team": "Northern Ky.",
       "cls": "So.",
@@ -43922,8 +43933,8 @@
       "value": "1183"
      },
      {
-      "idx": 17,
-      "rank": 18,
+      "idx": 18,
+      "rank": 19,
       "player": "Isabela Haggard",
       "team": "Baylor",
       "cls": "So.",
@@ -43933,8 +43944,8 @@
       "value": "1182"
      },
      {
-      "idx": 18,
-      "rank": 19,
+      "idx": 19,
+      "rank": 20,
       "player": "Raegan Richardson",
       "team": "App State",
       "cls": "Jr.",
@@ -43944,8 +43955,8 @@
       "value": "1179"
      },
      {
-      "idx": 19,
-      "rank": 20,
+      "idx": 20,
+      "rank": 21,
       "player": "Marina Crownover",
       "team": "Oregon",
       "cls": "Sr.",
@@ -43955,8 +43966,8 @@
       "value": "1178"
      },
      {
-      "idx": 20,
-      "rank": 21,
+      "idx": 21,
+      "rank": 22,
       "player": "Malayah Long",
       "team": "Michigan St.",
       "cls": "So.",
@@ -43966,8 +43977,8 @@
       "value": "1175"
      },
      {
-      "idx": 21,
-      "rank": 22,
+      "idx": 22,
+      "rank": 23,
       "player": "Sofia Dawson",
       "team": "North Florida",
       "cls": "So.",
@@ -43977,8 +43988,30 @@
       "value": "1174"
      },
      {
-      "idx": 22,
-      "rank": 23,
+      "idx": 23,
+      "rank": 24,
+      "player": "Teodora Kri\u010dkovi\u0107",
+      "team": "Indiana",
+      "cls": "So.",
+      "height": "6-2",
+      "position": "S",
+      "sets": 110,
+      "value": "1173"
+     },
+     {
+      "idx": 24,
+      "rank": 25,
+      "player": "Taylor Anderson",
+      "team": "Purdue",
+      "cls": "Sr.",
+      "height": "6-1",
+      "position": "S",
+      "sets": 110,
+      "value": "1172"
+     },
+     {
+      "idx": 25,
+      "rank": 26,
       "player": "Addy Franz",
       "team": "Sacred Heart",
       "cls": "So.",
@@ -43988,8 +44021,8 @@
       "value": "1171"
      },
      {
-      "idx": 23,
-      "rank": 24,
+      "idx": 26,
+      "rank": 27,
       "player": "Lauren Yacobucci",
       "team": "Wright St.",
       "cls": "Sr.",
@@ -43999,8 +44032,8 @@
       "value": "1169"
      },
      {
-      "idx": 24,
-      "rank": 25,
+      "idx": 27,
+      "rank": 28,
       "player": "Eva Long",
       "team": "NC State",
       "cls": "Fr.",
@@ -44010,8 +44043,8 @@
       "value": "1168"
      },
      {
-      "idx": 25,
-      "rank": 26,
+      "idx": 28,
+      "rank": 29,
       "player": "Bergen Reilly",
       "team": "Nebraska",
       "cls": "Sr.",
@@ -44021,8 +44054,8 @@
       "value": "1167"
      },
      {
-      "idx": 26,
-      "rank": 27,
+      "idx": 29,
+      "rank": 30,
       "player": "Kate Rush",
       "team": "Western Ky.",
       "cls": "So.",
@@ -44032,8 +44065,8 @@
       "value": "1166"
      },
      {
-      "idx": 27,
-      "rank": 28,
+      "idx": 30,
+      "rank": 31,
       "player": "Nikki Quinn",
       "team": "Duke",
       "cls": "Sr.",
@@ -44043,8 +44076,8 @@
       "value": "1165"
      },
      {
-      "idx": 28,
-      "rank": 29,
+      "idx": 31,
+      "rank": 32,
       "player": "Jenna Meitzler",
       "team": "Iowa",
       "cls": "Jr.",
@@ -44054,8 +44087,8 @@
       "value": "1164"
      },
      {
-      "idx": 29,
-      "rank": 30,
+      "idx": 32,
+      "rank": 33,
       "player": "Caroline Kerr",
       "team": "Tennessee",
       "cls": "Sr.",
@@ -44065,8 +44098,8 @@
       "value": "1161"
      },
      {
-      "idx": 30,
-      "rank": 31,
+      "idx": 33,
+      "rank": 34,
       "player": "Morgan Petelin",
       "team": "Tennessee Tech",
       "cls": "Fr.",
@@ -44076,8 +44109,19 @@
       "value": "1159"
      },
      {
-      "idx": 31,
-      "rank": 32,
+      "idx": 34,
+      "rank": 35,
+      "player": "Avery Scoggins",
+      "team": "Vanderbilt",
+      "cls": "Jr.",
+      "height": "6-0",
+      "position": "S",
+      "sets": 99,
+      "value": "1157"
+     },
+     {
+      "idx": 35,
+      "rank": 36,
       "player": "Alexis Haury",
       "team": "Cal Poly",
       "cls": "Jr.",
@@ -44087,8 +44131,8 @@
       "value": "1155"
      },
      {
-      "idx": 32,
-      "rank": 33,
+      "idx": 36,
+      "rank": 37,
       "player": "Kaci Johnson",
       "team": "Lindenwood",
       "cls": "Jr.",
@@ -44098,30 +44142,8 @@
       "value": "1154"
      },
      {
-      "idx": 33,
-      "rank": 34,
-      "player": "Alexis Stucky",
-      "team": "Penn St.",
-      "cls": "Sr.",
-      "height": "6-2",
-      "position": "S",
-      "sets": 105,
-      "value": "1153"
-     },
-     {
-      "idx": 34,
-      "rank": 35,
-      "player": "Taylor Anderson",
-      "team": "Purdue",
-      "cls": "Sr.",
-      "height": "6-1",
-      "position": "S",
-      "sets": 107,
-      "value": "1149"
-     },
-     {
-      "idx": 35,
-      "rank": 36,
+      "idx": 37,
+      "rank": 38,
       "player": "Allie Hazelwood",
       "team": "Southern Miss.",
       "cls": "Sr.",
@@ -44131,8 +44153,8 @@
       "value": "1148"
      },
      {
-      "idx": 36,
-      "rank": 37,
+      "idx": 38,
+      "rank": 39,
       "player": "Avaya Maga",
       "team": "Oklahoma",
       "cls": "So.",
@@ -44142,8 +44164,8 @@
       "value": "1145"
      },
      {
-      "idx": 37,
-      "rank": 37,
+      "idx": 39,
+      "rank": 39,
       "player": "Makenna Wiepert",
       "team": "Sacramento St.",
       "cls": "Jr.",
@@ -44153,8 +44175,8 @@
       "value": "1145"
      },
      {
-      "idx": 38,
-      "rank": 39,
+      "idx": 40,
+      "rank": 41,
       "player": "Deniz Dakak",
       "team": "American",
       "cls": "Jr.",
@@ -44164,8 +44186,8 @@
       "value": "1142"
      },
      {
-      "idx": 39,
-      "rank": 39,
+      "idx": 41,
+      "rank": 41,
       "player": "Rachel Koss",
       "team": "Abilene Christian",
       "cls": "Sr.",
@@ -44175,8 +44197,19 @@
       "value": "1142"
      },
      {
-      "idx": 40,
-      "rank": 41,
+      "idx": 42,
+      "rank": 43,
+      "player": "Reese Messer",
+      "team": "Kansas",
+      "cls": "So.",
+      "height": "5-11",
+      "position": "S",
+      "sets": 104,
+      "value": "1139"
+     },
+     {
+      "idx": 43,
+      "rank": 44,
       "player": "Adrianna Arquette",
       "team": "Hawaii",
       "cls": "Jr.",
@@ -44186,8 +44219,8 @@
       "value": "1136"
      },
      {
-      "idx": 41,
-      "rank": 42,
+      "idx": 44,
+      "rank": 45,
       "player": "Leah Richmond",
       "team": "Western Mich.",
       "cls": "So.",
@@ -44197,19 +44230,19 @@
       "value": "1131"
      },
      {
-      "idx": 42,
-      "rank": 43,
-      "player": "Teodora Kri\u010dkovi\u0107",
-      "team": "Indiana",
+      "idx": 45,
+      "rank": 46,
+      "player": "Logan Parks",
+      "team": "Stanford",
       "cls": "So.",
-      "height": "6-2",
+      "height": "6-0",
       "position": "S",
       "sets": 106,
       "value": "1125"
      },
      {
-      "idx": 43,
-      "rank": 44,
+      "idx": 46,
+      "rank": 47,
       "player": "Alexa Hernandez",
       "team": "Green Bay",
       "cls": "So.",
@@ -44219,8 +44252,8 @@
       "value": "1123"
      },
      {
-      "idx": 44,
-      "rank": 45,
+      "idx": 47,
+      "rank": 48,
       "player": "Sara Toth",
       "team": "Maryland",
       "cls": "So.",
@@ -44230,8 +44263,8 @@
       "value": "1122"
      },
      {
-      "idx": 45,
-      "rank": 46,
+      "idx": 48,
+      "rank": 49,
       "player": "Heloise Soares",
       "team": "Georgia Tech",
       "cls": "Sr.",
@@ -44241,8 +44274,8 @@
       "value": "1117"
      },
      {
-      "idx": 46,
-      "rank": 47,
+      "idx": 49,
+      "rank": 50,
       "player": "Charlee Solomon",
       "team": "Tulane",
       "cls": "So.",
@@ -44250,39 +44283,6 @@
       "position": "S",
       "sets": 106,
       "value": "1114"
-     },
-     {
-      "idx": 47,
-      "rank": 48,
-      "player": "Nayelis Cabello",
-      "team": "Louisville",
-      "cls": "Jr.",
-      "height": "6-0",
-      "position": "S",
-      "sets": 108,
-      "value": "1113"
-     },
-     {
-      "idx": 48,
-      "rank": 49,
-      "player": "Avery Scoggins",
-      "team": "Vanderbilt",
-      "cls": "Jr.",
-      "height": "6-0",
-      "position": "S",
-      "sets": 95,
-      "value": "1107"
-     },
-     {
-      "idx": 49,
-      "rank": 50,
-      "player": "Aysa Thomas",
-      "team": "Southern Ind.",
-      "cls": "So.",
-      "height": "5-9",
-      "position": "S",
-      "sets": 114,
-      "value": "1106"
      }
     ]
    },
@@ -44360,6 +44360,17 @@
      {
       "idx": 6,
       "rank": 7,
+      "player": "Suli Davis",
+      "team": "SMU",
+      "cls": "So.",
+      "height": "6-2",
+      "position": "OH",
+      "sets": 115,
+      "value": "1374"
+     },
+     {
+      "idx": 7,
+      "rank": 8,
       "player": "Kiera Hamilton",
       "team": "George Mason",
       "cls": "So.",
@@ -44369,8 +44380,8 @@
       "value": "1360"
      },
      {
-      "idx": 7,
-      "rank": 8,
+      "idx": 8,
+      "rank": 9,
       "player": "Ally Cordes",
       "team": "Samford",
       "cls": "Sr.",
@@ -44380,8 +44391,8 @@
       "value": "1350"
      },
      {
-      "idx": 8,
-      "rank": 9,
+      "idx": 9,
+      "rank": 10,
       "player": "Mary Claire Deacy",
       "team": "Siena",
       "cls": "So.",
@@ -44391,8 +44402,8 @@
       "value": "1343"
      },
      {
-      "idx": 9,
-      "rank": 10,
+      "idx": 10,
+      "rank": 11,
       "player": "Chloe Smith",
       "team": "Wofford",
       "cls": "Jr.",
@@ -44402,8 +44413,8 @@
       "value": "1332"
      },
      {
-      "idx": 10,
-      "rank": 11,
+      "idx": 11,
+      "rank": 12,
       "player": "Ksenia Rakhmanchik",
       "team": "Baylor",
       "cls": "So.",
@@ -44413,8 +44424,8 @@
       "value": "1327"
      },
      {
-      "idx": 11,
-      "rank": 11,
+      "idx": 12,
+      "rank": 12,
       "player": "Jurnee Robinson",
       "team": "LSU",
       "cls": "Sr.",
@@ -44424,8 +44435,8 @@
       "value": "1327"
      },
      {
-      "idx": 12,
-      "rank": 13,
+      "idx": 13,
+      "rank": 14,
       "player": "Ashby Willis",
       "team": "Southern Ind.",
       "cls": "Sr.",
@@ -44433,17 +44444,6 @@
       "position": "OH",
       "sets": 114,
       "value": "1313"
-     },
-     {
-      "idx": 13,
-      "rank": 14,
-      "player": "Suli Davis",
-      "team": "SMU",
-      "cls": "So.",
-      "height": "6-2",
-      "position": "OH",
-      "sets": 110,
-      "value": "1300"
      },
      {
       "idx": 14,
@@ -44712,6 +44712,17 @@
      {
       "idx": 38,
       "rank": 39,
+      "player": "Kennedy Martin",
+      "team": "Penn St.",
+      "cls": "Sr.",
+      "height": "6-6",
+      "position": "RS",
+      "sets": 110,
+      "value": "1195"
+     },
+     {
+      "idx": 39,
+      "rank": 39,
       "player": "Lara Matta",
       "team": "Mercer",
       "cls": "So.",
@@ -44721,8 +44732,8 @@
       "value": "1195"
      },
      {
-      "idx": 39,
-      "rank": 40,
+      "idx": 40,
+      "rank": 41,
       "player": "Sydney Helmers",
       "team": "Notre Dame",
       "cls": "Sr.",
@@ -44732,8 +44743,8 @@
       "value": "1187"
      },
      {
-      "idx": 40,
-      "rank": 41,
+      "idx": 41,
+      "rank": 42,
       "player": "Reese Ricketts",
       "team": "North Ala.",
       "cls": "Jr.",
@@ -44743,8 +44754,8 @@
       "value": "1185"
      },
      {
-      "idx": 41,
-      "rank": 42,
+      "idx": 42,
+      "rank": 43,
       "player": "Nia Thompson",
       "team": "George Mason",
       "cls": "So.",
@@ -44754,8 +44765,8 @@
       "value": "1176"
      },
      {
-      "idx": 42,
-      "rank": 43,
+      "idx": 43,
+      "rank": 44,
       "player": "Hollan Everett",
       "team": "Morehead St.",
       "cls": "Sr.",
@@ -44765,8 +44776,8 @@
       "value": "1173"
      },
      {
-      "idx": 43,
-      "rank": 43,
+      "idx": 44,
+      "rank": 44,
       "player": "LaDonna Trantham",
       "team": "Florida A&M",
       "cls": "So.",
@@ -44776,8 +44787,8 @@
       "value": "1173"
      },
      {
-      "idx": 44,
-      "rank": 45,
+      "idx": 45,
+      "rank": 46,
       "player": "Kyleene Filimaua",
       "team": "Florida St.",
       "cls": "Sr.",
@@ -44787,8 +44798,8 @@
       "value": "1169"
      },
      {
-      "idx": 45,
-      "rank": 46,
+      "idx": 46,
+      "rank": 47,
       "player": "Zoe Zudans",
       "team": "Western Caro.",
       "cls": "Sr.",
@@ -44798,19 +44809,8 @@
       "value": "1167"
      },
      {
-      "idx": 46,
-      "rank": 47,
-      "player": "Kennedy Martin",
-      "team": "Penn St.",
-      "cls": "Sr.",
-      "height": "6-6",
-      "position": "RS",
-      "sets": 107,
-      "value": "1162"
-     },
-     {
       "idx": 47,
-      "rank": 47,
+      "rank": 48,
       "player": "Leyna Nguyen",
       "team": "Loyola Chicago",
       "cls": "So.",
@@ -44862,6 +44862,17 @@
      {
       "idx": 1,
       "rank": 2,
+      "player": "Favor Anyanwu",
+      "team": "SMU",
+      "cls": "Jr.",
+      "height": "6-2",
+      "position": "MB",
+      "sets": 115,
+      "value": "179.0"
+     },
+     {
+      "idx": 2,
+      "rank": 3,
       "player": "Ava Bogan",
       "team": "Cornell",
       "cls": "Sr.",
@@ -44871,8 +44882,8 @@
       "value": "175.0"
      },
      {
-      "idx": 2,
-      "rank": 2,
+      "idx": 3,
+      "rank": 3,
       "player": "Marianna Singletary",
       "team": "UCLA",
       "cls": "Sr.",
@@ -44882,8 +44893,8 @@
       "value": "175.0"
      },
      {
-      "idx": 3,
-      "rank": 4,
+      "idx": 4,
+      "rank": 5,
       "player": "Jackie Taylor",
       "team": "North Carolina",
       "cls": "Jr.",
@@ -44893,8 +44904,8 @@
       "value": "174.0"
      },
      {
-      "idx": 4,
-      "rank": 5,
+      "idx": 5,
+      "rank": 6,
       "player": "Kayla Jansen",
       "team": "Saint Louis",
       "cls": "Jr.",
@@ -44904,8 +44915,8 @@
       "value": "173.0"
      },
      {
-      "idx": 5,
-      "rank": 6,
+      "idx": 6,
+      "rank": 7,
       "player": "Harlan Wyche",
       "team": "Fairfield",
       "cls": "Jr.",
@@ -44913,17 +44924,6 @@
       "position": "MB",
       "sets": 122,
       "value": "171.0"
-     },
-     {
-      "idx": 6,
-      "rank": 7,
-      "player": "Favor Anyanwu",
-      "team": "SMU",
-      "cls": "Jr.",
-      "height": "6-2",
-      "position": "MB",
-      "sets": 110,
-      "value": "167.0"
      },
      {
       "idx": 7,
@@ -44972,6 +44972,17 @@
      {
       "idx": 11,
       "rank": 12,
+      "player": "Lizzy Andrew",
+      "team": "Stanford",
+      "cls": "Jr.",
+      "height": "6-5",
+      "position": "MB",
+      "sets": 116,
+      "value": "154.0"
+     },
+     {
+      "idx": 12,
+      "rank": 13,
       "player": "Aubrey Easterwood",
       "team": "Providence",
       "cls": "Fr.",
@@ -44981,8 +44992,8 @@
       "value": "151.0"
      },
      {
-      "idx": 12,
-      "rank": 12,
+      "idx": 13,
+      "rank": 13,
       "player": "Buse Tinaz",
       "team": "Iona",
       "cls": "Sr.",
@@ -44992,8 +45003,8 @@
       "value": "151.0"
      },
      {
-      "idx": 13,
-      "rank": 14,
+      "idx": 14,
+      "rank": 15,
       "player": "Angela Marchetto",
       "team": "FDU",
       "cls": "Jr.",
@@ -45003,8 +45014,8 @@
       "value": "150.0"
      },
      {
-      "idx": 14,
-      "rank": 14,
+      "idx": 15,
+      "rank": 15,
       "player": "Kekua Richards",
       "team": "Colorado St.",
       "cls": "Jr.",
@@ -45014,8 +45025,8 @@
       "value": "150.0"
      },
      {
-      "idx": 15,
-      "rank": 16,
+      "idx": 16,
+      "rank": 17,
       "player": "Miliana Sylvester",
       "team": "Hawaii",
       "cls": "Jr.",
@@ -45025,18 +45036,18 @@
       "value": "149.0"
      },
      {
-      "idx": 16,
-      "rank": 17,
-      "player": "Lizzy Andrew",
-      "team": "Stanford",
+      "idx": 17,
+      "rank": 18,
+      "player": "Caitlyn Flees",
+      "team": "Eastern Ky.",
       "cls": "Jr.",
-      "height": "6-5",
+      "height": "6-1",
       "position": "MB",
-      "sets": 111,
-      "value": "148.0"
+      "sets": 117,
+      "value": "146.0"
      },
      {
-      "idx": 17,
+      "idx": 18,
       "rank": 18,
       "player": "Emily Fowler",
       "team": "Virginia",
@@ -45047,7 +45058,7 @@
       "value": "146.0"
      },
      {
-      "idx": 18,
+      "idx": 19,
       "rank": 18,
       "player": "Eve Wilson",
       "team": "Colorado St.",
@@ -45058,8 +45069,8 @@
       "value": "146.0"
      },
      {
-      "idx": 19,
-      "rank": 20,
+      "idx": 20,
+      "rank": 21,
       "player": "Dalayla Blackwell",
       "team": "South Alabama",
       "cls": "Sr.",
@@ -45069,19 +45080,8 @@
       "value": "145.0"
      },
      {
-      "idx": 20,
-      "rank": 20,
-      "player": "Caitlyn Flees",
-      "team": "Eastern Ky.",
-      "cls": "Jr.",
-      "height": "6-1",
-      "position": "MB",
-      "sets": 114,
-      "value": "145.0"
-     },
-     {
       "idx": 21,
-      "rank": 20,
+      "rank": 21,
       "player": "Jaydin Watts",
       "team": "Idaho St.",
       "cls": "Sr.",
@@ -45125,7 +45125,18 @@
      },
      {
       "idx": 25,
-      "rank": 26,
+      "rank": 23,
+      "player": "Kinsley Young",
+      "team": "TCU",
+      "cls": "Fr.",
+      "height": "6-3",
+      "position": "MB",
+      "sets": 109,
+      "value": "144.0"
+     },
+     {
+      "idx": 26,
+      "rank": 27,
       "player": "Julia Amorim",
       "team": "Hofstra",
       "cls": "So.",
@@ -45135,8 +45146,19 @@
       "value": "142.0"
      },
      {
-      "idx": 26,
-      "rank": 26,
+      "idx": 27,
+      "rank": 27,
+      "player": "Gabrielle Nichols",
+      "team": "Penn St.",
+      "cls": "So.",
+      "height": "6-2",
+      "position": "MB",
+      "sets": 106,
+      "value": "142.0"
+     },
+     {
+      "idx": 28,
+      "rank": 27,
       "player": "Iye Okolo",
       "team": "CSUN",
       "cls": "Sr.",
@@ -45146,8 +45168,8 @@
       "value": "142.0"
      },
      {
-      "idx": 27,
-      "rank": 28,
+      "idx": 29,
+      "rank": 30,
       "player": "Olivia Lasee",
       "team": "Lehigh",
       "cls": "Sr.",
@@ -45157,8 +45179,8 @@
       "value": "140.0"
      },
      {
-      "idx": 28,
-      "rank": 29,
+      "idx": 30,
+      "rank": 31,
       "player": "Cari Bohm",
       "team": "California",
       "cls": "Sr.",
@@ -45168,8 +45190,8 @@
       "value": "139.0"
      },
      {
-      "idx": 29,
-      "rank": 29,
+      "idx": 31,
+      "rank": 31,
       "player": "Cayla Payne",
       "team": "Colorado",
       "cls": "Sr.",
@@ -45179,8 +45201,8 @@
       "value": "139.0"
      },
      {
-      "idx": 30,
-      "rank": 31,
+      "idx": 32,
+      "rank": 33,
       "player": "Zora Hardison",
       "team": "Michigan St.",
       "cls": "Sr.",
@@ -45190,19 +45212,19 @@
       "value": "138.0"
      },
      {
-      "idx": 31,
-      "rank": 31,
-      "player": "Gabrielle Nichols",
-      "team": "Penn St.",
-      "cls": "So.",
-      "height": "6-2",
+      "idx": 33,
+      "rank": 34,
+      "player": "Dior Charles",
+      "team": "Purdue",
+      "cls": "Sr.",
+      "height": "6-1",
       "position": "MB",
-      "sets": 103,
-      "value": "138.0"
+      "sets": 106,
+      "value": "137.0"
      },
      {
-      "idx": 32,
-      "rank": 33,
+      "idx": 34,
+      "rank": 34,
       "player": "Zoe Humphrey",
       "team": "Georgia Tech",
       "cls": "So.",
@@ -45212,8 +45234,8 @@
       "value": "137.0"
      },
      {
-      "idx": 33,
-      "rank": 33,
+      "idx": 35,
+      "rank": 34,
       "player": "Ziya Munyer",
       "team": "Weber St.",
       "cls": "So.",
@@ -45223,8 +45245,19 @@
       "value": "137.0"
      },
      {
-      "idx": 34,
-      "rank": 35,
+      "idx": 36,
+      "rank": 37,
+      "player": "Alexis Bull",
+      "team": "Eastern Ky.",
+      "cls": "Sr.",
+      "height": "6-2",
+      "position": "MB",
+      "sets": 118,
+      "value": "136.0"
+     },
+     {
+      "idx": 37,
+      "rank": 37,
       "player": "Avary DeBlieck",
       "team": "Loyola Chicago",
       "cls": "Sr.",
@@ -45234,8 +45267,8 @@
       "value": "136.0"
      },
      {
-      "idx": 35,
-      "rank": 35,
+      "idx": 38,
+      "rank": 37,
       "player": "Riley Samuel",
       "team": "George Washington",
       "cls": "Jr.",
@@ -45245,19 +45278,8 @@
       "value": "136.0"
      },
      {
-      "idx": 36,
-      "rank": 35,
-      "player": "Kinsley Young",
-      "team": "TCU",
-      "cls": "Fr.",
-      "height": "6-3",
-      "position": "MB",
-      "sets": 105,
-      "value": "136.0"
-     },
-     {
-      "idx": 37,
-      "rank": 38,
+      "idx": 39,
+      "rank": 40,
       "player": "Pola Bujnarowska",
       "team": "Long Beach St.",
       "cls": "Jr.",
@@ -45267,8 +45289,8 @@
       "value": "135.0"
      },
      {
-      "idx": 38,
-      "rank": 38,
+      "idx": 40,
+      "rank": 40,
       "player": "Zoey Burgess",
       "team": "Arizona St.",
       "cls": "Jr.",
@@ -45278,8 +45300,8 @@
       "value": "135.0"
      },
      {
-      "idx": 39,
-      "rank": 38,
+      "idx": 41,
+      "rank": 40,
       "player": "Kendal Kemp",
       "team": "Georgia",
       "cls": "Sr.",
@@ -45289,8 +45311,8 @@
       "value": "135.0"
      },
      {
-      "idx": 40,
-      "rank": 38,
+      "idx": 42,
+      "rank": 40,
       "player": "Damisi Osibodu",
       "team": "Stony Brook",
       "cls": "So.",
@@ -45300,8 +45322,8 @@
       "value": "135.0"
      },
      {
-      "idx": 41,
-      "rank": 38,
+      "idx": 43,
+      "rank": 40,
       "player": "Molly Welge",
       "team": "Marquette",
       "cls": "Fr.",
@@ -45311,8 +45333,8 @@
       "value": "135.0"
      },
      {
-      "idx": 42,
-      "rank": 43,
+      "idx": 44,
+      "rank": 45,
       "player": "Brooke Bultema",
       "team": "Louisville",
       "cls": "Jr.",
@@ -45322,19 +45344,8 @@
       "value": "134.0"
      },
      {
-      "idx": 43,
-      "rank": 44,
-      "player": "Alexis Bull",
-      "team": "Eastern Ky.",
-      "cls": "Sr.",
-      "height": "6-2",
-      "position": "MB",
-      "sets": 115,
-      "value": "133.0"
-     },
-     {
-      "idx": 44,
-      "rank": 44,
+      "idx": 45,
+      "rank": 46,
       "player": "Ayen Nhial",
       "team": "James Madison",
       "cls": "Jr.",
@@ -45344,8 +45355,8 @@
       "value": "133.0"
      },
      {
-      "idx": 45,
-      "rank": 44,
+      "idx": 46,
+      "rank": 46,
       "player": "Ryleigh Patterson",
       "team": "Harvard",
       "cls": "Sr.",
@@ -45355,8 +45366,8 @@
       "value": "133.0"
      },
      {
-      "idx": 46,
-      "rank": 44,
+      "idx": 47,
+      "rank": 46,
       "player": "Cecily Waynar",
       "team": "Bowling Green",
       "cls": "So.",
@@ -45366,8 +45377,8 @@
       "value": "133.0"
      },
      {
-      "idx": 47,
-      "rank": 48,
+      "idx": 48,
+      "rank": 49,
       "player": "Abigail Cresse",
       "team": "Dayton",
       "cls": "Jr.",
@@ -45377,25 +45388,14 @@
       "value": "132.0"
      },
      {
-      "idx": 48,
-      "rank": 48,
+      "idx": 49,
+      "rank": 49,
       "player": "Andi Jackson",
       "team": "Nebraska",
       "cls": "Sr.",
       "height": "6-3",
       "position": "MB",
       "sets": 99,
-      "value": "132.0"
-     },
-     {
-      "idx": 49,
-      "rank": 48,
-      "player": "Chloe Judd",
-      "team": "Missouri St.",
-      "cls": "So.",
-      "height": "6-1",
-      "position": "MB",
-      "sets": 109,
       "value": "132.0"
      }
     ]
@@ -45836,7 +45836,18 @@
      },
      {
       "idx": 39,
-      "rank": 40,
+      "rank": 39,
+      "player": "Cassidy Trahan",
+      "team": "Eastern Ky.",
+      "cls": "So.",
+      "height": "5-6",
+      "position": "DS",
+      "sets": 118,
+      "value": "500"
+     },
+     {
+      "idx": 40,
+      "rank": 41,
       "player": "Madeline Sanderson",
       "team": "Montana",
       "cls": "So.",
@@ -45846,8 +45857,8 @@
       "value": "498"
      },
      {
-      "idx": 40,
-      "rank": 41,
+      "idx": 41,
+      "rank": 42,
       "player": "Eirini Bitsaktsi",
       "team": "Bradley",
       "cls": "So.",
@@ -45857,8 +45868,8 @@
       "value": "497"
      },
      {
-      "idx": 41,
-      "rank": 41,
+      "idx": 42,
+      "rank": 42,
       "player": "Elle Bruegman",
       "team": "Eastern Wash.",
       "cls": "Sr.",
@@ -45868,8 +45879,8 @@
       "value": "497"
      },
      {
-      "idx": 42,
-      "rank": 41,
+      "idx": 43,
+      "rank": 42,
       "player": "Sophia Tocmo",
       "team": "McNeese",
       "cls": "Fr.",
@@ -45879,8 +45890,8 @@
       "value": "497"
      },
      {
-      "idx": 43,
-      "rank": 41,
+      "idx": 44,
+      "rank": 42,
       "player": "Shaelin White",
       "team": "Sam Houston",
       "cls": "Jr.",
@@ -45890,8 +45901,8 @@
       "value": "497"
      },
      {
-      "idx": 44,
-      "rank": 45,
+      "idx": 45,
+      "rank": 46,
       "player": "Kati Goba",
       "team": "Milwaukee",
       "cls": "Sr.",
@@ -45901,8 +45912,8 @@
       "value": "496"
      },
      {
-      "idx": 45,
-      "rank": 46,
+      "idx": 46,
+      "rank": 47,
       "player": "Avery Gaume",
       "team": "Iona",
       "cls": "Jr.",
@@ -45912,8 +45923,8 @@
       "value": "493"
      },
      {
-      "idx": 46,
-      "rank": 47,
+      "idx": 47,
+      "rank": 48,
       "player": "Whitney Wallace",
       "team": "UC Irvine",
       "cls": "Jr.",
@@ -45923,8 +45934,8 @@
       "value": "491"
      },
      {
-      "idx": 47,
-      "rank": 48,
+      "idx": 48,
+      "rank": 49,
       "player": "Tayler Baron",
       "team": "Western Ky.",
       "cls": "Jr.",
@@ -45934,8 +45945,8 @@
       "value": "490"
      },
      {
-      "idx": 48,
-      "rank": 48,
+      "idx": 49,
+      "rank": 49,
       "player": "Aubri Martin",
       "team": "Mercer",
       "cls": "Jr.",
@@ -45943,17 +45954,6 @@
       "position": "L/DS",
       "sets": 112,
       "value": "490"
-     },
-     {
-      "idx": 49,
-      "rank": 50,
-      "player": "Maya Evens",
-      "team": "Notre Dame",
-      "cls": "So.",
-      "height": "5-6",
-      "position": "L/DS",
-      "sets": 112,
-      "value": "489"
      }
     ]
    },
@@ -45998,6 +45998,28 @@
      {
       "idx": 3,
       "rank": 4,
+      "player": "Suli Davis",
+      "team": "SMU",
+      "cls": "So.",
+      "height": "6-2",
+      "position": "OH",
+      "sets": 115,
+      "value": "554"
+     },
+     {
+      "idx": 4,
+      "rank": 5,
+      "player": "Kennedy Martin",
+      "team": "Penn St.",
+      "cls": "Sr.",
+      "height": "6-6",
+      "position": "RS",
+      "sets": 110,
+      "value": "551"
+     },
+     {
+      "idx": 5,
+      "rank": 6,
       "player": "Jurnee Robinson",
       "team": "LSU",
       "cls": "Sr.",
@@ -46007,8 +46029,8 @@
       "value": "546"
      },
      {
-      "idx": 4,
-      "rank": 5,
+      "idx": 6,
+      "rank": 7,
       "player": "Kiera Hamilton",
       "team": "George Mason",
       "cls": "So.",
@@ -46018,19 +46040,8 @@
       "value": "539"
      },
      {
-      "idx": 5,
-      "rank": 6,
-      "player": "Kennedy Martin",
-      "team": "Penn St.",
-      "cls": "Sr.",
-      "height": "6-6",
-      "position": "RS",
-      "sets": 107,
-      "value": "534"
-     },
-     {
-      "idx": 6,
-      "rank": 7,
+      "idx": 7,
+      "rank": 8,
       "player": "Sylvie Zgonc",
       "team": "South Dakota St.",
       "cls": "Sr.",
@@ -46040,8 +46051,8 @@
       "value": "533"
      },
      {
-      "idx": 7,
-      "rank": 8,
+      "idx": 8,
+      "rank": 9,
       "player": "Kennedy Louisell",
       "team": "James Madison",
       "cls": "Sr.",
@@ -46049,17 +46060,6 @@
       "position": "OH",
       "sets": 103,
       "value": "530"
-     },
-     {
-      "idx": 8,
-      "rank": 9,
-      "player": "Suli Davis",
-      "team": "SMU",
-      "cls": "So.",
-      "height": "6-2",
-      "position": "OH",
-      "sets": 110,
-      "value": "522"
      },
      {
       "idx": 9,
@@ -46250,7 +46250,18 @@
      },
      {
       "idx": 26,
-      "rank": 27,
+      "rank": 26,
+      "player": "Becca Kelley",
+      "team": "TCU",
+      "cls": "Jr.",
+      "height": "6-3",
+      "position": "OH",
+      "sets": 109,
+      "value": "468"
+     },
+     {
+      "idx": 27,
+      "rank": 28,
       "player": "Ally Cordes",
       "team": "Samford",
       "cls": "Sr.",
@@ -46260,8 +46271,8 @@
       "value": "464"
      },
      {
-      "idx": 27,
-      "rank": 28,
+      "idx": 28,
+      "rank": 29,
       "player": "Kyra McKelvey",
       "team": "Southeastern La.",
       "cls": "Sr.",
@@ -46271,8 +46282,8 @@
       "value": "463"
      },
      {
-      "idx": 28,
-      "rank": 29,
+      "idx": 29,
+      "rank": 30,
       "player": "Alida Bennour",
       "team": "Georgia Tech",
       "cls": "Fr.",
@@ -46282,8 +46293,8 @@
       "value": "462"
      },
      {
-      "idx": 29,
-      "rank": 29,
+      "idx": 30,
+      "rank": 30,
       "player": "Brooklyn DeLeye",
       "team": "Kentucky",
       "cls": "Sr.",
@@ -46293,19 +46304,8 @@
       "value": "462"
      },
      {
-      "idx": 30,
-      "rank": 31,
-      "player": "Becca Kelley",
-      "team": "TCU",
-      "cls": "Jr.",
-      "height": "6-3",
-      "position": "OH",
-      "sets": 105,
-      "value": "457"
-     },
-     {
       "idx": 31,
-      "rank": 31,
+      "rank": 32,
       "player": "Sydney Nolan",
       "team": "Cincinnati",
       "cls": "Sr.",
@@ -46317,6 +46317,17 @@
      {
       "idx": 32,
       "rank": 33,
+      "player": "Taylor Stanley",
+      "team": "Kansas",
+      "cls": "Fr.",
+      "height": "6-3",
+      "position": "OH",
+      "sets": 107,
+      "value": "455"
+     },
+     {
+      "idx": 33,
+      "rank": 34,
       "player": "Molly McCluskey",
       "team": "UC San Diego",
       "cls": "Jr.",
@@ -46326,8 +46337,8 @@
       "value": "454"
      },
      {
-      "idx": 33,
-      "rank": 33,
+      "idx": 34,
+      "rank": 34,
       "player": "Leyna Nguyen",
       "team": "Loyola Chicago",
       "cls": "So.",
@@ -46337,8 +46348,8 @@
       "value": "454"
      },
      {
-      "idx": 34,
-      "rank": 35,
+      "idx": 35,
+      "rank": 36,
       "player": "Addison Massey",
       "team": "Kansas St.",
       "cls": "Fr.",
@@ -46348,8 +46359,19 @@
       "value": "451"
      },
      {
-      "idx": 35,
+      "idx": 36,
       "rank": 36,
+      "player": "Mckenna Wucherer",
+      "team": "Minnesota",
+      "cls": "Sr.",
+      "height": "6-1",
+      "position": "OH",
+      "sets": 105,
+      "value": "451"
+     },
+     {
+      "idx": 37,
+      "rank": 38,
       "player": "Kennedi Rogers",
       "team": "Tennessee",
       "cls": "So.",
@@ -46359,8 +46381,8 @@
       "value": "450"
      },
      {
-      "idx": 36,
-      "rank": 37,
+      "idx": 38,
+      "rank": 39,
       "player": "Reagan Nelson",
       "team": "Southeast Mo. St.",
       "cls": "So.",
@@ -46370,8 +46392,8 @@
       "value": "449"
      },
      {
-      "idx": 37,
-      "rank": 37,
+      "idx": 39,
+      "rank": 39,
       "player": "Reese Ricketts",
       "team": "North Ala.",
       "cls": "Jr.",
@@ -46381,8 +46403,8 @@
       "value": "449"
      },
      {
-      "idx": 38,
-      "rank": 39,
+      "idx": 40,
+      "rank": 41,
       "player": "Gabi Martinez",
       "team": "UC Santa Barbara",
       "cls": "So.",
@@ -46392,8 +46414,8 @@
       "value": "446"
      },
      {
-      "idx": 39,
-      "rank": 39,
+      "idx": 41,
+      "rank": 41,
       "player": "Emersen Schrom",
       "team": "Duquesne",
       "cls": "Jr.",
@@ -46403,8 +46425,8 @@
       "value": "446"
      },
      {
-      "idx": 40,
-      "rank": 41,
+      "idx": 42,
+      "rank": 43,
       "player": "Avery Hobson",
       "team": "Bowling Green",
       "cls": "Sr.",
@@ -46414,8 +46436,8 @@
       "value": "445"
      },
      {
-      "idx": 41,
-      "rank": 41,
+      "idx": 43,
+      "rank": 43,
       "player": "Carola Tesoro",
       "team": "St. John's (NY)",
       "cls": "Fr.",
@@ -46425,8 +46447,8 @@
       "value": "445"
      },
      {
-      "idx": 42,
-      "rank": 43,
+      "idx": 44,
+      "rank": 45,
       "player": "Cassidy Hartman",
       "team": "UNI",
       "cls": "Sr.",
@@ -46436,8 +46458,8 @@
       "value": "443"
      },
      {
-      "idx": 43,
-      "rank": 44,
+      "idx": 45,
+      "rank": 46,
       "player": "Ana Burilovic",
       "team": "Colorado",
       "cls": "Sr.",
@@ -46447,8 +46469,8 @@
       "value": "442"
      },
      {
-      "idx": 44,
-      "rank": 44,
+      "idx": 46,
+      "rank": 46,
       "player": "Ashby Willis",
       "team": "Southern Ind.",
       "cls": "Sr.",
@@ -46458,8 +46480,8 @@
       "value": "442"
      },
      {
-      "idx": 45,
-      "rank": 46,
+      "idx": 47,
+      "rank": 48,
       "player": "Starr Williams",
       "team": "Grand Canyon",
       "cls": "Sr.",
@@ -46469,19 +46491,8 @@
       "value": "441"
      },
      {
-      "idx": 46,
-      "rank": 47,
-      "player": "Taylor Stanley",
-      "team": "Kansas",
-      "cls": "Fr.",
-      "height": "6-3",
-      "position": "OH",
-      "sets": 103,
-      "value": "440"
-     },
-     {
-      "idx": 47,
-      "rank": 48,
+      "idx": 48,
+      "rank": 49,
       "player": "Emma Fredrick",
       "team": "Cal Poly",
       "cls": "Sr.",
@@ -46491,8 +46502,8 @@
       "value": "439"
      },
      {
-      "idx": 48,
-      "rank": 48,
+      "idx": 49,
+      "rank": 49,
       "player": "Nataly Moravec",
       "team": "Duke",
       "cls": "Sr.",
@@ -46500,17 +46511,6 @@
       "position": "OH",
       "sets": 107,
       "value": "439"
-     },
-     {
-      "idx": 49,
-      "rank": 50,
-      "player": "Gracie Furlong",
-      "team": "Bradley",
-      "cls": "So.",
-      "height": "5-9",
-      "position": "OH",
-      "sets": 120,
-      "value": "438"
      }
     ]
    },
@@ -46527,7 +46527,7 @@
       "cls": "Sr.",
       "height": "5-11",
       "position": "S",
-      "sets": 115,
+      "sets": 118,
       "value": "12"
      },
      {
@@ -46804,7 +46804,7 @@
     "confW": 17,
     "confL": 1,
     "remaining": 0,
-    "pVsAverage": 0.8123
+    "pVsAverage": 0.8137
    },
    {
     "team": "Arizona St.",
@@ -46812,7 +46812,7 @@
     "confW": 16,
     "confL": 2,
     "remaining": 0,
-    "pVsAverage": 0.8196
+    "pVsAverage": 0.821
    },
    {
     "team": "TCU",
@@ -46820,7 +46820,7 @@
     "confW": 12,
     "confL": 6,
     "remaining": 0,
-    "pVsAverage": 0.7314
+    "pVsAverage": 0.7332
    },
    {
     "team": "Colorado",
@@ -46828,7 +46828,7 @@
     "confW": 11,
     "confL": 7,
     "remaining": 0,
-    "pVsAverage": 0.6278
+    "pVsAverage": 0.63
    },
    {
     "team": "Baylor",
@@ -46836,7 +46836,7 @@
     "confW": 10,
     "confL": 8,
     "remaining": 0,
-    "pVsAverage": 0.6716
+    "pVsAverage": 0.6736
    },
    {
     "team": "UCF",
@@ -46844,7 +46844,7 @@
     "confW": 9,
     "confL": 9,
     "remaining": 0,
-    "pVsAverage": 0.3987
+    "pVsAverage": 0.3978
    },
    {
     "team": "Iowa St.",
@@ -46852,7 +46852,7 @@
     "confW": 9,
     "confL": 9,
     "remaining": 0,
-    "pVsAverage": 0.4522
+    "pVsAverage": 0.4515
    },
    {
     "team": "Utah",
@@ -46860,7 +46860,7 @@
     "confW": 8,
     "confL": 10,
     "remaining": 0,
-    "pVsAverage": 0.4956
+    "pVsAverage": 0.4953
    },
    {
     "team": "Cincinnati",
@@ -46868,7 +46868,7 @@
     "confW": 7,
     "confL": 11,
     "remaining": 0,
-    "pVsAverage": 0.3456
+    "pVsAverage": 0.3435
    },
    {
     "team": "Houston",
@@ -46876,7 +46876,7 @@
     "confW": 7,
     "confL": 11,
     "remaining": 0,
-    "pVsAverage": 0.2685
+    "pVsAverage": 0.2672
    },
    {
     "team": "Kansas St.",
@@ -46884,7 +46884,7 @@
     "confW": 6,
     "confL": 12,
     "remaining": 0,
-    "pVsAverage": 0.3827
+    "pVsAverage": 0.3803
    },
    {
     "team": "West Virginia",
@@ -46892,7 +46892,7 @@
     "confW": 6,
     "confL": 12,
     "remaining": 0,
-    "pVsAverage": 0.3257
+    "pVsAverage": 0.3247
    },
    {
     "team": "Arizona",
@@ -46900,7 +46900,7 @@
     "confW": 2,
     "confL": 16,
     "remaining": 0,
-    "pVsAverage": 0.2543
+    "pVsAverage": 0.2527
    },
    {
     "team": "Texas Tech",
@@ -46908,165 +46908,165 @@
     "confW": 1,
     "confL": 17,
     "remaining": 0,
-    "pVsAverage": 0.1461
+    "pVsAverage": 0.1448
    }
   ],
   "rpi": {
    "wins": 23,
    "played": 30,
-   "owp": 0.62958,
-   "oowp": 0.58693,
+   "owp": 0.62783,
+   "oowp": 0.58626,
    "field": [
-    0.71153,
-    0.70064,
-    0.67986,
-    0.67734,
-    0.67718,
-    0.67247,
-    0.67121,
-    0.67026,
-    0.67016,
-    0.66877,
-    0.66769,
-    0.65537,
-    0.65015,
-    0.6501,
-    0.64718,
-    0.64608,
-    0.64466,
-    0.63881,
-    0.63226,
-    0.6291,
-    0.62856,
-    0.6278,
-    0.62236,
-    0.62208,
-    0.62156,
-    0.62129,
-    0.61975,
-    0.61832,
-    0.618,
-    0.618,
-    0.6177,
-    0.61573,
-    0.61455,
-    0.60835,
-    0.60605,
-    0.60465,
-    0.60418,
-    0.60383,
-    0.59995,
-    0.59893,
-    0.59849,
-    0.59842,
-    0.59741,
-    0.59447,
-    0.59436,
-    0.59204,
-    0.59116,
-    0.59099,
-    0.5901,
-    0.58971,
-    0.58848,
-    0.58784,
-    0.58716,
-    0.5837,
+    0.71184,
+    0.70076,
+    0.68002,
+    0.67747,
+    0.67624,
+    0.67234,
+    0.67194,
+    0.67082,
+    0.66971,
+    0.66816,
+    0.66691,
+    0.65197,
+    0.64999,
+    0.64969,
+    0.64881,
+    0.64464,
+    0.64062,
+    0.6387,
+    0.6312,
+    0.62874,
+    0.62869,
+    0.62855,
+    0.62775,
+    0.62202,
+    0.62162,
+    0.62134,
+    0.61976,
+    0.61796,
+    0.61732,
+    0.61712,
+    0.61709,
+    0.61536,
+    0.61452,
+    0.60748,
+    0.60606,
+    0.60456,
+    0.6038,
+    0.60378,
+    0.59986,
+    0.599,
+    0.59847,
+    0.59838,
+    0.5974,
+    0.59434,
+    0.59415,
+    0.59202,
+    0.59143,
+    0.59097,
+    0.59008,
+    0.58941,
+    0.58846,
+    0.5878,
+    0.58706,
+    0.58311,
     0.58307,
-    0.58278,
-    0.58174,
-    0.57743,
-    0.57549,
-    0.57405,
-    0.57208,
-    0.57204,
-    0.57165,
-    0.57047,
+    0.58226,
+    0.5818,
+    0.57738,
+    0.57574,
+    0.57423,
+    0.57203,
+    0.57174,
+    0.57146,
+    0.57045,
     0.57038,
     0.56797,
-    0.56585,
-    0.56412,
-    0.56369,
-    0.56295,
-    0.56286,
-    0.56173,
-    0.56067,
-    0.56013,
+    0.56581,
+    0.5641,
+    0.5631,
+    0.56257,
+    0.56227,
+    0.56179,
+    0.56024,
+    0.5602,
     0.55973,
-    0.55789,
-    0.55751,
-    0.55704,
+    0.55784,
+    0.5575,
+    0.55666,
     0.55584,
-    0.55549,
-    0.55515,
-    0.55512,
-    0.5549,
-    0.55352,
-    0.55314,
-    0.55297,
-    0.55203,
-    0.55152,
-    0.55119,
-    0.55004,
-    0.5472,
-    0.54649,
+    0.55566,
+    0.55524,
+    0.55508,
+    0.55401,
+    0.55316,
+    0.55313,
+    0.55236,
+    0.55197,
+    0.55149,
+    0.55091,
+    0.54998,
+    0.54719,
+    0.54554,
     0.54378,
-    0.54375,
-    0.54142,
-    0.54136,
-    0.54053,
+    0.54374,
+    0.54135,
+    0.54081,
+    0.54051,
     0.53953,
-    0.53942,
-    0.53879,
-    0.53726,
-    0.53708,
-    0.53444,
-    0.53419,
-    0.53382,
-    0.53303,
-    0.53248,
-    0.5321,
-    0.53068,
-    0.53064,
-    0.53062,
-    0.5301,
-    0.52975,
-    0.52898,
+    0.53941,
+    0.53878,
+    0.53732,
+    0.53648,
+    0.53415,
+    0.53386,
+    0.53375,
+    0.53299,
+    0.53157,
+    0.53142,
+    0.53066,
+    0.53063,
+    0.53004,
+    0.52991,
+    0.5297,
+    0.5289,
     0.52829,
-    0.52796,
-    0.52724,
-    0.52689,
-    0.52619,
+    0.52793,
+    0.52723,
+    0.52682,
+    0.52618,
     0.52491,
-    0.5245,
-    0.52419,
+    0.52451,
+    0.52416,
     0.52387,
-    0.52377,
-    0.52336,
-    0.52299,
-    0.52218,
-    0.52076,
-    0.52014,
-    0.51977,
+    0.52332,
+    0.52316,
+    0.52297,
+    0.52217,
+    0.5207,
+    0.52013,
+    0.51972,
     0.51872,
-    0.5182,
-    0.51815,
-    0.51768,
-    0.51709,
+    0.51811,
+    0.51775,
+    0.51773,
+    0.51707,
     0.51699,
     0.51685,
-    0.51674,
-    0.51407,
-    0.51353,
-    0.51337,
-    0.51328,
-    0.51248,
-    0.51166,
-    0.51108,
-    0.51087,
-    0.51084,
+    0.51673,
+    0.51403,
+    0.51352,
+    0.51331,
+    0.51326,
+    0.51247,
+    0.51165,
+    0.51085,
+    0.51081,
+    0.51069,
     0.51059,
-    0.51023,
-    0.50951
+    0.51016,
+    0.50947
    ],
    "atLargeCutoff": 45
   }
