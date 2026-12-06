@@ -251,7 +251,8 @@
   "2026-12-02": true,
   "2026-12-03": true,
   "2026-12-04": true,
-  "2026-12-05": true
+  "2026-12-05": true,
+  "2026-12-06": true
  },
  "games": {
   "6479442": {
@@ -704,10 +705,10 @@
   },
   "6645214": {
    "date": "2026-12-05",
-   "final": false,
+   "final": true,
    "home": "Kansas",
    "away": "Minnesota",
-   "boxscored": false
+   "boxscored": true
   }
  },
  "big12Games": {
@@ -13688,6 +13689,27 @@
     "inConference": false
    },
    "conferenceGame": false
+  },
+  "6645214": {
+   "date": "2026-12-05",
+   "season": "2026",
+   "home": {
+    "name": "Kansas",
+    "seo": "kansas",
+    "score": 3,
+    "winner": true,
+    "rank": null,
+    "inConference": true
+   },
+   "away": {
+    "name": "Minnesota",
+    "seo": "minnesota",
+    "score": 1,
+    "winner": false,
+    "rank": null,
+    "inConference": false
+   },
+   "conferenceGame": false
   }
  },
  "indexVersion": 4,
@@ -20201,6 +20223,14 @@
    ],
    "boxscored": true
   },
+  "6645203": {
+   "date": "2026-12-05",
+   "season": "2026",
+   "teams": [
+    "Penn St."
+   ],
+   "boxscored": true
+  },
   "6645205": {
    "date": "2026-12-04",
    "season": "2026",
@@ -20236,6 +20266,14 @@
    ],
    "boxscored": true
   },
+  "6645209": {
+   "date": "2026-12-05",
+   "season": "2026",
+   "teams": [
+    "Purdue"
+   ],
+   "boxscored": true
+  },
   "6645211": {
    "date": "2026-12-04",
    "season": "2026",
@@ -20251,6 +20289,14 @@
    "teams": [
     "BYU",
     "Texas A&M"
+   ],
+   "boxscored": true
+  },
+  "6645214": {
+   "date": "2026-12-05",
+   "season": "2026",
+   "teams": [
+    "Minnesota"
    ],
    "boxscored": true
   },
