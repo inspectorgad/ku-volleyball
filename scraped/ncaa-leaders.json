@@ -1,12 +1,12 @@
 {
- "capturedAt": "2026-12-06T02:41:56.913Z",
+ "capturedAt": "2026-12-06T09:24:58.008Z",
  "sport": "Women's Volleyball",
  "categories": [
   {
    "id": "42",
    "name": "Aces Per Set",
    "title": "Aces Per Set",
-   "updated": "Saturday, December 05, 2026 12:12 am - Through games Friday, December 04, 2026",
+   "updated": "Saturday, December 05, 2026 11:12 pm - Through games Saturday, December 05, 2026",
    "rows": [
     {
      "Rank": "1",
@@ -197,6 +197,17 @@
     },
     {
      "Rank": "18",
+     "Name": "Ava Poinsett",
+     "Team": "Yale",
+     "Cl": "So.",
+     "Height": "6-0",
+     "Position": "OH",
+     "S": "93",
+     "Aces": "48",
+     "Per Set": ".52"
+    },
+    {
+     "Rank": "19",
      "Name": "Kalina Calvillo",
      "Team": "Troy",
      "Cl": "Jr.",
@@ -207,7 +218,7 @@
      "Per Set": ".52"
     },
     {
-     "Rank": "19",
+     "Rank": "20",
      "Name": "Emma Isroff",
      "Team": "Canisius",
      "Cl": "Jr.",
@@ -218,7 +229,7 @@
      "Per Set": ".51"
     },
     {
-     "Rank": "20",
+     "Rank": "21",
      "Name": "Kate Rush",
      "Team": "Western Ky.",
      "Cl": "So.",
@@ -229,7 +240,7 @@
      "Per Set": ".51"
     },
     {
-     "Rank": "21",
+     "Rank": "22",
      "Name": "Kennedy Louisell",
      "Team": "James Madison",
      "Cl": "Sr.",
@@ -240,7 +251,7 @@
      "Per Set": ".50"
     },
     {
-     "Rank": "22",
+     "Rank": "23",
      "Name": "Addie Huber",
      "Team": "Loyola Maryland",
      "Cl": "So.",
@@ -284,7 +295,7 @@
      "Per Set": ".50"
     },
     {
-     "Rank": "26",
+     "Rank": "27",
      "Name": "Breylan Fairley",
      "Team": "N.C. Central",
      "Cl": "Fr.",
@@ -295,7 +306,18 @@
      "Per Set": ".50"
     },
     {
-     "Rank": "27",
+     "Rank": "-",
+     "Name": "Mckenna Wucherer",
+     "Team": "Minnesota",
+     "Cl": "Sr.",
+     "Height": "6-1",
+     "Position": "OH",
+     "S": "105",
+     "Aces": "52",
+     "Per Set": ".50"
+    },
+    {
+     "Rank": "29",
      "Name": "Gabi Zachariasen",
      "Team": "South Dakota",
      "Cl": "Fr.",
@@ -306,18 +328,7 @@
      "Per Set": ".49"
     },
     {
-     "Rank": "28",
-     "Name": "Ava Poinsett",
-     "Team": "Yale",
-     "Cl": "So.",
-     "Height": "6-0",
-     "Position": "OH",
-     "S": "90",
-     "Aces": "44",
-     "Per Set": ".49"
-    },
-    {
-     "Rank": "29",
+     "Rank": "30",
      "Name": "Tekoa Barnes",
      "Team": "Oklahoma",
      "Cl": "So.",
@@ -328,7 +339,7 @@
      "Per Set": ".49"
     },
     {
-     "Rank": "30",
+     "Rank": "31",
      "Name": "Ariana Rodriguez",
      "Team": "Miami (FL)",
      "Cl": "Sr.",
@@ -336,17 +347,6 @@
      "Position": "S",
      "S": "103",
      "Aces": "50",
-     "Per Set": ".49"
-    },
-    {
-     "Rank": "31",
-     "Name": "Mckenna Wucherer",
-     "Team": "Minnesota",
-     "Cl": "Sr.",
-     "Height": "6-1",
-     "Position": "OH",
-     "S": "101",
-     "Aces": "49",
      "Per Set": ".49"
     },
     {
@@ -373,17 +373,6 @@
     },
     {
      "Rank": "34",
-     "Name": "Maya Harris",
-     "Team": "Illinois",
-     "Cl": "Fr.",
-     "Height": "6-0",
-     "Position": "OH",
-     "S": "114",
-     "Aces": "54",
-     "Per Set": ".47"
-    },
-    {
-     "Rank": "35",
      "Name": "Gabi Martinez",
      "Team": "UC Santa Barbara",
      "Cl": "So.",
@@ -394,7 +383,7 @@
      "Per Set": ".47"
     },
     {
-     "Rank": "36",
+     "Rank": "35",
      "Name": "Ines Losada",
      "Team": "Colorado",
      "Cl": "So.",
@@ -402,6 +391,17 @@
      "Position": "OH",
      "S": "87",
      "Aces": "41",
+     "Per Set": ".47"
+    },
+    {
+     "Rank": "36",
+     "Name": "Maya Harris",
+     "Team": "Illinois",
+     "Cl": "Fr.",
+     "Height": "6-0",
+     "Position": "OH",
+     "S": "119",
+     "Aces": "56",
      "Per Set": ".47"
     },
     {
@@ -564,7 +564,7 @@
    "id": "3",
    "name": "Assists Per Set",
    "title": "Assists Per Set",
-   "updated": "Saturday, December 05, 2026 12:12 am - Through games Friday, December 04, 2026",
+   "updated": "Saturday, December 05, 2026 11:12 pm - Through games Saturday, December 05, 2026",
    "rows": [
     {
      "Rank": "1",
@@ -595,9 +595,9 @@
      "Cl": "Jr.",
      "Height": "6-0",
      "Position": "S",
-     "S": "95",
-     "Assists": "1107",
-     "Per Set": "11.65"
+     "S": "99",
+     "Assists": "1157",
+     "Per Set": "11.69"
     },
     {
      "Rank": "4",
@@ -639,23 +639,12 @@
      "Cl": "Sr.",
      "Height": "6-2",
      "Position": "S",
-     "S": "105",
-     "Assists": "1153",
-     "Per Set": "10.98"
+     "S": "108",
+     "Assists": "1193",
+     "Per Set": "11.05"
     },
     {
      "Rank": "8",
-     "Name": "Hannah Beauford",
-     "Team": "SMU",
-     "Cl": "Fr.",
-     "Height": "5-11",
-     "Position": "S",
-     "S": "110",
-     "Assists": "1205",
-     "Per Set": "10.95"
-    },
-    {
-     "Rank": "9",
      "Name": "Caroline Kerr",
      "Team": "Tennessee",
      "Cl": "Sr.",
@@ -663,6 +652,17 @@
      "Position": "S",
      "S": "106",
      "Assists": "1161",
+     "Per Set": "10.95"
+    },
+    {
+     "Rank": "9",
+     "Name": "Reese Messer",
+     "Team": "Kansas",
+     "Cl": "So.",
+     "Height": "5-11",
+     "Position": "S",
+     "S": "104",
+     "Assists": "1139",
      "Per Set": "10.95"
     },
     {
@@ -678,6 +678,17 @@
     },
     {
      "Rank": "11",
+     "Name": "Hannah Beauford",
+     "Team": "SMU",
+     "Cl": "Fr.",
+     "Height": "5-11",
+     "Position": "S",
+     "S": "115",
+     "Assists": "1257",
+     "Per Set": "10.93"
+    },
+    {
+     "Rank": "12",
      "Name": "Kelsey Schenck",
      "Team": "Lipscomb",
      "Cl": "Jr.",
@@ -688,7 +699,7 @@
      "Per Set": "10.92"
     },
     {
-     "Rank": "12",
+     "Rank": "13",
      "Name": "Kaci Johnson",
      "Team": "Lindenwood",
      "Cl": "Jr.",
@@ -699,7 +710,7 @@
      "Per Set": "10.89"
     },
     {
-     "Rank": "13",
+     "Rank": "14",
      "Name": "Deniz Dakak",
      "Team": "American",
      "Cl": "Jr.",
@@ -710,29 +721,7 @@
      "Per Set": "10.88"
     },
     {
-     "Rank": "14",
-     "Name": "Reese Messer",
-     "Team": "Kansas",
-     "Cl": "So.",
-     "Height": "5-11",
-     "Position": "S",
-     "S": "100",
-     "Assists": "1087",
-     "Per Set": "10.87"
-    },
-    {
      "Rank": "15",
-     "Name": "Taylor Anderson",
-     "Team": "Purdue",
-     "Cl": "Sr.",
-     "Height": "6-1",
-     "Position": "S",
-     "S": "107",
-     "Assists": "1149",
-     "Per Set": "10.74"
-    },
-    {
-     "Rank": "16",
      "Name": "Marina Crownover",
      "Team": "Oregon",
      "Cl": "Sr.",
@@ -743,7 +732,7 @@
      "Per Set": "10.71"
     },
     {
-     "Rank": "17",
+     "Rank": "16",
      "Name": "Sara Toth",
      "Team": "Maryland",
      "Cl": "So.",
@@ -754,18 +743,18 @@
      "Per Set": "10.69"
     },
     {
-     "Rank": "18",
-     "Name": "Logan Parks",
-     "Team": "Stanford",
+     "Rank": "17",
+     "Name": "Teodora Kričković",
+     "Team": "Indiana",
      "Cl": "So.",
-     "Height": "6-0",
+     "Height": "6-2",
      "Position": "S",
-     "S": "101",
-     "Assists": "1079",
-     "Per Set": "10.68"
+     "S": "110",
+     "Assists": "1173",
+     "Per Set": "10.66"
     },
     {
-     "Rank": "19",
+     "Rank": "18",
      "Name": "Reese Booth",
      "Team": "UNI",
      "Cl": "Jr.",
@@ -774,6 +763,17 @@
      "S": "100",
      "Assists": "1066",
      "Per Set": "10.66"
+    },
+    {
+     "Rank": "19",
+     "Name": "Taylor Anderson",
+     "Team": "Purdue",
+     "Cl": "Sr.",
+     "Height": "6-1",
+     "Position": "S",
+     "S": "110",
+     "Assists": "1172",
+     "Per Set": "10.65"
     },
     {
      "Rank": "20",
@@ -788,24 +788,24 @@
     },
     {
      "Rank": "21",
+     "Name": "Logan Parks",
+     "Team": "Stanford",
+     "Cl": "So.",
+     "Height": "6-0",
+     "Position": "S",
+     "S": "106",
+     "Assists": "1125",
+     "Per Set": "10.61"
+    },
+    {
+     "Rank": "22",
      "Name": "Taylor Parks",
      "Team": "Florida",
      "Cl": "Jr.",
      "Height": "5-11",
      "Position": "S",
-     "S": "95",
-     "Assists": "1009",
-     "Per Set": "10.62"
-    },
-    {
-     "Rank": "22",
-     "Name": "Teodora Kričković",
-     "Team": "Indiana",
-     "Cl": "So.",
-     "Height": "6-2",
-     "Position": "S",
-     "S": "106",
-     "Assists": "1125",
+     "S": "100",
+     "Assists": "1061",
      "Per Set": "10.61"
     },
     {
@@ -964,17 +964,6 @@
     },
     {
      "Rank": "37",
-     "Name": "Stella Swenson",
-     "Team": "Minnesota",
-     "Cl": "So.",
-     "Height": "6-1",
-     "Position": "S",
-     "S": "101",
-     "Assists": "1045",
-     "Per Set": "10.35"
-    },
-    {
-     "Rank": "38",
      "Name": "Isabel Ostvig",
      "Team": "UMBC",
      "Cl": "Jr.",
@@ -985,7 +974,7 @@
      "Per Set": "10.34"
     },
     {
-     "Rank": "39",
+     "Rank": "38",
      "Name": "Ariana Rodriguez",
      "Team": "Miami (FL)",
      "Cl": "Sr.",
@@ -996,7 +985,7 @@
      "Per Set": "10.32"
     },
     {
-     "Rank": "40",
+     "Rank": "39",
      "Name": "Nayelis Cabello",
      "Team": "Louisville",
      "Cl": "Jr.",
@@ -1005,6 +994,17 @@
      "S": "108",
      "Assists": "1113",
      "Per Set": "10.31"
+    },
+    {
+     "Rank": "40",
+     "Name": "Stella Swenson",
+     "Team": "Minnesota",
+     "Cl": "So.",
+     "Height": "6-1",
+     "Position": "S",
+     "S": "105",
+     "Assists": "1079",
+     "Per Set": "10.28"
     },
     {
      "Rank": "41",
@@ -1122,7 +1122,7 @@
    "id": "890",
    "name": "Attacks Per Set",
    "title": "Attacks Per Set",
-   "updated": "Saturday, December 05, 2026 12:12 am - Through games Friday, December 04, 2026",
+   "updated": "Saturday, December 05, 2026 11:12 pm - Through games Saturday, December 05, 2026",
    "rows": [
     {
      "Rank": "1",
@@ -1230,6 +1230,19 @@
     },
     {
      "Rank": "9",
+     "Name": "Suli Davis",
+     "Team": "SMU",
+     "Cl": "So.",
+     "Height": "6-2",
+     "Position": "OH",
+     "S": "115",
+     "Kills": "554",
+     "Errors": "189",
+     "Total Attacks": "1374",
+     "Per Set": "11.95"
+    },
+    {
+     "Rank": "10",
      "Name": "Pinar Erol",
      "Team": "UAlbany",
      "Cl": "Jr.",
@@ -1242,7 +1255,7 @@
      "Per Set": "11.89"
     },
     {
-     "Rank": "10",
+     "Rank": "11",
      "Name": "Ksenia Rakhmanchik",
      "Team": "Baylor",
      "Cl": "So.",
@@ -1255,7 +1268,7 @@
      "Per Set": "11.85"
     },
     {
-     "Rank": "11",
+     "Rank": "12",
      "Name": "Kiera Hamilton",
      "Team": "George Mason",
      "Cl": "So.",
@@ -1266,19 +1279,6 @@
      "Errors": "225",
      "Total Attacks": "1360",
      "Per Set": "11.83"
-    },
-    {
-     "Rank": "12",
-     "Name": "Suli Davis",
-     "Team": "SMU",
-     "Cl": "So.",
-     "Height": "6-2",
-     "Position": "OH",
-     "S": "110",
-     "Kills": "522",
-     "Errors": "180",
-     "Total Attacks": "1300",
-     "Per Set": "11.82"
     },
     {
      "Rank": "13",
@@ -1607,19 +1607,6 @@
     },
     {
      "Rank": "38",
-     "Name": "Mckenna Wucherer",
-     "Team": "Minnesota",
-     "Cl": "Sr.",
-     "Height": "6-1",
-     "Position": "OH",
-     "S": "101",
-     "Kills": "428",
-     "Errors": "122",
-     "Total Attacks": "1111",
-     "Per Set": "11.00"
-    },
-    {
-     "Rank": "39",
      "Name": "Carson Tyler",
      "Team": "Marquette",
      "Cl": "Jr.",
@@ -1632,7 +1619,7 @@
      "Per Set": "10.99"
     },
     {
-     "Rank": "40",
+     "Rank": "39",
      "Name": "Avery Hobson",
      "Team": "Bowling Green",
      "Cl": "Sr.",
@@ -1642,6 +1629,19 @@
      "Kills": "445",
      "Errors": "181",
      "Total Attacks": "1263",
+     "Per Set": "10.98"
+    },
+    {
+     "Rank": "40",
+     "Name": "Mckenna Wucherer",
+     "Team": "Minnesota",
+     "Cl": "Sr.",
+     "Height": "6-1",
+     "Position": "OH",
+     "S": "105",
+     "Kills": "451",
+     "Errors": "127",
+     "Total Attacks": "1153",
      "Per Set": "10.98"
     },
     {
@@ -1672,19 +1672,6 @@
     },
     {
      "Rank": "43",
-     "Name": "Torrey Stafford",
-     "Team": "Texas",
-     "Cl": "Sr.",
-     "Height": "6-2",
-     "Position": "OH",
-     "S": "91",
-     "Kills": "408",
-     "Errors": "123",
-     "Total Attacks": "996",
-     "Per Set": "10.95"
-    },
-    {
-     "Rank": "44",
      "Name": "Ana Burilovic",
      "Team": "Colorado",
      "Cl": "Sr.",
@@ -1697,7 +1684,7 @@
      "Per Set": "10.94"
     },
     {
-     "Rank": "45",
+     "Rank": "44",
      "Name": "Alayna Pierce",
      "Team": "Tennessee Tech",
      "Cl": "Jr.",
@@ -1708,6 +1695,19 @@
      "Errors": "232",
      "Total Attacks": "1277",
      "Per Set": "10.91"
+    },
+    {
+     "Rank": "45",
+     "Name": "Torrey Stafford",
+     "Team": "Texas",
+     "Cl": "Sr.",
+     "Height": "6-2",
+     "Position": "OH",
+     "S": "95",
+     "Kills": "424",
+     "Errors": "131",
+     "Total Attacks": "1035",
+     "Per Set": "10.89"
     },
     {
      "Rank": "46",
@@ -1729,10 +1729,10 @@
      "Cl": "Sr.",
      "Height": "6-6",
      "Position": "RS",
-     "S": "107",
-     "Kills": "534",
-     "Errors": "112",
-     "Total Attacks": "1162",
+     "S": "110",
+     "Kills": "551",
+     "Errors": "114",
+     "Total Attacks": "1195",
      "Per Set": "10.86"
     },
     {
@@ -1780,7 +1780,7 @@
    "id": "43",
    "name": "Blocks Per Set",
    "title": "Blocks Per Set",
-   "updated": "Saturday, December 05, 2026 12:12 am - Through games Friday, December 04, 2026",
+   "updated": "Saturday, December 05, 2026 11:12 pm - Through games Saturday, December 05, 2026",
    "rows": [
     {
      "Rank": "1",
@@ -1823,6 +1823,19 @@
     },
     {
      "Rank": "4",
+     "Name": "Favor Anyanwu",
+     "Team": "SMU",
+     "Cl": "Jr.",
+     "Height": "6-2",
+     "Position": "MB",
+     "S": "115",
+     "Block Solos": "18",
+     "Block Assists": "161",
+     "Total": "179",
+     "Per Set": "1.56"
+    },
+    {
+     "Rank": "5",
      "Name": "Aubrey Easterwood",
      "Team": "Providence",
      "Cl": "Fr.",
@@ -1833,19 +1846,6 @@
      "Block Assists": "134",
      "Total": "151",
      "Per Set": "1.53"
-    },
-    {
-     "Rank": "5",
-     "Name": "Favor Anyanwu",
-     "Team": "SMU",
-     "Cl": "Jr.",
-     "Height": "6-2",
-     "Position": "MB",
-     "S": "110",
-     "Block Solos": "16",
-     "Block Assists": "151",
-     "Total": "167",
-     "Per Set": "1.52"
     },
     {
      "Rank": "6",
@@ -2114,10 +2114,10 @@
      "Cl": "So.",
      "Height": "6-2",
      "Position": "MB",
-     "S": "103",
+     "S": "106",
      "Block Solos": "17",
-     "Block Assists": "121",
-     "Total": "138",
+     "Block Assists": "125",
+     "Total": "142",
      "Per Set": "1.34"
     },
     {
@@ -2135,19 +2135,6 @@
     },
     {
      "Rank": "28",
-     "Name": "Lizzy Andrew",
-     "Team": "Stanford",
-     "Cl": "Jr.",
-     "Height": "6-5",
-     "Position": "MB",
-     "S": "111",
-     "Block Solos": "19",
-     "Block Assists": "129",
-     "Total": "148",
-     "Per Set": "1.33"
-    },
-    {
-     "Rank": "-",
      "Name": "Andi Jackson",
      "Team": "Nebraska",
      "Cl": "Sr.",
@@ -2160,7 +2147,7 @@
      "Per Set": "1.33"
     },
     {
-     "Rank": "30",
+     "Rank": "29",
      "Name": "Miliana Sylvester",
      "Team": "Hawaii",
      "Cl": "Jr.",
@@ -2173,16 +2160,29 @@
      "Per Set": "1.33"
     },
     {
-     "Rank": "31",
-     "Name": "Keondreya Granberry",
-     "Team": "Indiana",
-     "Cl": "Sr.",
-     "Height": "6-2",
+     "Rank": "30",
+     "Name": "Lizzy Andrew",
+     "Team": "Stanford",
+     "Cl": "Jr.",
+     "Height": "6-5",
      "Position": "MB",
-     "S": "93",
-     "Block Solos": "16",
-     "Block Assists": "107",
-     "Total": "123",
+     "S": "116",
+     "Block Solos": "19",
+     "Block Assists": "135",
+     "Total": "154",
+     "Per Set": "1.33"
+    },
+    {
+     "Rank": "31",
+     "Name": "Kinsley Young",
+     "Team": "TCU",
+     "Cl": "Fr.",
+     "Height": "6-3",
+     "Position": "MB",
+     "S": "109",
+     "Block Solos": "8",
+     "Block Assists": "136",
+     "Total": "144",
      "Per Set": "1.32"
     },
     {
@@ -2252,19 +2252,32 @@
     },
     {
      "Rank": "37",
-     "Name": "Kinsley Young",
-     "Team": "TCU",
-     "Cl": "Fr.",
-     "Height": "6-3",
+     "Name": "Keondreya Granberry",
+     "Team": "Indiana",
+     "Cl": "Sr.",
+     "Height": "6-2",
      "Position": "MB",
-     "S": "105",
-     "Block Solos": "8",
-     "Block Assists": "128",
-     "Total": "136",
+     "S": "97",
+     "Block Solos": "16",
+     "Block Assists": "110",
+     "Total": "126",
      "Per Set": "1.30"
     },
     {
      "Rank": "38",
+     "Name": "Dior Charles",
+     "Team": "Purdue",
+     "Cl": "Sr.",
+     "Height": "6-1",
+     "Position": "MB",
+     "S": "106",
+     "Block Solos": "16",
+     "Block Assists": "121",
+     "Total": "137",
+     "Per Set": "1.29"
+    },
+    {
+     "Rank": "39",
      "Name": "Ayen Nhial",
      "Team": "James Madison",
      "Cl": "Jr.",
@@ -2277,7 +2290,7 @@
      "Per Set": "1.29"
     },
     {
-     "Rank": "39",
+     "Rank": "40",
      "Name": "Tennyson Gorman",
      "Team": "Furman",
      "Cl": "Sr.",
@@ -2290,7 +2303,7 @@
      "Per Set": "1.29"
     },
     {
-     "Rank": "40",
+     "Rank": "41",
      "Name": "Ella Lomigora",
      "Team": "Arizona St.",
      "Cl": "Sr.",
@@ -2303,7 +2316,7 @@
      "Per Set": "1.28"
     },
     {
-     "Rank": "41",
+     "Rank": "42",
      "Name": "Anna Rita",
      "Team": "Coastal Carolina",
      "Cl": "Sr.",
@@ -2316,7 +2329,7 @@
      "Per Set": "1.28"
     },
     {
-     "Rank": "42",
+     "Rank": "43",
      "Name": "Kendall Hastings",
      "Team": "Boise St.",
      "Cl": "Sr.",
@@ -2329,7 +2342,7 @@
      "Per Set": "1.28"
     },
     {
-     "Rank": "43",
+     "Rank": "44",
      "Name": "Iye Okolo",
      "Team": "CSUN",
      "Cl": "Sr.",
@@ -2342,7 +2355,7 @@
      "Per Set": "1.28"
     },
     {
-     "Rank": "44",
+     "Rank": "45",
      "Name": "Eloise Brandewie",
      "Team": "Creighton",
      "Cl": "Sr.",
@@ -2353,19 +2366,6 @@
      "Block Assists": "139",
      "Total": "157",
      "Per Set": "1.28"
-    },
-    {
-     "Rank": "45",
-     "Name": "Caitlyn Flees",
-     "Team": "Eastern Ky.",
-     "Cl": "Jr.",
-     "Height": "6-1",
-     "Position": "MB",
-     "S": "114",
-     "Block Solos": "10",
-     "Block Assists": "135",
-     "Total": "145",
-     "Per Set": "1.27"
     },
     {
      "Rank": "46",
@@ -2438,7 +2438,7 @@
    "id": "44",
    "name": "Digs Per Set",
    "title": "Digs Per Set",
-   "updated": "Saturday, December 05, 2026 12:12 am - Through games Friday, December 04, 2026",
+   "updated": "Saturday, December 05, 2026 11:12 pm - Through games Saturday, December 05, 2026",
    "rows": [
     {
      "Rank": "1",
@@ -2996,7 +2996,7 @@
    "id": "1",
    "name": "Hitting Percentage",
    "title": "Hitting Percentage",
-   "updated": "Saturday, December 05, 2026 12:12 am - Through games Friday, December 04, 2026",
+   "updated": "Saturday, December 05, 2026 11:12 pm - Through games Saturday, December 05, 2026",
    "rows": [
     {
      "Rank": "1",
@@ -3091,19 +3091,6 @@
     },
     {
      "Rank": "8",
-     "Name": "Alec Rothe",
-     "Team": "Florida",
-     "Cl": "Jr.",
-     "Height": "6-3",
-     "Position": "MB",
-     "S": "94",
-     "Kills": "241",
-     "Errors": "48",
-     "Total Attacks": "442",
-     "Pct.": ".437"
-    },
-    {
-     "Rank": "9",
      "Name": "Sawyer Thomsen",
      "Team": "California",
      "Cl": "Sr.",
@@ -3116,33 +3103,33 @@
      "Pct.": ".436"
     },
     {
-     "Rank": "10",
-     "Name": "Kayla Dunlap",
-     "Team": "Vanderbilt",
-     "Cl": "So.",
-     "Height": "6-4",
+     "Rank": "9",
+     "Name": "Alec Rothe",
+     "Team": "Florida",
+     "Cl": "Jr.",
+     "Height": "6-3",
      "Position": "MB",
-     "S": "76",
-     "Kills": "168",
-     "Errors": "41",
-     "Total Attacks": "300",
-     "Pct.": ".423"
+     "S": "99",
+     "Kills": "251",
+     "Errors": "50",
+     "Total Attacks": "464",
+     "Pct.": ".433"
     },
     {
-     "Rank": "11",
+     "Rank": "10",
      "Name": "Nya Bunton",
      "Team": "Texas",
      "Cl": "Sr.",
      "Height": "6-3",
      "Position": "MB",
-     "S": "77",
-     "Kills": "142",
-     "Errors": "21",
-     "Total Attacks": "289",
-     "Pct.": ".419"
+     "S": "81",
+     "Kills": "152",
+     "Errors": "22",
+     "Total Attacks": "305",
+     "Pct.": ".426"
     },
     {
-     "Rank": "12",
+     "Rank": "11",
      "Name": "Olivia Burrage",
      "Team": "Kennesaw St.",
      "Cl": "Sr.",
@@ -3155,20 +3142,20 @@
      "Pct.": ".418"
     },
     {
-     "Rank": "13",
+     "Rank": "12",
      "Name": "Lizzy Andrew",
      "Team": "Stanford",
      "Cl": "Jr.",
      "Height": "6-5",
      "Position": "MB",
-     "S": "111",
-     "Kills": "324",
-     "Errors": "50",
-     "Total Attacks": "657",
-     "Pct.": ".417"
+     "S": "116",
+     "Kills": "335",
+     "Errors": "53",
+     "Total Attacks": "682",
+     "Pct.": ".413"
     },
     {
-     "Rank": "14",
+     "Rank": "13",
      "Name": "Camryn Wise",
      "Team": "Ball St.",
      "Cl": "Sr.",
@@ -3181,7 +3168,7 @@
      "Pct.": ".411"
     },
     {
-     "Rank": "15",
+     "Rank": "14",
      "Name": "Jaydin Watts",
      "Team": "Idaho St.",
      "Cl": "Sr.",
@@ -3194,7 +3181,7 @@
      "Pct.": ".411"
     },
     {
-     "Rank": "16",
+     "Rank": "15",
      "Name": "Faith Young",
      "Team": "Western Ky.",
      "Cl": "Jr.",
@@ -3207,7 +3194,7 @@
      "Pct.": ".411"
     },
     {
-     "Rank": "17",
+     "Rank": "16",
      "Name": "Mamie Krubally",
      "Team": "Fairfield",
      "Cl": "Sr.",
@@ -3218,6 +3205,19 @@
      "Errors": "65",
      "Total Attacks": "731",
      "Pct.": ".405"
+    },
+    {
+     "Rank": "17",
+     "Name": "Kayla Dunlap",
+     "Team": "Vanderbilt",
+     "Cl": "So.",
+     "Height": "6-4",
+     "Position": "MB",
+     "S": "80",
+     "Kills": "171",
+     "Errors": "45",
+     "Total Attacks": "312",
+     "Pct.": ".404"
     },
     {
      "Rank": "18",
@@ -3273,16 +3273,16 @@
     },
     {
      "Rank": "22",
-     "Name": "Aisha Aiono",
-     "Team": "Kansas",
-     "Cl": "Sr.",
-     "Height": "6-3",
+     "Name": "Favor Anyanwu",
+     "Team": "SMU",
+     "Cl": "Jr.",
+     "Height": "6-2",
      "Position": "MB",
-     "S": "100",
-     "Kills": "184",
-     "Errors": "36",
-     "Total Attacks": "372",
-     "Pct.": ".398"
+     "S": "115",
+     "Kills": "265",
+     "Errors": "60",
+     "Total Attacks": "516",
+     "Pct.": ".397"
     },
     {
      "Rank": "23",
@@ -3299,19 +3299,6 @@
     },
     {
      "Rank": "24",
-     "Name": "Favor Anyanwu",
-     "Team": "SMU",
-     "Cl": "Jr.",
-     "Height": "6-2",
-     "Position": "MB",
-     "S": "110",
-     "Kills": "256",
-     "Errors": "59",
-     "Total Attacks": "499",
-     "Pct.": ".395"
-    },
-    {
-     "Rank": "25",
      "Name": "Skyler Gartin",
      "Team": "Sacramento St.",
      "Cl": "Jr.",
@@ -3321,6 +3308,19 @@
      "Kills": "243",
      "Errors": "47",
      "Total Attacks": "497",
+     "Pct.": ".394"
+    },
+    {
+     "Rank": "25",
+     "Name": "Aisha Aiono",
+     "Team": "Kansas",
+     "Cl": "Sr.",
+     "Height": "6-3",
+     "Position": "MB",
+     "S": "104",
+     "Kills": "190",
+     "Errors": "37",
+     "Total Attacks": "388",
      "Pct.": ".394"
     },
     {
@@ -3369,11 +3369,11 @@
      "Cl": "Jr.",
      "Height": "6-0",
      "Position": "MB",
-     "S": "113",
-     "Kills": "222",
-     "Errors": "60",
-     "Total Attacks": "415",
-     "Pct.": ".390"
+     "S": "118",
+     "Kills": "232",
+     "Errors": "63",
+     "Total Attacks": "432",
+     "Pct.": ".391"
     },
     {
      "Rank": "30",
@@ -3416,6 +3416,19 @@
     },
     {
      "Rank": "33",
+     "Name": "Brooklyn Briscoe",
+     "Team": "Florida",
+     "Cl": "Jr.",
+     "Height": "6-4",
+     "Position": "MB",
+     "S": "93",
+     "Kills": "166",
+     "Errors": "38",
+     "Total Attacks": "335",
+     "Pct.": ".382"
+    },
+    {
+     "Rank": "34",
      "Name": "Eva Rohrbach",
      "Team": "Maryland",
      "Cl": "Sr.",
@@ -3428,7 +3441,7 @@
      "Pct.": ".380"
     },
     {
-     "Rank": "34",
+     "Rank": "35",
      "Name": "Karolina T. Rodriguez Mendez",
      "Team": "Saint Peter's",
      "Cl": "Sr.",
@@ -3441,7 +3454,20 @@
      "Pct.": ".378"
     },
     {
-     "Rank": "35",
+     "Rank": "36",
+     "Name": "Reese Ptacek",
+     "Team": "Kansas",
+     "Cl": "Jr.",
+     "Height": "6-3",
+     "Position": "MB",
+     "S": "107",
+     "Kills": "254",
+     "Errors": "60",
+     "Total Attacks": "513",
+     "Pct.": ".378"
+    },
+    {
+     "Rank": "37",
      "Name": "Haley Yount",
      "Team": "Jacksonville",
      "Cl": "Jr.",
@@ -3454,7 +3480,7 @@
      "Pct.": ".377"
     },
     {
-     "Rank": "36",
+     "Rank": "38",
      "Name": "Malinah Purcell-Telefoni",
      "Team": "Towson",
      "Cl": "So.",
@@ -3467,7 +3493,7 @@
      "Pct.": ".376"
     },
     {
-     "Rank": "37",
+     "Rank": "39",
      "Name": "Leah Ford",
      "Team": "Southern California",
      "Cl": "Jr.",
@@ -3480,7 +3506,7 @@
      "Pct.": ".376"
     },
     {
-     "Rank": "38",
+     "Rank": "40",
      "Name": "Olivia Babcock",
      "Team": "Pittsburgh",
      "Cl": "Sr.",
@@ -3493,7 +3519,7 @@
      "Pct.": ".376"
     },
     {
-     "Rank": "39",
+     "Rank": "41",
      "Name": "Taelyn Bentley",
      "Team": "San Diego St.",
      "Cl": "So.",
@@ -3506,7 +3532,7 @@
      "Pct.": ".376"
     },
     {
-     "Rank": "40",
+     "Rank": "42",
      "Name": "Berkeley Ploder",
      "Team": "Georgetown",
      "Cl": "Jr.",
@@ -3519,7 +3545,7 @@
      "Pct.": ".376"
     },
     {
-     "Rank": "41",
+     "Rank": "43",
      "Name": "Zora Hardison",
      "Team": "Michigan St.",
      "Cl": "Sr.",
@@ -3532,7 +3558,7 @@
      "Pct.": ".375"
     },
     {
-     "Rank": "42",
+     "Rank": "44",
      "Name": "Brooke Bultema",
      "Team": "Louisville",
      "Cl": "Jr.",
@@ -3545,7 +3571,7 @@
      "Pct.": ".375"
     },
     {
-     "Rank": "43",
+     "Rank": "45",
      "Name": "Kayden Cupid",
      "Team": "Coppin St.",
      "Cl": "Jr.",
@@ -3558,7 +3584,7 @@
      "Pct.": ".375"
     },
     {
-     "Rank": "44",
+     "Rank": "46",
      "Name": "Maya Bukovcan",
      "Team": "High Point",
      "Cl": "So.",
@@ -3571,7 +3597,7 @@
      "Pct.": ".375"
     },
     {
-     "Rank": "45",
+     "Rank": "47",
      "Name": "Charlotte Kelly",
      "Team": "Cal Poly",
      "Cl": "So.",
@@ -3584,7 +3610,7 @@
      "Pct.": ".374"
     },
     {
-     "Rank": "46",
+     "Rank": "48",
      "Name": "Molly Malone",
      "Team": "Marist",
      "Cl": "Fr.",
@@ -3597,7 +3623,7 @@
      "Pct.": ".373"
     },
     {
-     "Rank": "47",
+     "Rank": "49",
      "Name": "Victoria Davis",
      "Team": "Baylor",
      "Cl": "Sr.",
@@ -3610,7 +3636,7 @@
      "Pct.": ".373"
     },
     {
-     "Rank": "48",
+     "Rank": "50",
      "Name": "Kamryn Lee-Caracci",
      "Team": "Georgetown",
      "Cl": "Sr.",
@@ -3621,32 +3647,6 @@
      "Errors": "56",
      "Total Attacks": "455",
      "Pct.": ".371"
-    },
-    {
-     "Rank": "49",
-     "Name": "Abby Toeniskoetter",
-     "Team": "FGCU",
-     "Cl": "Sr.",
-     "Height": "6-3",
-     "Position": "MB",
-     "S": "103",
-     "Kills": "182",
-     "Errors": "35",
-     "Total Attacks": "396",
-     "Pct.": ".371"
-    },
-    {
-     "Rank": "50",
-     "Name": "Reese Ptacek",
-     "Team": "Kansas",
-     "Cl": "Jr.",
-     "Height": "6-3",
-     "Position": "MB",
-     "S": "103",
-     "Kills": "242",
-     "Errors": "58",
-     "Total Attacks": "497",
-     "Pct.": ".370"
     }
    ]
   },
@@ -3654,7 +3654,7 @@
    "id": "2",
    "name": "Kills Per Set",
    "title": "Kills Per Set",
-   "updated": "Saturday, December 05, 2026 12:12 am - Through games Friday, December 04, 2026",
+   "updated": "Saturday, December 05, 2026 11:12 pm - Through games Saturday, December 05, 2026",
    "rows": [
     {
      "Rank": "1",
@@ -3729,9 +3729,9 @@
      "Cl": "Sr.",
      "Height": "6-6",
      "Position": "RS",
-     "S": "107",
-     "Kills": "534",
-     "Per Set": "4.99"
+     "S": "110",
+     "Kills": "551",
+     "Per Set": "5.01"
     },
     {
      "Rank": "8",
@@ -3751,9 +3751,9 @@
      "Cl": "So.",
      "Height": "6-2",
      "Position": "OH",
-     "S": "110",
-     "Kills": "522",
-     "Per Set": "4.75"
+     "S": "115",
+     "Kills": "554",
+     "Per Set": "4.82"
     },
     {
      "Rank": "10",
@@ -3839,9 +3839,9 @@
      "Cl": "Sr.",
      "Height": "6-2",
      "Position": "OH",
-     "S": "91",
-     "Kills": "408",
-     "Per Set": "4.48"
+     "S": "95",
+     "Kills": "424",
+     "Per Set": "4.46"
     },
     {
      "Rank": "18",
@@ -3900,17 +3900,6 @@
     },
     {
      "Rank": "23",
-     "Name": "Becca Kelley",
-     "Team": "TCU",
-     "Cl": "Jr.",
-     "Height": "6-3",
-     "Position": "OH",
-     "S": "105",
-     "Kills": "457",
-     "Per Set": "4.35"
-    },
-    {
-     "Rank": "24",
      "Name": "Cate Shanahan",
      "Team": "Santa Clara",
      "Cl": "Jr.",
@@ -3921,7 +3910,7 @@
      "Per Set": "4.35"
     },
     {
-     "Rank": "25",
+     "Rank": "24",
      "Name": "Maria Tabacuks",
      "Team": "LMU (CA)",
      "Cl": "Fr.",
@@ -3932,7 +3921,7 @@
      "Per Set": "4.32"
     },
     {
-     "Rank": "26",
+     "Rank": "25",
      "Name": "Sydney Jones",
      "Team": "Houston",
      "Cl": "Jr.",
@@ -3943,7 +3932,29 @@
      "Per Set": "4.30"
     },
     {
+     "Rank": "26",
+     "Name": "Mckenna Wucherer",
+     "Team": "Minnesota",
+     "Cl": "Sr.",
+     "Height": "6-1",
+     "Position": "OH",
+     "S": "105",
+     "Kills": "451",
+     "Per Set": "4.30"
+    },
+    {
      "Rank": "27",
+     "Name": "Becca Kelley",
+     "Team": "TCU",
+     "Cl": "Jr.",
+     "Height": "6-3",
+     "Position": "OH",
+     "S": "109",
+     "Kills": "468",
+     "Per Set": "4.29"
+    },
+    {
+     "Rank": "28",
      "Name": "Riley Rosneck",
      "Team": "Purdue Fort Wayne",
      "Cl": "Jr.",
@@ -3954,7 +3965,7 @@
      "Per Set": "4.29"
     },
     {
-     "Rank": "28",
+     "Rank": "29",
      "Name": "Lily Dykstra",
      "Team": "UNI",
      "Cl": "Sr.",
@@ -3963,17 +3974,6 @@
      "S": "100",
      "Kills": "428",
      "Per Set": "4.28"
-    },
-    {
-     "Rank": "29",
-     "Name": "Taylor Stanley",
-     "Team": "Kansas",
-     "Cl": "Fr.",
-     "Height": "6-3",
-     "Position": "OH",
-     "S": "103",
-     "Kills": "440",
-     "Per Set": "4.27"
     },
     {
      "Rank": "30",
@@ -3988,6 +3988,17 @@
     },
     {
      "Rank": "31",
+     "Name": "Taylor Stanley",
+     "Team": "Kansas",
+     "Cl": "Fr.",
+     "Height": "6-3",
+     "Position": "OH",
+     "S": "107",
+     "Kills": "455",
+     "Per Set": "4.25"
+    },
+    {
+     "Rank": "32",
      "Name": "Ana Burilovic",
      "Team": "Colorado",
      "Cl": "Sr.",
@@ -3996,17 +4007,6 @@
      "S": "104",
      "Kills": "442",
      "Per Set": "4.25"
-    },
-    {
-     "Rank": "32",
-     "Name": "Mckenna Wucherer",
-     "Team": "Minnesota",
-     "Cl": "Sr.",
-     "Height": "6-1",
-     "Position": "OH",
-     "S": "101",
-     "Kills": "428",
-     "Per Set": "4.24"
     },
     {
      "Rank": "33",
@@ -4120,17 +4120,6 @@
     },
     {
      "Rank": "43",
-     "Name": "Evan Hendrix",
-     "Team": "TCU",
-     "Cl": "Jr.",
-     "Height": "5-9",
-     "Position": "OH",
-     "S": "101",
-     "Kills": "410",
-     "Per Set": "4.06"
-    },
-    {
-     "Rank": "44",
      "Name": "AC Froehlich",
      "Team": "Oregon St.",
      "Cl": "Sr.",
@@ -4139,6 +4128,17 @@
      "S": "100",
      "Kills": "405",
      "Per Set": "4.05"
+    },
+    {
+     "Rank": "44",
+     "Name": "Evan Hendrix",
+     "Team": "TCU",
+     "Cl": "Jr.",
+     "Height": "5-9",
+     "Position": "OH",
+     "S": "105",
+     "Kills": "422",
+     "Per Set": "4.02"
     },
     {
      "Rank": "45",
@@ -4212,7 +4212,7 @@
    "id": "553",
    "name": "Points",
    "title": "Points",
-   "updated": "Saturday, December 05, 2026 12:12 am - Through games Friday, December 04, 2026",
+   "updated": "Saturday, December 05, 2026 11:12 pm - Through games Saturday, December 05, 2026",
    "rows": [
     {
      "Rank": "1",
@@ -4242,6 +4242,32 @@
     },
     {
      "Rank": "3",
+     "Name": "Kennedy Martin",
+     "Team": "Penn St.",
+     "Cl": "Sr.",
+     "Height": "6-6",
+     "Position": "RS",
+     "Kills": "551",
+     "Aces": "30",
+     "Block Solos": "3",
+     "Block Assists": "94",
+     "Pts": "631.0"
+    },
+    {
+     "Rank": "4",
+     "Name": "Suli Davis",
+     "Team": "SMU",
+     "Cl": "So.",
+     "Height": "6-2",
+     "Position": "OH",
+     "Kills": "554",
+     "Aces": "32",
+     "Block Solos": "11",
+     "Block Assists": "59",
+     "Pts": "626.5"
+    },
+    {
+     "Rank": "5",
      "Name": "Ksenia Rakhmanchik",
      "Team": "Baylor",
      "Cl": "So.",
@@ -4254,20 +4280,7 @@
      "Pts": "619.5"
     },
     {
-     "Rank": "4",
-     "Name": "Kennedy Martin",
-     "Team": "Penn St.",
-     "Cl": "Sr.",
-     "Height": "6-6",
-     "Position": "RS",
-     "Kills": "534",
-     "Aces": "29",
-     "Block Solos": "3",
-     "Block Assists": "92",
-     "Pts": "612.0"
-    },
-    {
-     "Rank": "5",
+     "Rank": "6",
      "Name": "Kennedy Louisell",
      "Team": "James Madison",
      "Cl": "Sr.",
@@ -4280,7 +4293,7 @@
      "Pts": "607.5"
     },
     {
-     "Rank": "6",
+     "Rank": "7",
      "Name": "Jurnee Robinson",
      "Team": "LSU",
      "Cl": "Sr.",
@@ -4293,7 +4306,7 @@
      "Pts": "606.0"
     },
     {
-     "Rank": "7",
+     "Rank": "8",
      "Name": "Carson Tyler",
      "Team": "Marquette",
      "Cl": "Jr.",
@@ -4304,19 +4317,6 @@
      "Block Solos": "6",
      "Block Assists": "49",
      "Pts": "594.5"
-    },
-    {
-     "Rank": "8",
-     "Name": "Suli Davis",
-     "Team": "SMU",
-     "Cl": "So.",
-     "Height": "6-2",
-     "Position": "OH",
-     "Kills": "522",
-     "Aces": "31",
-     "Block Solos": "11",
-     "Block Assists": "56",
-     "Pts": "592.0"
     },
     {
      "Rank": "9",
@@ -4463,6 +4463,19 @@
     },
     {
      "Rank": "20",
+     "Name": "Taylor Stanley",
+     "Team": "Kansas",
+     "Cl": "Fr.",
+     "Height": "6-3",
+     "Position": "OH",
+     "Kills": "455",
+     "Aces": "36",
+     "Block Solos": "2",
+     "Block Assists": "101",
+     "Pts": "543.5"
+    },
+    {
+     "Rank": "21",
      "Name": "Kyleene Filimaua",
      "Team": "Florida St.",
      "Cl": "Sr.",
@@ -4475,7 +4488,7 @@
      "Pts": "540.0"
     },
     {
-     "Rank": "21",
+     "Rank": "22",
      "Name": "Audrey Ross",
      "Team": "Boston College",
      "Cl": "Sr.",
@@ -4488,7 +4501,7 @@
      "Pts": "539.5"
     },
     {
-     "Rank": "22",
+     "Rank": "23",
      "Name": "Brooklyn DeLeye",
      "Team": "Kentucky",
      "Cl": "Sr.",
@@ -4514,7 +4527,7 @@
      "Pts": "538.5"
     },
     {
-     "Rank": "24",
+     "Rank": "25",
      "Name": "Ally Cordes",
      "Team": "Samford",
      "Cl": "Sr.",
@@ -4527,7 +4540,33 @@
      "Pts": "537.5"
     },
     {
-     "Rank": "25",
+     "Rank": "26",
+     "Name": "Mckenna Wucherer",
+     "Team": "Minnesota",
+     "Cl": "Sr.",
+     "Height": "6-1",
+     "Position": "OH",
+     "Kills": "451",
+     "Aces": "52",
+     "Block Solos": "3",
+     "Block Assists": "60",
+     "Pts": "536.0"
+    },
+    {
+     "Rank": "27",
+     "Name": "Becca Kelley",
+     "Team": "TCU",
+     "Cl": "Jr.",
+     "Height": "6-3",
+     "Position": "OH",
+     "Kills": "468",
+     "Aces": "20",
+     "Block Solos": "10",
+     "Block Assists": "70",
+     "Pts": "533.0"
+    },
+    {
+     "Rank": "28",
      "Name": "Molly McCluskey",
      "Team": "UC San Diego",
      "Cl": "Jr.",
@@ -4553,7 +4592,7 @@
      "Pts": "530.0"
     },
     {
-     "Rank": "27",
+     "Rank": "30",
      "Name": "Mary Claire Deacy",
      "Team": "Siena",
      "Cl": "So.",
@@ -4566,7 +4605,7 @@
      "Pts": "529.5"
     },
     {
-     "Rank": "28",
+     "Rank": "31",
      "Name": "Gabi Martinez",
      "Team": "UC Santa Barbara",
      "Cl": "So.",
@@ -4579,7 +4618,7 @@
      "Pts": "527.5"
     },
     {
-     "Rank": "29",
+     "Rank": "32",
      "Name": "Evyn Snook",
      "Team": "UT Arlington",
      "Cl": "Sr.",
@@ -4592,20 +4631,7 @@
      "Pts": "527.0"
     },
     {
-     "Rank": "-",
-     "Name": "Taylor Stanley",
-     "Team": "Kansas",
-     "Cl": "Fr.",
-     "Height": "6-3",
-     "Position": "OH",
-     "Kills": "440",
-     "Aces": "36",
-     "Block Solos": "2",
-     "Block Assists": "98",
-     "Pts": "527.0"
-    },
-    {
-     "Rank": "31",
+     "Rank": "33",
      "Name": "Alayna Pierce",
      "Team": "Tennessee Tech",
      "Cl": "Jr.",
@@ -4618,7 +4644,7 @@
      "Pts": "526.5"
     },
     {
-     "Rank": "32",
+     "Rank": "34",
      "Name": "Kyra McKelvey",
      "Team": "Southeastern La.",
      "Cl": "Sr.",
@@ -4631,7 +4657,7 @@
      "Pts": "523.0"
     },
     {
-     "Rank": "33",
+     "Rank": "35",
      "Name": "Antonie Kelnárová",
      "Team": "Saint Mary's (CA)",
      "Cl": "Jr.",
@@ -4657,20 +4683,7 @@
      "Pts": "521.5"
     },
     {
-     "Rank": "35",
-     "Name": "Becca Kelley",
-     "Team": "TCU",
-     "Cl": "Jr.",
-     "Height": "6-3",
-     "Position": "OH",
-     "Kills": "457",
-     "Aces": "17",
-     "Block Solos": "10",
-     "Block Assists": "67",
-     "Pts": "517.5"
-    },
-    {
-     "Rank": "36",
+     "Rank": "37",
      "Name": "Ana Burilovic",
      "Team": "Colorado",
      "Cl": "Sr.",
@@ -4683,7 +4696,7 @@
      "Pts": "516.0"
     },
     {
-     "Rank": "37",
+     "Rank": "38",
      "Name": "Alayna Tessena",
      "Team": "Northern Colo.",
      "Cl": "Sr.",
@@ -4696,7 +4709,7 @@
      "Pts": "514.5"
     },
     {
-     "Rank": "38",
+     "Rank": "39",
      "Name": "Ella Demetrician",
      "Team": "Michigan",
      "Cl": "Jr.",
@@ -4709,7 +4722,7 @@
      "Pts": "512.5"
     },
     {
-     "Rank": "39",
+     "Rank": "40",
      "Name": "Reagan Nelson",
      "Team": "Southeast Mo. St.",
      "Cl": "So.",
@@ -4722,7 +4735,7 @@
      "Pts": "511.5"
     },
     {
-     "Rank": "40",
+     "Rank": "41",
      "Name": "Leyna Nguyen",
      "Team": "Loyola Chicago",
      "Cl": "So.",
@@ -4735,7 +4748,7 @@
      "Pts": "510.5"
     },
     {
-     "Rank": "41",
+     "Rank": "42",
      "Name": "Reagan Barth",
      "Team": "Ga. Southern",
      "Cl": "Sr.",
@@ -4746,19 +4759,6 @@
      "Block Solos": "12",
      "Block Assists": "55",
      "Pts": "509.5"
-    },
-    {
-     "Rank": "42",
-     "Name": "Mckenna Wucherer",
-     "Team": "Minnesota",
-     "Cl": "Sr.",
-     "Height": "6-1",
-     "Position": "OH",
-     "Kills": "428",
-     "Aces": "49",
-     "Block Solos": "3",
-     "Block Assists": "58",
-     "Pts": "509.0"
     },
     {
      "Rank": "43",
@@ -4827,6 +4827,19 @@
     },
     {
      "Rank": "48",
+     "Name": "Paityn Chapman",
+     "Team": "Illinois",
+     "Cl": "Jr.",
+     "Height": "6-3",
+     "Position": "OH",
+     "Kills": "415",
+     "Aces": "43",
+     "Block Solos": "1",
+     "Block Assists": "76",
+     "Pts": "497.0"
+    },
+    {
+     "Rank": "-",
      "Name": "Gabrielle Gilbert",
      "Team": "Norfolk St.",
      "Cl": "Sr.",
@@ -4839,7 +4852,7 @@
      "Pts": "497.0"
     },
     {
-     "Rank": "49",
+     "Rank": "50",
      "Name": "Abbie Hagedorn",
      "Team": "Sacred Heart",
      "Cl": "So.",
@@ -4850,19 +4863,6 @@
      "Block Solos": "3",
      "Block Assists": "26",
      "Pts": "496.0"
-    },
-    {
-     "Rank": "50",
-     "Name": "Kennedi Rogers",
-     "Team": "Tennessee",
-     "Cl": "So.",
-     "Height": "5-10",
-     "Position": "OH",
-     "Kills": "450",
-     "Aces": "16",
-     "Block Solos": "5",
-     "Block Assists": "48",
-     "Pts": "495.0"
     }
    ]
   },
@@ -4870,7 +4870,7 @@
    "id": "552",
    "name": "Points Per Set",
    "title": "Points Per Set",
-   "updated": "Saturday, December 05, 2026 12:12 am - Through games Friday, December 04, 2026",
+   "updated": "Saturday, December 05, 2026 11:12 pm - Through games Saturday, December 05, 2026",
    "rows": [
     {
      "Rank": "1",
@@ -4935,12 +4935,12 @@
      "Cl": "Sr.",
      "Height": "6-6",
      "Position": "RS",
-     "S": "107",
-     "Kills": "534",
-     "Aces": "29",
+     "S": "110",
+     "Kills": "551",
+     "Aces": "30",
      "Block Solos": "3",
-     "Block Assists": "92",
-     "Per Set": "5.72"
+     "Block Assists": "94",
+     "Per Set": "5.74"
     },
     {
      "Rank": "6",
@@ -4972,6 +4972,20 @@
     },
     {
      "Rank": "8",
+     "Name": "Suli Davis",
+     "Team": "SMU",
+     "Cl": "So.",
+     "Height": "6-2",
+     "Position": "OH",
+     "S": "115",
+     "Kills": "554",
+     "Aces": "32",
+     "Block Solos": "11",
+     "Block Assists": "59",
+     "Per Set": "5.45"
+    },
+    {
+     "Rank": "9",
      "Name": "Carson Tyler",
      "Team": "Marquette",
      "Cl": "Jr.",
@@ -4983,20 +4997,6 @@
      "Block Solos": "6",
      "Block Assists": "49",
      "Per Set": "5.40"
-    },
-    {
-     "Rank": "9",
-     "Name": "Suli Davis",
-     "Team": "SMU",
-     "Cl": "So.",
-     "Height": "6-2",
-     "Position": "OH",
-     "S": "110",
-     "Kills": "522",
-     "Aces": "31",
-     "Block Solos": "11",
-     "Block Assists": "56",
-     "Per Set": "5.38"
     },
     {
      "Rank": "10",
@@ -5056,31 +5056,31 @@
     },
     {
      "Rank": "14",
-     "Name": "Taylor Stanley",
-     "Team": "Kansas",
-     "Cl": "Fr.",
-     "Height": "6-3",
-     "Position": "OH",
-     "S": "103",
-     "Kills": "440",
-     "Aces": "36",
-     "Block Solos": "2",
-     "Block Assists": "98",
-     "Per Set": "5.12"
-    },
-    {
-     "Rank": "15",
      "Name": "Mckenna Wucherer",
      "Team": "Minnesota",
      "Cl": "Sr.",
      "Height": "6-1",
      "Position": "OH",
-     "S": "101",
-     "Kills": "428",
-     "Aces": "49",
+     "S": "105",
+     "Kills": "451",
+     "Aces": "52",
      "Block Solos": "3",
-     "Block Assists": "58",
-     "Per Set": "5.04"
+     "Block Assists": "60",
+     "Per Set": "5.10"
+    },
+    {
+     "Rank": "15",
+     "Name": "Taylor Stanley",
+     "Team": "Kansas",
+     "Cl": "Fr.",
+     "Height": "6-3",
+     "Position": "OH",
+     "S": "107",
+     "Kills": "455",
+     "Aces": "36",
+     "Block Solos": "2",
+     "Block Assists": "101",
+     "Per Set": "5.08"
     },
     {
      "Rank": "16",
@@ -5182,20 +5182,6 @@
     },
     {
      "Rank": "23",
-     "Name": "Becca Kelley",
-     "Team": "TCU",
-     "Cl": "Jr.",
-     "Height": "6-3",
-     "Position": "OH",
-     "S": "105",
-     "Kills": "457",
-     "Aces": "17",
-     "Block Solos": "10",
-     "Block Assists": "67",
-     "Per Set": "4.93"
-    },
-    {
-     "Rank": "24",
      "Name": "Victoria Marthaler",
      "Team": "Sacramento St.",
      "Cl": "Jr.",
@@ -5209,21 +5195,7 @@
      "Per Set": "4.92"
     },
     {
-     "Rank": "25",
-     "Name": "Torrey Stafford",
-     "Team": "Texas",
-     "Cl": "Sr.",
-     "Height": "6-2",
-     "Position": "OH",
-     "S": "91",
-     "Kills": "408",
-     "Aces": "21",
-     "Block Solos": "1",
-     "Block Assists": "33",
-     "Per Set": "4.91"
-    },
-    {
-     "Rank": "26",
+     "Rank": "24",
      "Name": "Audrey Ross",
      "Team": "Boston College",
      "Cl": "Sr.",
@@ -5237,7 +5209,7 @@
      "Per Set": "4.90"
     },
     {
-     "Rank": "27",
+     "Rank": "25",
      "Name": "Cassidy Hartman",
      "Team": "UNI",
      "Cl": "Sr.",
@@ -5251,7 +5223,21 @@
      "Per Set": "4.90"
     },
     {
-     "Rank": "28",
+     "Rank": "26",
+     "Name": "Becca Kelley",
+     "Team": "TCU",
+     "Cl": "Jr.",
+     "Height": "6-3",
+     "Position": "OH",
+     "S": "109",
+     "Kills": "468",
+     "Aces": "20",
+     "Block Solos": "10",
+     "Block Assists": "70",
+     "Per Set": "4.89"
+    },
+    {
+     "Rank": "27",
      "Name": "Kaili Doctor",
      "Team": "North Florida",
      "Cl": "Sr.",
@@ -5262,6 +5248,20 @@
      "Aces": "28",
      "Block Solos": "18",
      "Block Assists": "48",
+     "Per Set": "4.88"
+    },
+    {
+     "Rank": "28",
+     "Name": "Torrey Stafford",
+     "Team": "Texas",
+     "Cl": "Sr.",
+     "Height": "6-2",
+     "Position": "OH",
+     "S": "95",
+     "Kills": "424",
+     "Aces": "22",
+     "Block Solos": "1",
+     "Block Assists": "34",
      "Per Set": "4.88"
     },
     {
@@ -5578,7 +5578,7 @@
    "id": "883",
    "name": "Service Aces",
    "title": "Service Aces",
-   "updated": "Saturday, December 05, 2026 12:12 am - Through games Friday, December 04, 2026",
+   "updated": "Saturday, December 05, 2026 11:12 pm - Through games Saturday, December 05, 2026",
    "rows": [
     {
      "Rank": "1",
@@ -5712,6 +5712,16 @@
     },
     {
      "Rank": "14",
+     "Name": "Maya Harris",
+     "Team": "Illinois",
+     "Cl": "Fr.",
+     "Height": "6-0",
+     "Position": "OH",
+     "S": "119",
+     "Aces": "56"
+    },
+    {
+     "Rank": "-",
      "Name": "Jenna Legault",
      "Team": "Fresno St.",
      "Cl": "Sr.",
@@ -5721,7 +5731,7 @@
      "Aces": "56"
     },
     {
-     "Rank": "15",
+     "Rank": "16",
      "Name": "Emma Isroff",
      "Team": "Canisius",
      "Cl": "Jr.",
@@ -5741,17 +5751,7 @@
      "Aces": "55"
     },
     {
-     "Rank": "17",
-     "Name": "Maya Harris",
-     "Team": "Illinois",
-     "Cl": "Fr.",
-     "Height": "6-0",
-     "Position": "OH",
-     "S": "114",
-     "Aces": "54"
-    },
-    {
-     "Rank": "-",
+     "Rank": "18",
      "Name": "Leonor Polezzi",
      "Team": "DePaul",
      "Cl": "Sr.",
@@ -5852,6 +5852,16 @@
     },
     {
      "Rank": "-",
+     "Name": "Mckenna Wucherer",
+     "Team": "Minnesota",
+     "Cl": "Sr.",
+     "Height": "6-1",
+     "Position": "OH",
+     "S": "105",
+     "Aces": "52"
+    },
+    {
+     "Rank": "-",
      "Name": "Abby Zimmerman",
      "Team": "California",
      "Cl": "Fr.",
@@ -5861,7 +5871,7 @@
      "Aces": "52"
     },
     {
-     "Rank": "29",
+     "Rank": "30",
      "Name": "Marianne Garcia",
      "Team": "Middle Tenn.",
      "Cl": "Fr.",
@@ -5871,7 +5881,7 @@
      "Aces": "51"
     },
     {
-     "Rank": "30",
+     "Rank": "31",
      "Name": "Kalina Calvillo",
      "Team": "Troy",
      "Cl": "Jr.",
@@ -5891,7 +5901,7 @@
      "Aces": "50"
     },
     {
-     "Rank": "32",
+     "Rank": "33",
      "Name": "Kyleene Filimaua",
      "Team": "Florida St.",
      "Cl": "Sr.",
@@ -5971,16 +5981,6 @@
      "Aces": "49"
     },
     {
-     "Rank": "-",
-     "Name": "Mckenna Wucherer",
-     "Team": "Minnesota",
-     "Cl": "Sr.",
-     "Height": "6-1",
-     "Position": "OH",
-     "S": "101",
-     "Aces": "49"
-    },
-    {
      "Rank": "41",
      "Name": "Ariana Brown",
      "Team": "East Texas A&M",
@@ -6022,6 +6022,16 @@
     },
     {
      "Rank": "-",
+     "Name": "Ava Poinsett",
+     "Team": "Yale",
+     "Cl": "So.",
+     "Height": "6-0",
+     "Position": "OH",
+     "S": "93",
+     "Aces": "48"
+    },
+    {
+     "Rank": "-",
      "Name": "Zofia Sykut",
      "Team": "Fairfield",
      "Cl": "So.",
@@ -6031,7 +6041,7 @@
      "Aces": "48"
     },
     {
-     "Rank": "46",
+     "Rank": "47",
      "Name": "Makayla Bays",
      "Team": "ETSU",
      "Cl": "Jr.",
@@ -6052,32 +6062,22 @@
     },
     {
      "Rank": "-",
-     "Name": "Ivona Lazovic",
-     "Team": "FIU",
+     "Name": "Teodora Kričković",
+     "Team": "Indiana",
      "Cl": "So.",
-     "Height": "5-10",
+     "Height": "6-2",
      "Position": "S",
      "S": "110",
      "Aces": "47"
     },
     {
      "Rank": "-",
-     "Name": "Panna Ratkai",
-     "Team": "Hawaii",
-     "Cl": "Sr.",
+     "Name": "Ivona Lazovic",
+     "Team": "FIU",
+     "Cl": "So.",
      "Height": "5-10",
-     "Position": "OH",
-     "S": "111",
-     "Aces": "47"
-    },
-    {
-     "Rank": "-",
-     "Name": "Valentina Vaulet",
-     "Team": "Oregon",
-     "Cl": "Sr.",
-     "Height": "6-1",
-     "Position": "OH",
-     "S": "102",
+     "Position": "S",
+     "S": "110",
      "Aces": "47"
     }
    ]
@@ -6086,7 +6086,7 @@
    "id": "880",
    "name": "Total Assists",
    "title": "Total Assists",
-   "updated": "Saturday, December 05, 2026 12:12 am - Through games Friday, December 04, 2026",
+   "updated": "Saturday, December 05, 2026 11:12 pm - Through games Saturday, December 05, 2026",
    "rows": [
     {
      "Rank": "1",
@@ -6130,6 +6130,16 @@
     },
     {
      "Rank": "5",
+     "Name": "Hannah Beauford",
+     "Team": "SMU",
+     "Cl": "Fr.",
+     "Height": "5-11",
+     "Position": "S",
+     "S": "115",
+     "Assists": "1257"
+    },
+    {
+     "Rank": "6",
      "Name": "Katie Boney",
      "Team": "Western Caro.",
      "Cl": "Sr.",
@@ -6139,7 +6149,7 @@
      "Assists": "1240"
     },
     {
-     "Rank": "6",
+     "Rank": "7",
      "Name": "Anna Flores",
      "Team": "California",
      "Cl": "Fr.",
@@ -6149,7 +6159,7 @@
      "Assists": "1235"
     },
     {
-     "Rank": "7",
+     "Rank": "8",
      "Name": "Izora Gragg",
      "Team": "UNC Greensboro",
      "Cl": "Sr.",
@@ -6159,7 +6169,7 @@
      "Assists": "1232"
     },
     {
-     "Rank": "8",
+     "Rank": "9",
      "Name": "Mia Starr",
      "Team": "UC Davis",
      "Cl": "Sr.",
@@ -6169,7 +6179,7 @@
      "Assists": "1221"
     },
     {
-     "Rank": "9",
+     "Rank": "10",
      "Name": "Kassie O'Brien",
      "Team": "Kentucky",
      "Cl": "So.",
@@ -6179,7 +6189,7 @@
      "Assists": "1215"
     },
     {
-     "Rank": "10",
+     "Rank": "11",
      "Name": "Chloe Wilmot",
      "Team": "Duquesne",
      "Cl": "Sr.",
@@ -6187,16 +6197,6 @@
      "Position": "S",
      "S": "116",
      "Assists": "1214"
-    },
-    {
-     "Rank": "11",
-     "Name": "Hannah Beauford",
-     "Team": "SMU",
-     "Cl": "Fr.",
-     "Height": "5-11",
-     "Position": "S",
-     "S": "110",
-     "Assists": "1205"
     },
     {
      "Rank": "12",
@@ -6210,6 +6210,16 @@
     },
     {
      "Rank": "13",
+     "Name": "Alexis Stucky",
+     "Team": "Penn St.",
+     "Cl": "Sr.",
+     "Height": "6-2",
+     "Position": "S",
+     "S": "108",
+     "Assists": "1193"
+    },
+    {
+     "Rank": "14",
      "Name": "Sammi Bergjans",
      "Team": "Mercer",
      "Cl": "Jr.",
@@ -6219,7 +6229,7 @@
      "Assists": "1189"
     },
     {
-     "Rank": "14",
+     "Rank": "15",
      "Name": "Jetta Brenning",
      "Team": "Saint Louis",
      "Cl": "So.",
@@ -6229,7 +6239,7 @@
      "Assists": "1188"
     },
     {
-     "Rank": "15",
+     "Rank": "16",
      "Name": "Maria Drapp",
      "Team": "Bradley",
      "Cl": "Jr.",
@@ -6249,7 +6259,7 @@
      "Assists": "1187"
     },
     {
-     "Rank": "17",
+     "Rank": "18",
      "Name": "Abbigail Pickard",
      "Team": "Northern Ky.",
      "Cl": "So.",
@@ -6259,7 +6269,7 @@
      "Assists": "1183"
     },
     {
-     "Rank": "18",
+     "Rank": "19",
      "Name": "Isabela Haggard",
      "Team": "Baylor",
      "Cl": "So.",
@@ -6269,7 +6279,7 @@
      "Assists": "1182"
     },
     {
-     "Rank": "19",
+     "Rank": "20",
      "Name": "Raegan Richardson",
      "Team": "App State",
      "Cl": "Jr.",
@@ -6279,7 +6289,7 @@
      "Assists": "1179"
     },
     {
-     "Rank": "20",
+     "Rank": "21",
      "Name": "Marina Crownover",
      "Team": "Oregon",
      "Cl": "Sr.",
@@ -6289,7 +6299,7 @@
      "Assists": "1178"
     },
     {
-     "Rank": "21",
+     "Rank": "22",
      "Name": "Malayah Long",
      "Team": "Michigan St.",
      "Cl": "So.",
@@ -6299,7 +6309,7 @@
      "Assists": "1175"
     },
     {
-     "Rank": "22",
+     "Rank": "23",
      "Name": "Sofia Dawson",
      "Team": "North Florida",
      "Cl": "So.",
@@ -6309,7 +6319,27 @@
      "Assists": "1174"
     },
     {
-     "Rank": "23",
+     "Rank": "24",
+     "Name": "Teodora Kričković",
+     "Team": "Indiana",
+     "Cl": "So.",
+     "Height": "6-2",
+     "Position": "S",
+     "S": "110",
+     "Assists": "1173"
+    },
+    {
+     "Rank": "25",
+     "Name": "Taylor Anderson",
+     "Team": "Purdue",
+     "Cl": "Sr.",
+     "Height": "6-1",
+     "Position": "S",
+     "S": "110",
+     "Assists": "1172"
+    },
+    {
+     "Rank": "26",
      "Name": "Addy Franz",
      "Team": "Sacred Heart",
      "Cl": "So.",
@@ -6319,7 +6349,7 @@
      "Assists": "1171"
     },
     {
-     "Rank": "24",
+     "Rank": "27",
      "Name": "Lauren Yacobucci",
      "Team": "Wright St.",
      "Cl": "Sr.",
@@ -6329,7 +6359,7 @@
      "Assists": "1169"
     },
     {
-     "Rank": "25",
+     "Rank": "28",
      "Name": "Eva Long",
      "Team": "NC State",
      "Cl": "Fr.",
@@ -6339,7 +6369,7 @@
      "Assists": "1168"
     },
     {
-     "Rank": "26",
+     "Rank": "29",
      "Name": "Bergen Reilly",
      "Team": "Nebraska",
      "Cl": "Sr.",
@@ -6349,7 +6379,7 @@
      "Assists": "1167"
     },
     {
-     "Rank": "27",
+     "Rank": "30",
      "Name": "Kate Rush",
      "Team": "Western Ky.",
      "Cl": "So.",
@@ -6359,7 +6389,7 @@
      "Assists": "1166"
     },
     {
-     "Rank": "28",
+     "Rank": "31",
      "Name": "Nikki Quinn",
      "Team": "Duke",
      "Cl": "Sr.",
@@ -6369,7 +6399,7 @@
      "Assists": "1165"
     },
     {
-     "Rank": "29",
+     "Rank": "32",
      "Name": "Jenna Meitzler",
      "Team": "Iowa",
      "Cl": "Jr.",
@@ -6379,7 +6409,7 @@
      "Assists": "1164"
     },
     {
-     "Rank": "30",
+     "Rank": "33",
      "Name": "Caroline Kerr",
      "Team": "Tennessee",
      "Cl": "Sr.",
@@ -6389,7 +6419,7 @@
      "Assists": "1161"
     },
     {
-     "Rank": "31",
+     "Rank": "34",
      "Name": "Morgan Petelin",
      "Team": "Tennessee Tech",
      "Cl": "Fr.",
@@ -6399,7 +6429,17 @@
      "Assists": "1159"
     },
     {
-     "Rank": "32",
+     "Rank": "35",
+     "Name": "Avery Scoggins",
+     "Team": "Vanderbilt",
+     "Cl": "Jr.",
+     "Height": "6-0",
+     "Position": "S",
+     "S": "99",
+     "Assists": "1157"
+    },
+    {
+     "Rank": "36",
      "Name": "Alexis Haury",
      "Team": "Cal Poly",
      "Cl": "Jr.",
@@ -6409,7 +6449,7 @@
      "Assists": "1155"
     },
     {
-     "Rank": "33",
+     "Rank": "37",
      "Name": "Kaci Johnson",
      "Team": "Lindenwood",
      "Cl": "Jr.",
@@ -6419,27 +6459,7 @@
      "Assists": "1154"
     },
     {
-     "Rank": "34",
-     "Name": "Alexis Stucky",
-     "Team": "Penn St.",
-     "Cl": "Sr.",
-     "Height": "6-2",
-     "Position": "S",
-     "S": "105",
-     "Assists": "1153"
-    },
-    {
-     "Rank": "35",
-     "Name": "Taylor Anderson",
-     "Team": "Purdue",
-     "Cl": "Sr.",
-     "Height": "6-1",
-     "Position": "S",
-     "S": "107",
-     "Assists": "1149"
-    },
-    {
-     "Rank": "36",
+     "Rank": "38",
      "Name": "Allie Hazelwood",
      "Team": "Southern Miss.",
      "Cl": "Sr.",
@@ -6449,7 +6469,7 @@
      "Assists": "1148"
     },
     {
-     "Rank": "37",
+     "Rank": "39",
      "Name": "Avaya Maga",
      "Team": "Oklahoma",
      "Cl": "So.",
@@ -6469,7 +6489,7 @@
      "Assists": "1145"
     },
     {
-     "Rank": "39",
+     "Rank": "41",
      "Name": "Deniz Dakak",
      "Team": "American",
      "Cl": "Jr.",
@@ -6489,7 +6509,17 @@
      "Assists": "1142"
     },
     {
-     "Rank": "41",
+     "Rank": "43",
+     "Name": "Reese Messer",
+     "Team": "Kansas",
+     "Cl": "So.",
+     "Height": "5-11",
+     "Position": "S",
+     "S": "104",
+     "Assists": "1139"
+    },
+    {
+     "Rank": "44",
      "Name": "Adrianna Arquette",
      "Team": "Hawaii",
      "Cl": "Jr.",
@@ -6499,7 +6529,7 @@
      "Assists": "1136"
     },
     {
-     "Rank": "42",
+     "Rank": "45",
      "Name": "Leah Richmond",
      "Team": "Western Mich.",
      "Cl": "So.",
@@ -6509,17 +6539,17 @@
      "Assists": "1131"
     },
     {
-     "Rank": "43",
-     "Name": "Teodora Kričković",
-     "Team": "Indiana",
+     "Rank": "46",
+     "Name": "Logan Parks",
+     "Team": "Stanford",
      "Cl": "So.",
-     "Height": "6-2",
+     "Height": "6-0",
      "Position": "S",
      "S": "106",
      "Assists": "1125"
     },
     {
-     "Rank": "44",
+     "Rank": "47",
      "Name": "Alexa Hernandez",
      "Team": "Green Bay",
      "Cl": "So.",
@@ -6529,7 +6559,7 @@
      "Assists": "1123"
     },
     {
-     "Rank": "45",
+     "Rank": "48",
      "Name": "Sara Toth",
      "Team": "Maryland",
      "Cl": "So.",
@@ -6539,7 +6569,7 @@
      "Assists": "1122"
     },
     {
-     "Rank": "46",
+     "Rank": "49",
      "Name": "Heloise Soares",
      "Team": "Georgia Tech",
      "Cl": "Sr.",
@@ -6549,7 +6579,7 @@
      "Assists": "1117"
     },
     {
-     "Rank": "47",
+     "Rank": "50",
      "Name": "Charlee Solomon",
      "Team": "Tulane",
      "Cl": "So.",
@@ -6557,36 +6587,6 @@
      "Position": "S",
      "S": "106",
      "Assists": "1114"
-    },
-    {
-     "Rank": "48",
-     "Name": "Nayelis Cabello",
-     "Team": "Louisville",
-     "Cl": "Jr.",
-     "Height": "6-0",
-     "Position": "S",
-     "S": "108",
-     "Assists": "1113"
-    },
-    {
-     "Rank": "49",
-     "Name": "Avery Scoggins",
-     "Team": "Vanderbilt",
-     "Cl": "Jr.",
-     "Height": "6-0",
-     "Position": "S",
-     "S": "95",
-     "Assists": "1107"
-    },
-    {
-     "Rank": "50",
-     "Name": "Aysa Thomas",
-     "Team": "Southern Ind.",
-     "Cl": "So.",
-     "Height": "5-9",
-     "Position": "S",
-     "S": "114",
-     "Assists": "1106"
     }
    ]
   },
@@ -6594,7 +6594,7 @@
    "id": "889",
    "name": "Total Attacks",
    "title": "Total Attacks",
-   "updated": "Saturday, December 05, 2026 12:12 am - Through games Friday, December 04, 2026",
+   "updated": "Saturday, December 05, 2026 11:12 pm - Through games Saturday, December 05, 2026",
    "rows": [
     {
      "Rank": "1",
@@ -6670,6 +6670,18 @@
     },
     {
      "Rank": "7",
+     "Name": "Suli Davis",
+     "Team": "SMU",
+     "Cl": "So.",
+     "Height": "6-2",
+     "Position": "OH",
+     "S": "115",
+     "Kills": "554",
+     "Errors": "189",
+     "Total Attacks": "1374"
+    },
+    {
+     "Rank": "8",
      "Name": "Kiera Hamilton",
      "Team": "George Mason",
      "Cl": "So.",
@@ -6681,7 +6693,7 @@
      "Total Attacks": "1360"
     },
     {
-     "Rank": "8",
+     "Rank": "9",
      "Name": "Ally Cordes",
      "Team": "Samford",
      "Cl": "Sr.",
@@ -6693,7 +6705,7 @@
      "Total Attacks": "1350"
     },
     {
-     "Rank": "9",
+     "Rank": "10",
      "Name": "Mary Claire Deacy",
      "Team": "Siena",
      "Cl": "So.",
@@ -6705,7 +6717,7 @@
      "Total Attacks": "1343"
     },
     {
-     "Rank": "10",
+     "Rank": "11",
      "Name": "Chloe Smith",
      "Team": "Wofford",
      "Cl": "Jr.",
@@ -6717,7 +6729,7 @@
      "Total Attacks": "1332"
     },
     {
-     "Rank": "11",
+     "Rank": "12",
      "Name": "Ksenia Rakhmanchik",
      "Team": "Baylor",
      "Cl": "So.",
@@ -6741,7 +6753,7 @@
      "Total Attacks": "1327"
     },
     {
-     "Rank": "13",
+     "Rank": "14",
      "Name": "Ashby Willis",
      "Team": "Southern Ind.",
      "Cl": "Sr.",
@@ -6751,18 +6763,6 @@
      "Kills": "442",
      "Errors": "154",
      "Total Attacks": "1313"
-    },
-    {
-     "Rank": "14",
-     "Name": "Suli Davis",
-     "Team": "SMU",
-     "Cl": "So.",
-     "Height": "6-2",
-     "Position": "OH",
-     "S": "110",
-     "Kills": "522",
-     "Errors": "180",
-     "Total Attacks": "1300"
     },
     {
      "Rank": "15",
@@ -7054,6 +7054,18 @@
     },
     {
      "Rank": "39",
+     "Name": "Kennedy Martin",
+     "Team": "Penn St.",
+     "Cl": "Sr.",
+     "Height": "6-6",
+     "Position": "RS",
+     "S": "110",
+     "Kills": "551",
+     "Errors": "114",
+     "Total Attacks": "1195"
+    },
+    {
+     "Rank": "-",
      "Name": "Lara Matta",
      "Team": "Mercer",
      "Cl": "So.",
@@ -7065,7 +7077,7 @@
      "Total Attacks": "1195"
     },
     {
-     "Rank": "40",
+     "Rank": "41",
      "Name": "Sydney Helmers",
      "Team": "Notre Dame",
      "Cl": "Sr.",
@@ -7077,7 +7089,7 @@
      "Total Attacks": "1187"
     },
     {
-     "Rank": "41",
+     "Rank": "42",
      "Name": "Reese Ricketts",
      "Team": "North Ala.",
      "Cl": "Jr.",
@@ -7089,7 +7101,7 @@
      "Total Attacks": "1185"
     },
     {
-     "Rank": "42",
+     "Rank": "43",
      "Name": "Nia Thompson",
      "Team": "George Mason",
      "Cl": "So.",
@@ -7101,7 +7113,7 @@
      "Total Attacks": "1176"
     },
     {
-     "Rank": "43",
+     "Rank": "44",
      "Name": "Hollan Everett",
      "Team": "Morehead St.",
      "Cl": "Sr.",
@@ -7125,7 +7137,7 @@
      "Total Attacks": "1173"
     },
     {
-     "Rank": "45",
+     "Rank": "46",
      "Name": "Kyleene Filimaua",
      "Team": "Florida St.",
      "Cl": "Sr.",
@@ -7137,7 +7149,7 @@
      "Total Attacks": "1169"
     },
     {
-     "Rank": "46",
+     "Rank": "47",
      "Name": "Zoe Zudans",
      "Team": "Western Caro.",
      "Cl": "Sr.",
@@ -7149,19 +7161,7 @@
      "Total Attacks": "1167"
     },
     {
-     "Rank": "47",
-     "Name": "Kennedy Martin",
-     "Team": "Penn St.",
-     "Cl": "Sr.",
-     "Height": "6-6",
-     "Position": "RS",
-     "S": "107",
-     "Kills": "534",
-     "Errors": "112",
-     "Total Attacks": "1162"
-    },
-    {
-     "Rank": "-",
+     "Rank": "48",
      "Name": "Leyna Nguyen",
      "Team": "Loyola Chicago",
      "Cl": "So.",
@@ -7202,7 +7202,7 @@
    "id": "887",
    "name": "Total Blocks",
    "title": "Total Blocks",
-   "updated": "Saturday, December 05, 2026 12:12 am - Through games Friday, December 04, 2026",
+   "updated": "Saturday, December 05, 2026 11:12 pm - Through games Saturday, December 05, 2026",
    "rows": [
     {
      "Rank": "1",
@@ -7218,6 +7218,18 @@
     },
     {
      "Rank": "2",
+     "Name": "Favor Anyanwu",
+     "Team": "SMU",
+     "Cl": "Jr.",
+     "Height": "6-2",
+     "Position": "MB",
+     "S": "115",
+     "Block Solos": "18",
+     "Block Assists": "161",
+     "TB": "179.0"
+    },
+    {
+     "Rank": "3",
      "Name": "Ava Bogan",
      "Team": "Cornell",
      "Cl": "Sr.",
@@ -7241,7 +7253,7 @@
      "TB": "175.0"
     },
     {
-     "Rank": "4",
+     "Rank": "5",
      "Name": "Jackie Taylor",
      "Team": "North Carolina",
      "Cl": "Jr.",
@@ -7253,7 +7265,7 @@
      "TB": "174.0"
     },
     {
-     "Rank": "5",
+     "Rank": "6",
      "Name": "Kayla Jansen",
      "Team": "Saint Louis",
      "Cl": "Jr.",
@@ -7265,7 +7277,7 @@
      "TB": "173.0"
     },
     {
-     "Rank": "6",
+     "Rank": "7",
      "Name": "Harlan Wyche",
      "Team": "Fairfield",
      "Cl": "Jr.",
@@ -7275,18 +7287,6 @@
      "Block Solos": "15",
      "Block Assists": "156",
      "TB": "171.0"
-    },
-    {
-     "Rank": "7",
-     "Name": "Favor Anyanwu",
-     "Team": "SMU",
-     "Cl": "Jr.",
-     "Height": "6-2",
-     "Position": "MB",
-     "S": "110",
-     "Block Solos": "16",
-     "Block Assists": "151",
-     "TB": "167.0"
     },
     {
      "Rank": "8",
@@ -7338,6 +7338,18 @@
     },
     {
      "Rank": "12",
+     "Name": "Lizzy Andrew",
+     "Team": "Stanford",
+     "Cl": "Jr.",
+     "Height": "6-5",
+     "Position": "MB",
+     "S": "116",
+     "Block Solos": "19",
+     "Block Assists": "135",
+     "TB": "154.0"
+    },
+    {
+     "Rank": "13",
      "Name": "Aubrey Easterwood",
      "Team": "Providence",
      "Cl": "Fr.",
@@ -7361,7 +7373,7 @@
      "TB": "151.0"
     },
     {
-     "Rank": "14",
+     "Rank": "15",
      "Name": "Angela Marchetto",
      "Team": "FDU",
      "Cl": "Jr.",
@@ -7385,7 +7397,7 @@
      "TB": "150.0"
     },
     {
-     "Rank": "16",
+     "Rank": "17",
      "Name": "Miliana Sylvester",
      "Team": "Hawaii",
      "Cl": "Jr.",
@@ -7397,19 +7409,19 @@
      "TB": "149.0"
     },
     {
-     "Rank": "17",
-     "Name": "Lizzy Andrew",
-     "Team": "Stanford",
+     "Rank": "18",
+     "Name": "Caitlyn Flees",
+     "Team": "Eastern Ky.",
      "Cl": "Jr.",
-     "Height": "6-5",
+     "Height": "6-1",
      "Position": "MB",
-     "S": "111",
-     "Block Solos": "19",
-     "Block Assists": "129",
-     "TB": "148.0"
+     "S": "117",
+     "Block Solos": "10",
+     "Block Assists": "136",
+     "TB": "146.0"
     },
     {
-     "Rank": "18",
+     "Rank": "-",
      "Name": "Emily Fowler",
      "Team": "Virginia",
      "Cl": "Sr.",
@@ -7433,7 +7445,7 @@
      "TB": "146.0"
     },
     {
-     "Rank": "20",
+     "Rank": "21",
      "Name": "Dalayla Blackwell",
      "Team": "South Alabama",
      "Cl": "Sr.",
@@ -7442,18 +7454,6 @@
      "S": "116",
      "Block Solos": "24",
      "Block Assists": "121",
-     "TB": "145.0"
-    },
-    {
-     "Rank": "-",
-     "Name": "Caitlyn Flees",
-     "Team": "Eastern Ky.",
-     "Cl": "Jr.",
-     "Height": "6-1",
-     "Position": "MB",
-     "S": "114",
-     "Block Solos": "10",
-     "Block Assists": "135",
      "TB": "145.0"
     },
     {
@@ -7505,7 +7505,19 @@
      "TB": "144.0"
     },
     {
-     "Rank": "26",
+     "Rank": "-",
+     "Name": "Kinsley Young",
+     "Team": "TCU",
+     "Cl": "Fr.",
+     "Height": "6-3",
+     "Position": "MB",
+     "S": "109",
+     "Block Solos": "8",
+     "Block Assists": "136",
+     "TB": "144.0"
+    },
+    {
+     "Rank": "27",
      "Name": "Julia Amorim",
      "Team": "Hofstra",
      "Cl": "So.",
@@ -7514,6 +7526,18 @@
      "S": "101",
      "Block Solos": "23",
      "Block Assists": "119",
+     "TB": "142.0"
+    },
+    {
+     "Rank": "-",
+     "Name": "Gabrielle Nichols",
+     "Team": "Penn St.",
+     "Cl": "So.",
+     "Height": "6-2",
+     "Position": "MB",
+     "S": "106",
+     "Block Solos": "17",
+     "Block Assists": "125",
      "TB": "142.0"
     },
     {
@@ -7529,7 +7553,7 @@
      "TB": "142.0"
     },
     {
-     "Rank": "28",
+     "Rank": "30",
      "Name": "Olivia Lasee",
      "Team": "Lehigh",
      "Cl": "Sr.",
@@ -7541,7 +7565,7 @@
      "TB": "140.0"
     },
     {
-     "Rank": "29",
+     "Rank": "31",
      "Name": "Cari Bohm",
      "Team": "California",
      "Cl": "Sr.",
@@ -7565,7 +7589,7 @@
      "TB": "139.0"
     },
     {
-     "Rank": "31",
+     "Rank": "33",
      "Name": "Zora Hardison",
      "Team": "Michigan St.",
      "Cl": "Sr.",
@@ -7577,19 +7601,19 @@
      "TB": "138.0"
     },
     {
-     "Rank": "-",
-     "Name": "Gabrielle Nichols",
-     "Team": "Penn St.",
-     "Cl": "So.",
-     "Height": "6-2",
+     "Rank": "34",
+     "Name": "Dior Charles",
+     "Team": "Purdue",
+     "Cl": "Sr.",
+     "Height": "6-1",
      "Position": "MB",
-     "S": "103",
-     "Block Solos": "17",
+     "S": "106",
+     "Block Solos": "16",
      "Block Assists": "121",
-     "TB": "138.0"
+     "TB": "137.0"
     },
     {
-     "Rank": "33",
+     "Rank": "-",
      "Name": "Zoe Humphrey",
      "Team": "Georgia Tech",
      "Cl": "So.",
@@ -7613,7 +7637,19 @@
      "TB": "137.0"
     },
     {
-     "Rank": "35",
+     "Rank": "37",
+     "Name": "Alexis Bull",
+     "Team": "Eastern Ky.",
+     "Cl": "Sr.",
+     "Height": "6-2",
+     "Position": "MB",
+     "S": "118",
+     "Block Solos": "25",
+     "Block Assists": "111",
+     "TB": "136.0"
+    },
+    {
+     "Rank": "-",
      "Name": "Avary DeBlieck",
      "Team": "Loyola Chicago",
      "Cl": "Sr.",
@@ -7637,19 +7673,7 @@
      "TB": "136.0"
     },
     {
-     "Rank": "-",
-     "Name": "Kinsley Young",
-     "Team": "TCU",
-     "Cl": "Fr.",
-     "Height": "6-3",
-     "Position": "MB",
-     "S": "105",
-     "Block Solos": "8",
-     "Block Assists": "128",
-     "TB": "136.0"
-    },
-    {
-     "Rank": "38",
+     "Rank": "40",
      "Name": "Pola Bujnarowska",
      "Team": "Long Beach St.",
      "Cl": "Jr.",
@@ -7709,7 +7733,7 @@
      "TB": "135.0"
     },
     {
-     "Rank": "43",
+     "Rank": "45",
      "Name": "Brooke Bultema",
      "Team": "Louisville",
      "Cl": "Jr.",
@@ -7721,19 +7745,7 @@
      "TB": "134.0"
     },
     {
-     "Rank": "44",
-     "Name": "Alexis Bull",
-     "Team": "Eastern Ky.",
-     "Cl": "Sr.",
-     "Height": "6-2",
-     "Position": "MB",
-     "S": "115",
-     "Block Solos": "24",
-     "Block Assists": "109",
-     "TB": "133.0"
-    },
-    {
-     "Rank": "-",
+     "Rank": "46",
      "Name": "Ayen Nhial",
      "Team": "James Madison",
      "Cl": "Jr.",
@@ -7769,7 +7781,7 @@
      "TB": "133.0"
     },
     {
-     "Rank": "48",
+     "Rank": "49",
      "Name": "Abigail Cresse",
      "Team": "Dayton",
      "Cl": "Jr.",
@@ -7791,18 +7803,6 @@
      "Block Solos": "15",
      "Block Assists": "117",
      "TB": "132.0"
-    },
-    {
-     "Rank": "-",
-     "Name": "Chloe Judd",
-     "Team": "Missouri St.",
-     "Cl": "So.",
-     "Height": "6-1",
-     "Position": "MB",
-     "S": "109",
-     "Block Solos": "17",
-     "Block Assists": "115",
-     "TB": "132.0"
     }
    ]
   },
@@ -7810,7 +7810,7 @@
    "id": "885",
    "name": "Total Digs",
    "title": "Total Digs",
-   "updated": "Saturday, December 05, 2026 12:12 am - Through games Friday, December 04, 2026",
+   "updated": "Saturday, December 05, 2026 11:12 pm - Through games Saturday, December 05, 2026",
    "rows": [
     {
      "Rank": "1",
@@ -8203,7 +8203,17 @@
      "Digs": "500"
     },
     {
-     "Rank": "40",
+     "Rank": "-",
+     "Name": "Cassidy Trahan",
+     "Team": "Eastern Ky.",
+     "Cl": "So.",
+     "Height": "5-6",
+     "Position": "DS",
+     "S": "118",
+     "Digs": "500"
+    },
+    {
+     "Rank": "41",
      "Name": "Madeline Sanderson",
      "Team": "Montana",
      "Cl": "So.",
@@ -8213,7 +8223,7 @@
      "Digs": "498"
     },
     {
-     "Rank": "41",
+     "Rank": "42",
      "Name": "Eirini Bitsaktsi",
      "Team": "Bradley",
      "Cl": "So.",
@@ -8253,7 +8263,7 @@
      "Digs": "497"
     },
     {
-     "Rank": "45",
+     "Rank": "46",
      "Name": "Kati Goba",
      "Team": "Milwaukee",
      "Cl": "Sr.",
@@ -8263,7 +8273,7 @@
      "Digs": "496"
     },
     {
-     "Rank": "46",
+     "Rank": "47",
      "Name": "Avery Gaume",
      "Team": "Iona",
      "Cl": "Jr.",
@@ -8273,7 +8283,7 @@
      "Digs": "493"
     },
     {
-     "Rank": "47",
+     "Rank": "48",
      "Name": "Whitney Wallace",
      "Team": "UC Irvine",
      "Cl": "Jr.",
@@ -8283,7 +8293,7 @@
      "Digs": "491"
     },
     {
-     "Rank": "48",
+     "Rank": "49",
      "Name": "Tayler Baron",
      "Team": "Western Ky.",
      "Cl": "Jr.",
@@ -8301,16 +8311,6 @@
      "Position": "L/DS",
      "S": "112",
      "Digs": "490"
-    },
-    {
-     "Rank": "50",
-     "Name": "Maya Evens",
-     "Team": "Notre Dame",
-     "Cl": "So.",
-     "Height": "5-6",
-     "Position": "L/DS",
-     "S": "112",
-     "Digs": "489"
     }
    ]
   },
@@ -8318,7 +8318,7 @@
    "id": "879",
    "name": "Total Kills",
    "title": "Total Kills",
-   "updated": "Saturday, December 05, 2026 12:12 am - Through games Friday, December 04, 2026",
+   "updated": "Saturday, December 05, 2026 11:12 pm - Through games Saturday, December 05, 2026",
    "rows": [
     {
      "Rank": "1",
@@ -8355,6 +8355,28 @@
     },
     {
      "Rank": "4",
+     "Name": "Suli Davis",
+     "Team": "SMU",
+     "Cl": "So.",
+     "Height": "6-2",
+     "Position": "OH",
+     "MP": "32",
+     "S": "115",
+     "Kills": "554"
+    },
+    {
+     "Rank": "5",
+     "Name": "Kennedy Martin",
+     "Team": "Penn St.",
+     "Cl": "Sr.",
+     "Height": "6-6",
+     "Position": "RS",
+     "MP": "31",
+     "S": "110",
+     "Kills": "551"
+    },
+    {
+     "Rank": "6",
      "Name": "Jurnee Robinson",
      "Team": "LSU",
      "Cl": "Sr.",
@@ -8365,7 +8387,7 @@
      "Kills": "546"
     },
     {
-     "Rank": "5",
+     "Rank": "7",
      "Name": "Kiera Hamilton",
      "Team": "George Mason",
      "Cl": "So.",
@@ -8376,18 +8398,7 @@
      "Kills": "539"
     },
     {
-     "Rank": "6",
-     "Name": "Kennedy Martin",
-     "Team": "Penn St.",
-     "Cl": "Sr.",
-     "Height": "6-6",
-     "Position": "RS",
-     "MP": "30",
-     "S": "107",
-     "Kills": "534"
-    },
-    {
-     "Rank": "7",
+     "Rank": "8",
      "Name": "Sylvie Zgonc",
      "Team": "South Dakota St.",
      "Cl": "Sr.",
@@ -8398,7 +8409,7 @@
      "Kills": "533"
     },
     {
-     "Rank": "8",
+     "Rank": "9",
      "Name": "Kennedy Louisell",
      "Team": "James Madison",
      "Cl": "Sr.",
@@ -8407,17 +8418,6 @@
      "MP": "27",
      "S": "103",
      "Kills": "530"
-    },
-    {
-     "Rank": "9",
-     "Name": "Suli Davis",
-     "Team": "SMU",
-     "Cl": "So.",
-     "Height": "6-2",
-     "Position": "OH",
-     "MP": "31",
-     "S": "110",
-     "Kills": "522"
     },
     {
      "Rank": "10",
@@ -8607,7 +8607,18 @@
      "Kills": "468"
     },
     {
-     "Rank": "27",
+     "Rank": "-",
+     "Name": "Becca Kelley",
+     "Team": "TCU",
+     "Cl": "Jr.",
+     "Height": "6-3",
+     "Position": "OH",
+     "MP": "31",
+     "S": "109",
+     "Kills": "468"
+    },
+    {
+     "Rank": "28",
      "Name": "Ally Cordes",
      "Team": "Samford",
      "Cl": "Sr.",
@@ -8618,7 +8629,7 @@
      "Kills": "464"
     },
     {
-     "Rank": "28",
+     "Rank": "29",
      "Name": "Kyra McKelvey",
      "Team": "Southeastern La.",
      "Cl": "Sr.",
@@ -8629,7 +8640,7 @@
      "Kills": "463"
     },
     {
-     "Rank": "29",
+     "Rank": "30",
      "Name": "Alida Bennour",
      "Team": "Georgia Tech",
      "Cl": "Fr.",
@@ -8651,18 +8662,7 @@
      "Kills": "462"
     },
     {
-     "Rank": "31",
-     "Name": "Becca Kelley",
-     "Team": "TCU",
-     "Cl": "Jr.",
-     "Height": "6-3",
-     "Position": "OH",
-     "MP": "30",
-     "S": "105",
-     "Kills": "457"
-    },
-    {
-     "Rank": "-",
+     "Rank": "32",
      "Name": "Sydney Nolan",
      "Team": "Cincinnati",
      "Cl": "Sr.",
@@ -8674,6 +8674,17 @@
     },
     {
      "Rank": "33",
+     "Name": "Taylor Stanley",
+     "Team": "Kansas",
+     "Cl": "Fr.",
+     "Height": "6-3",
+     "Position": "OH",
+     "MP": "30",
+     "S": "107",
+     "Kills": "455"
+    },
+    {
+     "Rank": "34",
      "Name": "Molly McCluskey",
      "Team": "UC San Diego",
      "Cl": "Jr.",
@@ -8695,7 +8706,7 @@
      "Kills": "454"
     },
     {
-     "Rank": "35",
+     "Rank": "36",
      "Name": "Addison Massey",
      "Team": "Kansas St.",
      "Cl": "Fr.",
@@ -8706,7 +8717,18 @@
      "Kills": "451"
     },
     {
-     "Rank": "36",
+     "Rank": "-",
+     "Name": "Mckenna Wucherer",
+     "Team": "Minnesota",
+     "Cl": "Sr.",
+     "Height": "6-1",
+     "Position": "OH",
+     "MP": "29",
+     "S": "105",
+     "Kills": "451"
+    },
+    {
+     "Rank": "38",
      "Name": "Kennedi Rogers",
      "Team": "Tennessee",
      "Cl": "So.",
@@ -8717,7 +8739,7 @@
      "Kills": "450"
     },
     {
-     "Rank": "37",
+     "Rank": "39",
      "Name": "Reagan Nelson",
      "Team": "Southeast Mo. St.",
      "Cl": "So.",
@@ -8739,7 +8761,7 @@
      "Kills": "449"
     },
     {
-     "Rank": "39",
+     "Rank": "41",
      "Name": "Gabi Martinez",
      "Team": "UC Santa Barbara",
      "Cl": "So.",
@@ -8761,7 +8783,7 @@
      "Kills": "446"
     },
     {
-     "Rank": "41",
+     "Rank": "43",
      "Name": "Avery Hobson",
      "Team": "Bowling Green",
      "Cl": "Sr.",
@@ -8783,7 +8805,7 @@
      "Kills": "445"
     },
     {
-     "Rank": "43",
+     "Rank": "45",
      "Name": "Cassidy Hartman",
      "Team": "UNI",
      "Cl": "Sr.",
@@ -8794,7 +8816,7 @@
      "Kills": "443"
     },
     {
-     "Rank": "44",
+     "Rank": "46",
      "Name": "Ana Burilovic",
      "Team": "Colorado",
      "Cl": "Sr.",
@@ -8816,7 +8838,7 @@
      "Kills": "442"
     },
     {
-     "Rank": "46",
+     "Rank": "48",
      "Name": "Starr Williams",
      "Team": "Grand Canyon",
      "Cl": "Sr.",
@@ -8827,18 +8849,7 @@
      "Kills": "441"
     },
     {
-     "Rank": "47",
-     "Name": "Taylor Stanley",
-     "Team": "Kansas",
-     "Cl": "Fr.",
-     "Height": "6-3",
-     "Position": "OH",
-     "MP": "29",
-     "S": "103",
-     "Kills": "440"
-    },
-    {
-     "Rank": "48",
+     "Rank": "49",
      "Name": "Emma Fredrick",
      "Team": "Cal Poly",
      "Cl": "Sr.",
@@ -8858,17 +8869,6 @@
      "MP": "30",
      "S": "107",
      "Kills": "439"
-    },
-    {
-     "Rank": "50",
-     "Name": "Gracie Furlong",
-     "Team": "Bradley",
-     "Cl": "So.",
-     "Height": "5-9",
-     "Position": "OH",
-     "MP": "30",
-     "S": "120",
-     "Kills": "438"
     }
    ]
   },
@@ -8876,7 +8876,7 @@
    "id": "928",
    "name": "Triple Doubles",
    "title": "Triple Doubles",
-   "updated": "Saturday, December 05, 2026 12:12 am - Through games Friday, December 04, 2026",
+   "updated": "Saturday, December 05, 2026 11:12 pm - Through games Saturday, December 05, 2026",
    "rows": [
     {
      "Rank": "1",
@@ -8885,7 +8885,7 @@
      "Cl": "Sr.",
      "Height": "5-11",
      "Position": "S",
-     "S": "115",
+     "S": "118",
      "Trpl Dbl": "12"
     },
     {

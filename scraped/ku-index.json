@@ -13648,6 +13648,27 @@
    },
    "conferenceGame": false
   },
+  "6645201": {
+   "date": "2026-12-05",
+   "season": "2026",
+   "home": {
+    "name": "Texas",
+    "seo": "texas",
+    "score": 3,
+    "winner": true,
+    "rank": null,
+    "inConference": false
+   },
+   "away": {
+    "name": "TCU",
+    "seo": "tcu",
+    "score": 1,
+    "winner": false,
+    "rank": null,
+    "inConference": true
+   },
+   "conferenceGame": false
+  },
   "6645205": {
    "date": "2026-12-04",
    "season": "2026",
@@ -20215,6 +20236,15 @@
    ],
    "boxscored": true
   },
+  "6645201": {
+   "date": "2026-12-05",
+   "season": "2026",
+   "teams": [
+    "Texas",
+    "TCU"
+   ],
+   "boxscored": true
+  },
   "6645202": {
    "date": "2026-12-04",
    "season": "2026",
@@ -20228,6 +20258,14 @@
    "season": "2026",
    "teams": [
     "Penn St."
+   ],
+   "boxscored": true
+  },
+  "6645204": {
+   "date": "2026-12-05",
+   "season": "2026",
+   "teams": [
+    "SMU"
    ],
    "boxscored": true
   },
@@ -20271,6 +20309,15 @@
    "season": "2026",
    "teams": [
     "Purdue"
+   ],
+   "boxscored": true
+  },
+  "6645210": {
+   "date": "2026-12-05",
+   "season": "2026",
+   "teams": [
+    "Vanderbilt",
+    "Indiana"
    ],
    "boxscored": true
   },
