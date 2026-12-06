@@ -177,8 +177,16 @@ def match_key(date, opponent):
     The feed healed itself the next day when the fixture fell out of the
     schedule, but an app that had already synced kept both rows for good,
     because matches are never deleted.
+
+    A leading "University of" is ignored here too. kuathletics first posted
+    the 2026 NCAA regional semifinal as "University of Pittsburgh" and renamed
+    it "Pittsburgh" a few hours later; the fixture carried forward from the
+    earlier run then sat beside the renamed one, and the seed and calendar
+    showed the match twice. This stays out of norm_team, which the app and the
+    Ask pack mirror: the key only decides which rows are the same match, and
+    two schools on one date that differ only by that prefix do not happen.
     """
-    return (date, norm_team(opponent))
+    return (date, re.sub(r"^(?:the )?university of ", "", norm_team(opponent)))
 
 
 def div(a, b):
