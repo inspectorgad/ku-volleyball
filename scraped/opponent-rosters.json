@@ -967,7 +967,7 @@
  "iowa st": {
   "team": "Iowa St.",
   "url": "https://cyclones.com/sports/womens-volleyball/roster",
-  "fetchedAt": "2026-12-02T11:59:03.523Z",
+  "fetchedAt": "2026-12-09T13:32:48.180Z",
   "parser": 2,
   "players": [
    {
@@ -1146,7 +1146,7 @@
  "arizona": {
   "team": "Arizona",
   "url": "https://arizonawildcats.com/sports/womens-volleyball/roster",
-  "fetchedAt": "2026-12-02T11:58:46.279Z",
+  "fetchedAt": "2026-12-09T13:32:30.692Z",
   "parser": 2,
   "players": [
    {
@@ -1314,7 +1314,7 @@
  "baylor": {
   "team": "Baylor",
   "url": "https://baylorbears.com/sports/womens-volleyball/roster",
-  "fetchedAt": "2026-12-02T11:58:49.282Z",
+  "fetchedAt": "2026-12-09T13:32:33.597Z",
   "parser": 2,
   "players": [
    {
@@ -1467,7 +1467,7 @@
  "colorado": {
   "team": "Colorado",
   "url": "https://cubuffs.com/sports/womens-volleyball/roster",
-  "fetchedAt": "2026-12-02T11:58:57.957Z",
+  "fetchedAt": "2026-12-09T13:32:42.378Z",
   "parser": 2,
   "players": [
    {
@@ -1637,7 +1637,7 @@
  "houston": {
   "team": "Houston",
   "url": "https://uhcougars.com/sports/womens-volleyball/roster",
-  "fetchedAt": "2026-12-02T11:59:00.946Z",
+  "fetchedAt": "2026-12-09T13:32:45.308Z",
   "parser": 2,
   "players": [
    {
@@ -1972,7 +1972,7 @@
  "tcu": {
   "team": "TCU",
   "url": "https://gofrogs.com/sports/womens-volleyball/roster",
-  "fetchedAt": "2026-12-02T11:59:06.798Z",
+  "fetchedAt": "2026-12-09T13:32:51.154Z",
   "parser": 2,
   "players": [
    {
@@ -2151,7 +2151,7 @@
  "utah": {
   "team": "Utah",
   "url": "https://utahutes.com/sports/womens-volleyball/roster",
-  "fetchedAt": "2026-12-02T11:59:14.934Z",
+  "fetchedAt": "2026-12-09T13:32:59.203Z",
   "parser": 2,
   "players": [
    {
@@ -2325,7 +2325,7 @@
  "west virginia": {
   "team": "West Virginia",
   "url": "https://wvusports.com/sports/womens-volleyball/roster",
-  "fetchedAt": "2026-12-02T11:59:17.664Z",
+  "fetchedAt": "2026-12-09T13:33:02.110Z",
   "parser": 2,
   "players": [
    {
@@ -2491,7 +2491,7 @@
  "byu": {
   "team": "BYU",
   "url": "https://byucougars.com/sports/womens-volleyball/roster",
-  "fetchedAt": "2026-12-02T11:58:51.822Z",
+  "fetchedAt": "2026-12-09T13:32:36.302Z",
   "parser": 2,
   "players": [
    {
@@ -2651,7 +2651,7 @@
  "cincinnati": {
   "team": "Cincinnati",
   "url": "https://gobearcats.com/sports/womens-volleyball/roster",
-  "fetchedAt": "2026-12-02T11:58:54.363Z",
+  "fetchedAt": "2026-12-09T13:32:38.824Z",
   "parser": 2,
   "players": [
    {
@@ -2785,7 +2785,7 @@
  "ucf": {
   "team": "UCF",
   "url": "https://ucfknights.com/sports/volleyball/roster",
-  "fetchedAt": "2026-12-02T11:59:12.038Z",
+  "fetchedAt": "2026-12-09T13:32:56.431Z",
   "parser": 2,
   "players": [
    {
@@ -2929,7 +2929,7 @@
  "arizona st": {
   "team": "Arizona St.",
   "url": "https://thesundevils.com/sports/womens-volleyball/roster",
-  "fetchedAt": "2026-12-02T11:58:42.921Z",
+  "fetchedAt": "2026-12-09T13:32:27.416Z",
   "parser": 2,
   "players": [
    {
@@ -3221,7 +3221,7 @@
  "texas tech": {
   "team": "Texas Tech",
   "url": "https://texastech.com/sports/womens-volleyball/roster",
-  "fetchedAt": "2026-12-02T11:59:09.614Z",
+  "fetchedAt": "2026-12-09T13:32:53.958Z",
   "parser": 2,
   "players": [
    {
@@ -3229,7 +3229,7 @@
     "jerseyNumber": "0",
     "position": "MB",
     "height": "5-11",
-    "classYear": "Fr.",
+    "classYear": "So.",
     "hometown": "Joliet, Illinois",
     "highSchool": "West Joliet HS"
    },
@@ -3238,7 +3238,7 @@
     "jerseyNumber": "1",
     "position": "OH/RS",
     "height": "6-2",
-    "classYear": "Jr.",
+    "classYear": "Sr.",
     "hometown": "Dublin, Ohio",
     "highSchool": "Dublin Jerome HS"
    },
@@ -3247,7 +3247,7 @@
     "jerseyNumber": "2",
     "position": "RS",
     "height": "6-0",
-    "classYear": "Jr.",
+    "classYear": "Sr.",
     "hometown": "Holland, Ohio",
     "highSchool": "Holland HS"
    },
@@ -3256,43 +3256,25 @@
     "jerseyNumber": "3",
     "position": "OH",
     "height": "6-1",
-    "classYear": "Fr.",
+    "classYear": "So.",
     "hometown": "Los Altos, California",
     "highSchool": "Los Altos HS"
-   },
-   {
-    "name": "Ally Fausett",
-    "jerseyNumber": "4",
-    "position": "S/RS",
-    "height": "6-1",
-    "classYear": "Fr.",
-    "hometown": "Laguna Niguel, California",
-    "highSchool": "Dana Hills HS"
    },
    {
     "name": "Elia Dinsmore",
     "jerseyNumber": "5",
     "position": "OH",
     "height": "6-2",
-    "classYear": "Fr.",
+    "classYear": "So.",
     "hometown": "Thompson's Station, Tennessee",
     "highSchool": "Independence HS"
-   },
-   {
-    "name": "Kenna McKenzie",
-    "jerseyNumber": "6",
-    "position": "OH/RS",
-    "height": "6-1",
-    "classYear": "So.",
-    "hometown": "Waco, Texas",
-    "highSchool": "Waco Midway HS"
    },
    {
     "name": "Kayla Robertson",
     "jerseyNumber": "7",
     "position": "OH",
     "height": "6-1",
-    "classYear": "Jr.",
+    "classYear": "Sr.",
     "hometown": "St. Louis, Missouri",
     "highSchool": "Timberland HS"
    },
@@ -3301,7 +3283,7 @@
     "jerseyNumber": "8",
     "position": "OH",
     "height": "6-0",
-    "classYear": "Fr.",
+    "classYear": "So.",
     "hometown": "Queen Creek, Arizona",
     "highSchool": "American Leadership Academy"
    },
@@ -3310,25 +3292,16 @@
     "jerseyNumber": "9",
     "position": "DS/L",
     "height": "5-6",
-    "classYear": "So.",
+    "classYear": "Jr.",
     "hometown": "Dallas, Texas",
     "highSchool": "Bishop Lynch HS"
-   },
-   {
-    "name": "Katelyn Cochran",
-    "jerseyNumber": "10",
-    "position": "S",
-    "height": "6-1",
-    "classYear": "Sr.",
-    "hometown": "Roseville, Calif.",
-    "highSchool": "Whitney HS"
    },
    {
     "name": "Tatum Johnson",
     "jerseyNumber": "11",
     "position": "MB",
     "height": "5-11",
-    "classYear": "Jr.",
+    "classYear": "Sr.",
     "hometown": "Laguna Beach, California",
     "highSchool": "JSerra Catholic HS"
    },
@@ -3337,61 +3310,16 @@
     "jerseyNumber": "12",
     "position": "S",
     "height": "5-11",
-    "classYear": "So.",
+    "classYear": "Jr.",
     "hometown": "Melissa, Texas",
     "highSchool": "Prestonwood Christian Academy"
-   },
-   {
-    "name": "Shelby Ignash",
-    "jerseyNumber": "13",
-    "position": "MB",
-    "height": "6-1",
-    "classYear": "So.",
-    "hometown": "Cass City, Michigan",
-    "highSchool": "Cass City HS"
-   },
-   {
-    "name": "Reagan Engler",
-    "jerseyNumber": "17",
-    "position": "MB/RS",
-    "height": "6-1",
-    "classYear": "Sr.",
-    "hometown": "Grapevine, Texas",
-    "highSchool": "Colleyville Heritage HS"
-   },
-   {
-    "name": "Maggie Boyd",
-    "jerseyNumber": "20",
-    "position": "OH",
-    "height": "5-11",
-    "classYear": "Gr.",
-    "hometown": "Flower Mound, Texas",
-    "highSchool": "Marcus HS"
-   },
-   {
-    "name": "Emily Contreras",
-    "jerseyNumber": "21",
-    "position": "L",
-    "height": "5-5",
-    "classYear": "Sr.",
-    "hometown": "Austin, Texas",
-    "highSchool": "Lake Travis HS"
-   },
-   {
-    "name": "Ashlyn Bellamy",
-    "jerseyNumber": "23",
-    "position": "OH",
-    "height": "6-1",
-    "classYear": "Sr.",
-    "hometown": "Lee's Summit, Missouri",
-    "highSchool": "Lee's Summit HS"
    },
    {
     "name": "Ava Johnson",
     "jerseyNumber": "24",
     "position": "L",
     "height": "5-7",
-    "classYear": "Fr.",
+    "classYear": "So.",
     "hometown": "Parker, Colorado",
     "highSchool": "Chaparrel HS"
    }
