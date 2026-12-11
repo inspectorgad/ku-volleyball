@@ -13765,6 +13765,27 @@
    },
    "conferenceGame": false
   },
+  "6645222": {
+   "date": "2026-12-10",
+   "season": "2026",
+   "home": {
+    "name": "Florida",
+    "seo": "florida",
+    "score": 3,
+    "winner": true,
+    "rank": null,
+    "inConference": false
+   },
+   "away": {
+    "name": "BYU",
+    "seo": "byu",
+    "score": 0,
+    "winner": false,
+    "rank": null,
+    "inConference": true
+   },
+   "conferenceGame": false
+  },
   "6645223": {
    "date": "2026-12-10",
    "season": "2026",
@@ -20433,6 +20454,15 @@
    "teams": [
     "Louisville",
     "Tennessee"
+   ],
+   "boxscored": true
+  },
+  "6645222": {
+   "date": "2026-12-10",
+   "season": "2026",
+   "teams": [
+    "Florida",
+    "BYU"
    ],
    "boxscored": true
   },
