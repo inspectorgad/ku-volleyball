@@ -266,7 +266,8 @@
   "2026-12-17": true,
   "2026-12-18": true,
   "2026-12-19": true,
-  "2026-12-20": true
+  "2026-12-20": true,
+  "2026-12-21": true
  },
  "games": {
   "6479442": {
@@ -20570,6 +20571,15 @@
    "teams": [
     "Pittsburgh",
     "Wisconsin"
+   ],
+   "boxscored": true
+  },
+  "6645230": {
+   "date": "2026-12-20",
+   "season": "2026",
+   "teams": [
+    "Louisville",
+    "Pittsburgh"
    ],
    "boxscored": true
   },
