@@ -1,6 +1,6 @@
 {
  "formatVersion": 1,
- "generatedAt": "2026-12-21T19:22:52Z",
+ "generatedAt": "2026-12-21T21:49:32Z",
  "team": "Kansas Jayhawks Women's Volleyball",
  "players": [
   {
@@ -32933,7 +32933,7 @@
    },
    "home": true,
    "kuRank": 16,
-   "opponentRank": 18,
+   "opponentRank": 19,
    "forecast": 0.6384,
    "opponentRpi": 19
   },
@@ -33416,7 +33416,6 @@
    },
    "home": false,
    "kuRank": 16,
-   "opponentRank": 2,
    "forecast": 0.2301,
    "opponentRpi": 2
   }
@@ -33627,7 +33626,7 @@
    "confL": 2,
    "overallW": 27,
    "overallL": 5,
-   "nationalRank": 8,
+   "nationalRank": 9,
    "rpiRank": 7,
    "rpiSource": "ncaa"
   },
@@ -33639,7 +33638,7 @@
    "confL": 4,
    "overallW": 23,
    "overallL": 8,
-   "nationalRank": 16,
+   "nationalRank": 15,
    "rpiRank": 18,
    "rpiSource": "ncaa"
   },
@@ -33681,7 +33680,7 @@
    "confL": 6,
    "overallW": 22,
    "overallL": 9,
-   "nationalRank": 17,
+   "nationalRank": 18,
    "rpiRank": 13,
    "rpiSource": "ncaa"
   },
@@ -33745,7 +33744,7 @@
    "confL": 8,
    "overallW": 17,
    "overallL": 12,
-   "nationalRank": 21,
+   "nationalRank": 25,
    "rpiRank": 20,
    "rpiSource": "ncaa"
   },
@@ -34189,104 +34188,104 @@
   {
    "season": "2026",
    "name": "AVCA Coaches Poll",
-   "updated": "Through Games NOV. 29, 2026",
+   "updated": "Through Games DEC. 20, 2026",
    "rows": [
     {
      "rank": 1,
      "rankLabel": "1",
-     "team": "Nebraska",
-     "record": "31-0",
+     "team": "Pittsburgh [63]",
+     "record": "35-1",
      "points": "1575",
-     "previous": "1",
-     "firstPlaceVotes": 63,
+     "previous": "2",
+     "firstPlaceVotes": 0,
      "big12": false
     },
     {
      "rank": 2,
      "rankLabel": "2",
-     "team": "Pittsburgh",
-     "record": "29-1",
-     "points": "1512",
-     "previous": "2",
+     "team": "Louisville",
+     "record": "33-5",
+     "points": "1498",
+     "previous": "3",
      "firstPlaceVotes": 0,
      "big12": false
     },
     {
      "rank": 3,
      "rankLabel": "3",
-     "team": "Louisville",
-     "record": "28-4",
-     "points": "1400",
-     "previous": "4",
+     "team": "Nebraska",
+     "record": "34-1",
+     "points": "1420",
+     "previous": "1",
      "firstPlaceVotes": 0,
      "big12": false
     },
     {
      "rank": 4,
      "rankLabel": "4",
-     "team": "Kentucky",
-     "record": "23-5",
-     "points": "1371",
-     "previous": "5",
+     "team": "Penn State",
+     "record": "27-7",
+     "points": "1372",
+     "previous": "9",
      "firstPlaceVotes": 0,
      "big12": false
     },
     {
      "rank": 5,
      "rankLabel": "5",
-     "team": "SMU",
-     "record": "25-5",
-     "points": "1340",
-     "previous": "3",
+     "team": "Wisconsin",
+     "record": "26-9",
+     "points": "1352",
+     "previous": "7",
      "firstPlaceVotes": 0,
      "big12": false
     },
     {
      "rank": 6,
      "rankLabel": "6",
-     "team": "Florida",
-     "record": "23-3",
-     "points": "1252",
-     "previous": "6",
+     "team": "Kentucky",
+     "record": "26-6",
+     "points": "1243",
+     "previous": "4",
      "firstPlaceVotes": 0,
      "big12": false
     },
     {
      "rank": 7,
      "rankLabel": "7",
-     "team": "Wisconsin",
-     "record": "22-8",
-     "points": "1180",
-     "previous": "8",
+     "team": "SMU",
+     "record": "28-6",
+     "points": "1222",
+     "previous": "5",
      "firstPlaceVotes": 0,
      "big12": false
     },
     {
      "rank": 8,
      "rankLabel": "8",
-     "team": "Arizona State",
-     "record": "25-4",
-     "points": "1091",
-     "previous": "9",
+     "team": "Florida",
+     "record": "26-4",
+     "points": "1146",
+     "previous": "6",
      "firstPlaceVotes": 0,
-     "big12": true
+     "big12": false
     },
     {
      "rank": 9,
      "rankLabel": "9",
-     "team": "Penn State",
-     "record": "23-6",
-     "points": "1078",
-     "previous": "7",
+     "team": "Arizona State",
+     "record": "27-5",
+     "points": "1035",
+     "previous": "8",
      "firstPlaceVotes": 0,
-     "big12": false
+     "big12": true
     },
     {
      "rank": 10,
      "rankLabel": "10",
      "team": "BYU",
-     "record": "25-2",
-     "points": "1041",
+     "record": "27-3",
+     "points": "978",
      "previous": "10",
      "firstPlaceVotes": 0,
      "big12": true
@@ -34295,8 +34294,8 @@
      "rank": 11,
      "rankLabel": "11",
      "team": "Tennessee",
-     "record": "22-6",
-     "points": "916",
+     "record": "24-7",
+     "points": "948",
      "previous": "11",
      "firstPlaceVotes": 0,
      "big12": false
@@ -34305,8 +34304,8 @@
      "rank": 12,
      "rankLabel": "12",
      "team": "Purdue",
-     "record": "20-9",
-     "points": "849",
+     "record": "22-10",
+     "points": "873",
      "previous": "12",
      "firstPlaceVotes": 0,
      "big12": false
@@ -34315,8 +34314,8 @@
      "rank": 13,
      "rankLabel": "13",
      "team": "Oregon",
-     "record": "23-5",
-     "points": "815",
+     "record": "25-6",
+     "points": "824",
      "previous": "13",
      "firstPlaceVotes": 0,
      "big12": false
@@ -34324,60 +34323,60 @@
     {
      "rank": 14,
      "rankLabel": "14",
-     "team": "Vanderbilt",
-     "record": "22-4",
-     "points": "773",
-     "previous": "14",
+     "team": "Texas",
+     "record": "17-10",
+     "points": "740",
+     "previous": "15",
      "firstPlaceVotes": 0,
      "big12": false
     },
     {
      "rank": 15,
      "rankLabel": "15",
-     "team": "Texas",
-     "record": "15-9",
-     "points": "676",
-     "previous": "15",
-     "firstPlaceVotes": 0,
-     "big12": false
-    },
-    {
-     "rank": 16,
-     "rankLabel": "16",
      "team": "Kansas",
-     "record": "21-7",
-     "points": "662",
+     "record": "19-12",
+     "points": "713",
      "previous": "16",
      "firstPlaceVotes": 0,
      "big12": true
     },
     {
+     "rank": 16,
+     "rankLabel": "16",
+     "team": "Indiana",
+     "record": "19-12",
+     "points": "588",
+     "previous": "19",
+     "firstPlaceVotes": 0,
+     "big12": false
+    },
+    {
      "rank": 17,
      "rankLabel": "17",
+     "team": "Vanderbilt",
+     "record": "23-5",
+     "points": "566",
+     "previous": "14",
+     "firstPlaceVotes": 0,
+     "big12": false
+    },
+    {
+     "rank": 18,
+     "rankLabel": "18",
      "team": "TCU",
-     "record": "21-8",
-     "points": "572",
+     "record": "22-9",
+     "points": "495",
      "previous": "17",
      "firstPlaceVotes": 0,
      "big12": true
     },
     {
-     "rank": 18,
-     "rankLabel": "18",
-     "team": "Minnesota",
-     "record": "18-9",
-     "points": "459",
-     "previous": "18",
-     "firstPlaceVotes": 0,
-     "big12": false
-    },
-    {
      "rank": 19,
      "rankLabel": "19",
-     "team": "Indiana",
-     "record": "17-11",
-     "points": "329",
-     "previous": "21",
+     "team": "Minnesota",
+     "record": "19-10",
+     "points": "429",
+     "previous": "18",
      "firstPlaceVotes": 0,
      "big12": false
     },
@@ -34385,61 +34384,61 @@
      "rank": 20,
      "rankLabel": "20",
      "team": "North Carolina",
-     "record": "20-8",
-     "points": "314",
-     "previous": "19",
+     "record": "21-9",
+     "points": "335",
+     "previous": "20",
      "firstPlaceVotes": 0,
      "big12": false
     },
     {
      "rank": 21,
      "rankLabel": "21",
-     "team": "Baylor",
-     "record": "18-10",
-     "points": "282",
-     "previous": "20",
+     "team": "Texas A&M",
+     "record": "17-13",
+     "points": "288",
+     "previous": "22",
      "firstPlaceVotes": 0,
-     "big12": true
+     "big12": false
     },
     {
      "rank": 22,
      "rankLabel": "22",
-     "team": "Texas A&M",
-     "record": "16-12",
+     "team": "Stanford",
+     "record": "21-11",
      "points": "232",
-     "previous": "22",
+     "previous": "24",
      "firstPlaceVotes": 0,
      "big12": false
     },
     {
      "rank": 23,
      "rankLabel": "23",
-     "team": "Washington",
-     "record": "19-9",
-     "points": "164",
-     "previous": "23",
+     "team": "Illinois",
+     "record": "20-12",
+     "points": "177",
+     "previous": "RV",
      "firstPlaceVotes": 0,
      "big12": false
     },
     {
      "rank": 24,
      "rankLabel": "24",
-     "team": "Stanford",
+     "team": "Washington",
      "record": "20-10",
-     "points": "149",
-     "previous": "24",
+     "points": "126",
+     "previous": "23",
      "firstPlaceVotes": 0,
      "big12": false
     },
     {
      "rank": 25,
      "rankLabel": "25",
-     "team": "UCLA",
+     "team": "Baylor",
      "record": "18-11",
-     "points": "87",
-     "previous": "25",
+     "points": "85",
+     "previous": "21",
      "firstPlaceVotes": 0,
-     "big12": false
+     "big12": true
     }
    ]
   }
@@ -37751,7 +37750,7 @@
    "serviceErrors": 265,
    "serveAttempts": 2790,
    "big12": true,
-   "pollRank": 8
+   "pollRank": 9
   },
   {
    "team": "Baylor",
@@ -37762,7 +37761,7 @@
    "serviceErrors": 267,
    "serveAttempts": 2582,
    "big12": true,
-   "pollRank": 21
+   "pollRank": 25
   },
   {
    "team": "BYU",
@@ -37804,7 +37803,7 @@
    "serviceErrors": 265,
    "serveAttempts": 2497,
    "big12": false,
-   "pollRank": 6
+   "pollRank": 8
   },
   {
    "team": "Houston",
@@ -37817,6 +37816,17 @@
    "big12": true
   },
   {
+   "team": "Illinois",
+   "season": "2026",
+   "matches": 16,
+   "sets": 60,
+   "serviceAces": 66,
+   "serviceErrors": 147,
+   "serveAttempts": 1310,
+   "big12": false,
+   "pollRank": 23
+  },
+  {
    "team": "Indiana",
    "season": "2026",
    "matches": 31,
@@ -37825,7 +37835,7 @@
    "serviceErrors": 250,
    "serveAttempts": 2416,
    "big12": false,
-   "pollRank": 19
+   "pollRank": 16
   },
   {
    "team": "Iowa St.",
@@ -37846,7 +37856,7 @@
    "serviceErrors": 330,
    "serveAttempts": 2575,
    "big12": true,
-   "pollRank": 16
+   "pollRank": 15
   },
   {
    "team": "Kansas St.",
@@ -37867,7 +37877,7 @@
    "serviceErrors": 303,
    "serveAttempts": 2581,
    "big12": false,
-   "pollRank": 4
+   "pollRank": 6
   },
   {
    "team": "Louisville",
@@ -37878,7 +37888,7 @@
    "serviceErrors": 275,
    "serveAttempts": 3112,
    "big12": false,
-   "pollRank": 3
+   "pollRank": 2
   },
   {
    "team": "Minnesota",
@@ -37889,7 +37899,7 @@
    "serviceErrors": 278,
    "serveAttempts": 2421,
    "big12": false,
-   "pollRank": 18
+   "pollRank": 19
   },
   {
    "team": "Nebraska",
@@ -37900,7 +37910,7 @@
    "serviceErrors": 245,
    "serveAttempts": 2809,
    "big12": false,
-   "pollRank": 1
+   "pollRank": 3
   },
   {
    "team": "North Carolina",
@@ -37933,18 +37943,7 @@
    "serviceErrors": 306,
    "serveAttempts": 2907,
    "big12": false,
-   "pollRank": 9
-  },
-  {
-   "team": "Pittsburgh",
-   "season": "2026",
-   "matches": 36,
-   "sets": 118,
-   "serviceAces": 158,
-   "serviceErrors": 236,
-   "serveAttempts": 2846,
-   "big12": false,
-   "pollRank": 2
+   "pollRank": 4
   },
   {
    "team": "Purdue",
@@ -37966,7 +37965,7 @@
    "serviceErrors": 384,
    "serveAttempts": 2935,
    "big12": false,
-   "pollRank": 5
+   "pollRank": 7
   },
   {
    "team": "Stanford",
@@ -37977,7 +37976,7 @@
    "serviceErrors": 288,
    "serveAttempts": 2656,
    "big12": false,
-   "pollRank": 24
+   "pollRank": 22
   },
   {
    "team": "TCU",
@@ -37988,7 +37987,7 @@
    "serviceErrors": 238,
    "serveAttempts": 2516,
    "big12": true,
-   "pollRank": 17
+   "pollRank": 18
   },
   {
    "team": "Tennessee",
@@ -38010,7 +38009,7 @@
    "serviceErrors": 290,
    "serveAttempts": 2233,
    "big12": false,
-   "pollRank": 15
+   "pollRank": 14
   },
   {
    "team": "Texas A&M",
@@ -38021,7 +38020,7 @@
    "serviceErrors": 285,
    "serveAttempts": 2512,
    "big12": false,
-   "pollRank": 22
+   "pollRank": 21
   },
   {
    "team": "Texas Tech",
@@ -38044,17 +38043,6 @@
    "big12": true
   },
   {
-   "team": "UCLA",
-   "season": "2026",
-   "matches": 17,
-   "sets": 64,
-   "serviceAces": 52,
-   "serviceErrors": 87,
-   "serveAttempts": 1341,
-   "big12": false,
-   "pollRank": 25
-  },
-  {
    "team": "Utah",
    "season": "2026",
    "matches": 29,
@@ -38073,7 +38061,7 @@
    "serviceErrors": 155,
    "serveAttempts": 1457,
    "big12": false,
-   "pollRank": 14
+   "pollRank": 17
   },
   {
    "team": "Washington",
@@ -38084,7 +38072,7 @@
    "serviceErrors": 177,
    "serveAttempts": 1811,
    "big12": false,
-   "pollRank": 23
+   "pollRank": 24
   },
   {
    "team": "West Virginia",
@@ -38105,7 +38093,7 @@
    "serviceErrors": 296,
    "serveAttempts": 3007,
    "big12": false,
-   "pollRank": 7
+   "pollRank": 5
   }
  ],
  "nationalLeaders": {
