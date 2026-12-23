@@ -967,7 +967,7 @@
  "iowa st": {
   "team": "Iowa St.",
   "url": "https://cyclones.com/sports/womens-volleyball/roster",
-  "fetchedAt": "2026-12-16T16:18:55.337Z",
+  "fetchedAt": "2026-12-23T16:51:47.616Z",
   "parser": 2,
   "players": [
    {
@@ -1146,7 +1146,7 @@
  "arizona": {
   "team": "Arizona",
   "url": "https://arizonawildcats.com/sports/womens-volleyball/roster",
-  "fetchedAt": "2026-12-16T16:18:38.491Z",
+  "fetchedAt": "2026-12-23T16:51:30.533Z",
   "parser": 2,
   "players": [
    {
@@ -1314,7 +1314,7 @@
  "baylor": {
   "team": "Baylor",
   "url": "https://baylorbears.com/sports/womens-volleyball/roster",
-  "fetchedAt": "2026-12-16T16:18:41.698Z",
+  "fetchedAt": "2026-12-23T16:51:33.343Z",
   "parser": 2,
   "players": [
    {
@@ -1467,7 +1467,7 @@
  "colorado": {
   "team": "Colorado",
   "url": "https://cubuffs.com/sports/womens-volleyball/roster",
-  "fetchedAt": "2026-12-16T16:18:49.975Z",
+  "fetchedAt": "2026-12-23T16:51:42.317Z",
   "parser": 2,
   "players": [
    {
@@ -1637,19 +1637,9 @@
  "houston": {
   "team": "Houston",
   "url": "https://uhcougars.com/sports/womens-volleyball/roster",
-  "fetchedAt": "2026-12-16T16:18:52.700Z",
+  "fetchedAt": "2026-12-23T16:51:44.944Z",
   "parser": 2,
   "players": [
-   {
-    "name": "Alyssa Gonzales",
-    "jerseyNumber": "1",
-    "position": "OH",
-    "height": "6-1",
-    "classYear": "Sr.",
-    "hometown": "Aledo, Texas",
-    "highSchool": "Aledo HS",
-    "previousSchool": "Wichita State"
-   },
    {
     "name": "Olivia Stringer",
     "jerseyNumber": "2",
@@ -1661,16 +1651,6 @@
     "previousSchool": "Blinn JC / Texas A&M CC"
    },
    {
-    "name": "Alexis Roberson",
-    "jerseyNumber": "3",
-    "position": "MB",
-    "height": "6-3",
-    "classYear": "Sr.",
-    "hometown": "Missouri City, Texas",
-    "highSchool": "Ridge Point HS",
-    "previousSchool": "TCU"
-   },
-   {
     "name": "Kamille Gibson",
     "jerseyNumber": "4",
     "position": "OH",
@@ -1679,15 +1659,6 @@
     "hometown": "Crossroads, Texas",
     "highSchool": "Braswell HS",
     "previousSchool": "Tennessee / Oklahoma"
-   },
-   {
-    "name": "Lily Barron",
-    "jerseyNumber": "5",
-    "position": "OH",
-    "height": "6-2",
-    "classYear": "Jr.",
-    "hometown": "Lewis Center, Ohio",
-    "highSchool": "Olentangy Orange HS"
    },
    {
     "name": "Kalei Edson",
@@ -1708,25 +1679,6 @@
     "hometown": "Dallas, Texas",
     "highSchool": "David Butler HS",
     "previousSchool": "American / LMU"
-   },
-   {
-    "name": "Shannon Dworaczyk",
-    "jerseyNumber": "9",
-    "position": "S",
-    "height": "5-9",
-    "classYear": "Fr.",
-    "hometown": "Magnolia, Texas",
-    "highSchool": "Magnolia West HS"
-   },
-   {
-    "name": "Aidan Conner",
-    "jerseyNumber": "10",
-    "position": "MB",
-    "height": "6-3",
-    "classYear": "7th",
-    "hometown": "Cypress, Texas",
-    "highSchool": "Bridgeland HS",
-    "previousSchool": "Columbia"
    },
    {
     "name": "Sydney Jones",
@@ -1757,16 +1709,6 @@
     "highSchool": "Grand Oaks HS"
    },
    {
-    "name": "Mattie Casale",
-    "jerseyNumber": "19",
-    "position": "L",
-    "height": "5-7",
-    "classYear": "So.",
-    "hometown": "Wesley Chapel, Fla.",
-    "highSchool": "Carrollwood Day School",
-    "previousSchool": "Purdue"
-   },
-   {
     "name": "Noemi Despaigne",
     "jerseyNumber": "21",
     "position": "OH",
@@ -1793,15 +1735,6 @@
     "classYear": "So.",
     "hometown": "Little Elm, Texas",
     "highSchool": "Prestonwood Christian Academy"
-   },
-   {
-    "name": "Ava Wilkerson",
-    "jerseyNumber": "25",
-    "position": "MB",
-    "height": "6-4",
-    "classYear": "Fr.",
-    "hometown": "Hillsborough, N.C.",
-    "highSchool": "Orange HS"
    },
    {
     "name": "Tara Greenberry",
@@ -1972,7 +1905,7 @@
  "tcu": {
   "team": "TCU",
   "url": "https://gofrogs.com/sports/womens-volleyball/roster",
-  "fetchedAt": "2026-12-16T16:18:58.118Z",
+  "fetchedAt": "2026-12-23T16:51:50.655Z",
   "parser": 2,
   "players": [
    {
@@ -2013,25 +1946,6 @@
     "highSchool": "Brandeis HS"
    },
    {
-    "name": "Reese Wilburn",
-    "jerseyNumber": "6",
-    "position": "S",
-    "height": "5-5",
-    "classYear": "So.",
-    "hometown": "Bryant, Ark.",
-    "highSchool": "Bryant HS"
-   },
-   {
-    "name": "Mia Lee",
-    "jerseyNumber": "8",
-    "position": "MB",
-    "height": "6-0",
-    "classYear": "Sr.",
-    "hometown": "Vineyard, Utah",
-    "highSchool": "Mountain View HS",
-    "previousSchool": "BYU"
-   },
-   {
     "name": "Lauren Murphy",
     "jerseyNumber": "9",
     "position": "OH",
@@ -2059,15 +1973,6 @@
     "hometown": "Rancho Mirage, Calif.",
     "highSchool": "Palm Desert HS",
     "previousSchool": "Kansas"
-   },
-   {
-    "name": "Josie Valgus",
-    "jerseyNumber": "14",
-    "position": "S",
-    "height": "5-11",
-    "classYear": "Fr.",
-    "hometown": "Chapel Hill, N.C.",
-    "highSchool": "Seaforth HS"
    },
    {
     "name": "Jaylen Clark",
@@ -2112,7 +2017,7 @@
  "utah": {
   "team": "Utah",
   "url": "https://utahutes.com/sports/womens-volleyball/roster",
-  "fetchedAt": "2026-12-16T16:19:06.667Z",
+  "fetchedAt": "2026-12-23T16:51:58.608Z",
   "parser": 2,
   "players": [
    {
@@ -2286,7 +2191,7 @@
  "west virginia": {
   "team": "West Virginia",
   "url": "https://wvusports.com/sports/womens-volleyball/roster",
-  "fetchedAt": "2026-12-16T16:19:09.844Z",
+  "fetchedAt": "2026-12-23T16:52:01.406Z",
   "parser": 2,
   "players": [
    {
@@ -2387,7 +2292,7 @@
  "byu": {
   "team": "BYU",
   "url": "https://byucougars.com/sports/womens-volleyball/roster",
-  "fetchedAt": "2026-12-16T16:18:44.336Z",
+  "fetchedAt": "2026-12-23T16:51:36.041Z",
   "parser": 2,
   "players": [
    {
@@ -2547,7 +2452,7 @@
  "cincinnati": {
   "team": "Cincinnati",
   "url": "https://gobearcats.com/sports/womens-volleyball/roster",
-  "fetchedAt": "2026-12-16T16:18:46.769Z",
+  "fetchedAt": "2026-12-23T16:51:38.548Z",
   "parser": 2,
   "players": [
    {
@@ -2681,7 +2586,7 @@
  "ucf": {
   "team": "UCF",
   "url": "https://ucfknights.com/sports/volleyball/roster",
-  "fetchedAt": "2026-12-16T16:19:03.951Z",
+  "fetchedAt": "2026-12-23T16:51:55.937Z",
   "parser": 2,
   "players": [
    {
@@ -2825,7 +2730,7 @@
  "arizona st": {
   "team": "Arizona St.",
   "url": "https://thesundevils.com/sports/womens-volleyball/roster",
-  "fetchedAt": "2026-12-16T16:18:35.074Z",
+  "fetchedAt": "2026-12-23T16:51:27.504Z",
   "parser": 2,
   "players": [
    {
@@ -3117,7 +3022,7 @@
  "texas tech": {
   "team": "Texas Tech",
   "url": "https://texastech.com/sports/womens-volleyball/roster",
-  "fetchedAt": "2026-12-16T16:19:00.842Z",
+  "fetchedAt": "2026-12-23T16:51:53.426Z",
   "parser": 2,
   "players": [
    {
