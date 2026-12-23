@@ -1,6 +1,6 @@
 {
  "formatVersion": 1,
- "generatedAt": "2026-12-21T21:49:32Z",
+ "generatedAt": "2026-12-23T16:52:02Z",
  "team": "Kansas Jayhawks Women's Volleyball",
  "players": [
   {
@@ -10863,8 +10863,7 @@
      "ba": 1,
      "re": 1,
      "bhe": 0,
-     "sat": 11,
-     "height": "6-1"
+     "sat": 11
     },
     {
      "player": "Tara Greenberry",
@@ -23009,8 +23008,7 @@
      "ba": 0,
      "re": 3,
      "bhe": 0,
-     "sat": 10,
-     "height": "5-7"
+     "sat": 10
     },
     {
      "player": "Lily Barron",
@@ -23028,8 +23026,7 @@
      "ba": 0,
      "re": 1,
      "bhe": 0,
-     "sat": 11,
-     "height": "6-2"
+     "sat": 11
     },
     {
      "player": "Kamille Gibson",
@@ -23066,8 +23063,7 @@
      "ba": 1,
      "re": 0,
      "bhe": 0,
-     "sat": 0,
-     "height": "6-3"
+     "sat": 0
     },
     {
      "player": "Olivia Stringer",
@@ -23161,8 +23157,7 @@
      "ba": 0,
      "re": 0,
      "bhe": 0,
-     "sat": 5,
-     "height": "5-9"
+     "sat": 5
     },
     {
      "player": "Gillian Pitts",
@@ -26596,8 +26591,7 @@
      "ba": 0,
      "re": 0,
      "bhe": 0,
-     "sat": 3,
-     "height": "5-5"
+     "sat": 3
     },
     {
      "player": "Jalyn Gibson",
@@ -30149,8 +30143,7 @@
      "ba": 0,
      "re": 0,
      "bhe": 0,
-     "sat": 0,
-     "height": "6-0"
+     "sat": 0
     },
     {
      "player": "Reese Robins",
@@ -34446,7 +34439,7 @@
  "opponentRosters": [
   {
    "team": "Arizona",
-   "fetchedAt": "2026-12-16T16:18:38.491Z",
+   "fetchedAt": "2026-12-23T16:51:30.533Z",
    "players": [
     {
      "player": "Maria Olga Siapani",
@@ -34612,7 +34605,7 @@
   },
   {
    "team": "Arizona St.",
-   "fetchedAt": "2026-12-16T16:18:35.074Z",
+   "fetchedAt": "2026-12-23T16:51:27.504Z",
    "players": [
     {
      "player": "Una Vajagi\u0107",
@@ -34775,7 +34768,7 @@
   },
   {
    "team": "Baylor",
-   "fetchedAt": "2026-12-16T16:18:41.698Z",
+   "fetchedAt": "2026-12-23T16:51:33.343Z",
    "players": [
     {
      "player": "Harley Greek",
@@ -34926,7 +34919,7 @@
   },
   {
    "team": "BYU",
-   "fetchedAt": "2026-12-16T16:18:44.336Z",
+   "fetchedAt": "2026-12-23T16:51:36.041Z",
    "players": [
     {
      "player": "Kate Prior",
@@ -35084,7 +35077,7 @@
   },
   {
    "team": "Cincinnati",
-   "fetchedAt": "2026-12-16T16:18:46.769Z",
+   "fetchedAt": "2026-12-23T16:51:38.548Z",
    "players": [
     {
      "player": "Andi Spies",
@@ -35216,7 +35209,7 @@
   },
   {
    "team": "Colorado",
-   "fetchedAt": "2026-12-16T16:18:49.975Z",
+   "fetchedAt": "2026-12-23T16:51:42.317Z",
    "players": [
     {
      "player": "Jenna Ylivainio",
@@ -35732,18 +35725,8 @@
   },
   {
    "team": "Houston",
-   "fetchedAt": "2026-12-16T16:18:52.700Z",
+   "fetchedAt": "2026-12-23T16:51:44.944Z",
    "players": [
-    {
-     "player": "Alyssa Gonzales",
-     "jerseyNumber": "1",
-     "position": "OH",
-     "height": "6-1",
-     "classYear": "Sr.",
-     "hometown": "Aledo, Texas",
-     "highSchool": "Aledo HS",
-     "previousSchool": "Wichita State"
-    },
     {
      "player": "Olivia Stringer",
      "jerseyNumber": "2",
@@ -35755,16 +35738,6 @@
      "previousSchool": "Blinn JC / Texas A&M CC"
     },
     {
-     "player": "Alexis Roberson",
-     "jerseyNumber": "3",
-     "position": "MB",
-     "height": "6-3",
-     "classYear": "Sr.",
-     "hometown": "Missouri City, Texas",
-     "highSchool": "Ridge Point HS",
-     "previousSchool": "TCU"
-    },
-    {
      "player": "Kamille Gibson",
      "jerseyNumber": "4",
      "position": "OH",
@@ -35773,15 +35746,6 @@
      "hometown": "Crossroads, Texas",
      "highSchool": "Braswell HS",
      "previousSchool": "Tennessee / Oklahoma"
-    },
-    {
-     "player": "Lily Barron",
-     "jerseyNumber": "5",
-     "position": "OH",
-     "height": "6-2",
-     "classYear": "Jr.",
-     "hometown": "Lewis Center, Ohio",
-     "highSchool": "Olentangy Orange HS"
     },
     {
      "player": "Kalei Edson",
@@ -35802,25 +35766,6 @@
      "hometown": "Dallas, Texas",
      "highSchool": "David Butler HS",
      "previousSchool": "American / LMU"
-    },
-    {
-     "player": "Shannon Dworaczyk",
-     "jerseyNumber": "9",
-     "position": "S",
-     "height": "5-9",
-     "classYear": "Fr.",
-     "hometown": "Magnolia, Texas",
-     "highSchool": "Magnolia West HS"
-    },
-    {
-     "player": "Aidan Conner",
-     "jerseyNumber": "10",
-     "position": "MB",
-     "height": "6-3",
-     "classYear": "7th",
-     "hometown": "Cypress, Texas",
-     "highSchool": "Bridgeland HS",
-     "previousSchool": "Columbia"
     },
     {
      "player": "Sydney Jones",
@@ -35851,16 +35796,6 @@
      "highSchool": "Grand Oaks HS"
     },
     {
-     "player": "Mattie Casale",
-     "jerseyNumber": "19",
-     "position": "L",
-     "height": "5-7",
-     "classYear": "So.",
-     "hometown": "Wesley Chapel, Fla.",
-     "highSchool": "Carrollwood Day School",
-     "previousSchool": "Purdue"
-    },
-    {
      "player": "Noemi Despaigne",
      "jerseyNumber": "21",
      "position": "OH",
@@ -35889,15 +35824,6 @@
      "highSchool": "Prestonwood Christian Academy"
     },
     {
-     "player": "Ava Wilkerson",
-     "jerseyNumber": "25",
-     "position": "MB",
-     "height": "6-4",
-     "classYear": "Fr.",
-     "hometown": "Hillsborough, N.C.",
-     "highSchool": "Orange HS"
-    },
-    {
      "player": "Tara Greenberry",
      "jerseyNumber": "34",
      "position": "MB",
@@ -35910,7 +35836,7 @@
   },
   {
    "team": "Iowa St.",
-   "fetchedAt": "2026-12-16T16:18:55.337Z",
+   "fetchedAt": "2026-12-23T16:51:47.616Z",
    "players": [
     {
      "player": "Pam McCune",
@@ -36789,7 +36715,7 @@
   },
   {
    "team": "TCU",
-   "fetchedAt": "2026-12-16T16:18:58.118Z",
+   "fetchedAt": "2026-12-23T16:51:50.655Z",
    "players": [
     {
      "player": "Alice Volpe",
@@ -36829,25 +36755,6 @@
      "highSchool": "Brandeis HS"
     },
     {
-     "player": "Reese Wilburn",
-     "jerseyNumber": "6",
-     "position": "S",
-     "height": "5-5",
-     "classYear": "So.",
-     "hometown": "Bryant, Ark.",
-     "highSchool": "Bryant HS"
-    },
-    {
-     "player": "Mia Lee",
-     "jerseyNumber": "8",
-     "position": "MB",
-     "height": "6-0",
-     "classYear": "Sr.",
-     "hometown": "Vineyard, Utah",
-     "highSchool": "Mountain View HS",
-     "previousSchool": "BYU"
-    },
-    {
      "player": "Lauren Murphy",
      "jerseyNumber": "9",
      "position": "OH",
@@ -36875,15 +36782,6 @@
      "hometown": "Rancho Mirage, Calif.",
      "highSchool": "Palm Desert HS",
      "previousSchool": "Kansas"
-    },
-    {
-     "player": "Josie Valgus",
-     "jerseyNumber": "14",
-     "position": "S",
-     "height": "5-11",
-     "classYear": "Fr.",
-     "hometown": "Chapel Hill, N.C.",
-     "highSchool": "Seaforth HS"
     },
     {
      "player": "Jaylen Clark",
@@ -36927,7 +36825,7 @@
   },
   {
    "team": "Texas Tech",
-   "fetchedAt": "2026-12-16T16:19:00.842Z",
+   "fetchedAt": "2026-12-23T16:51:53.426Z",
    "players": [
     {
      "player": "Faith Jordan",
@@ -37198,7 +37096,7 @@
   },
   {
    "team": "UCF",
-   "fetchedAt": "2026-12-16T16:19:03.951Z",
+   "fetchedAt": "2026-12-23T16:51:55.937Z",
    "players": [
     {
      "player": "Abby Schomers",
@@ -37340,7 +37238,7 @@
   },
   {
    "team": "Utah",
-   "fetchedAt": "2026-12-16T16:19:06.667Z",
+   "fetchedAt": "2026-12-23T16:51:58.608Z",
    "players": [
     {
      "player": "Princess Atamah",
@@ -37512,7 +37410,7 @@
   },
   {
    "team": "West Virginia",
-   "fetchedAt": "2026-12-16T16:19:09.844Z",
+   "fetchedAt": "2026-12-23T16:52:01.406Z",
    "players": [
     {
      "player": "Lauren Duncan",
